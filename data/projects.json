@@ -101,6 +101,24 @@
     ]
   },
   {
+    "title": "Morocco Data Jobs, live tracker",
+    "category": "Data",
+    "published": true,
+    "image": "/media/morocco-jobs/dashboard-1920.webp",
+    "thumbnail": "/media/morocco-jobs/dashboard-960.webp",
+    "description": "A live tracker of data analyst and data scientist job postings in Morocco. A Python collector on my own Ubuntu server gathers new postings every 6 hours, stores them in SQLite, extracts skills such as SQL, Power BI, Python, Excel and DAX, and publishes a JSON and CSV feed. The page shows top skills, cities, employers and experience asked, and the same feed powers a Power BI report.",
+    "tools": [
+      "Python",
+      "SQLite",
+      "Power BI"
+    ],
+    "role": "Data collection, pipeline and dashboard",
+    "client": "ACSP course project",
+    "slug": "morocco-data-jobs",
+    "link": "https://bekri.github.io/morocco-jobs/",
+    "gallery": []
+  },
+  {
     "title": "Face Yoga MasterMind: Glow & Flow Sessions",
     "category": "Design",
     "published": true,

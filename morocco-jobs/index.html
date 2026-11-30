@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morocco Data Jobs, live | Zakariae Bekri</title>
+<meta name="description" content="Live tracker of data analyst and data scientist job postings in Morocco: top skills, cities, employers and experience asked. Updated every 6 hours.">
+<meta name="theme-color" content="#111512">
+<meta property="og:title" content="Morocco Data Jobs, live | Zakariae Bekri">
+<meta property="og:description" content="Which skills, cities and employers are hiring data analysts and data scientists in Morocco right now.">
+<meta property="og:image" content="https://bekri.github.io/media/morocco-jobs/dashboard-1920.webp">
+<link rel="preload" href="../media/manrope-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico">
+<style>
+@font-face{font-family:"Manrope";src:url("../media/manrope-latin.woff") format("woff");font-weight:200 800;font-display:swap}
+:root{--bg:#111512;--panel:#1a201b;--text:#f0f0e7;--muted:#a0a89e;--accent:#d5ea92;--sci:#9fc7e8;
+  --line:rgba(217,229,205,.16);--page:clamp(16px,5.25vw,100px);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);color:var(--text);font:400 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:fixed;left:-999px;top:8px;z-index:50;background:var(--accent);color:var(--bg);padding:8px 14px;border-radius:6px}
+.skip:focus{left:8px}
+.hud{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:16px;padding:14px var(--page);background:rgba(17,21,18,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.hud-back{text-decoration:none;font-weight:600}
+.hud-back::before{content:"\2190  "}
+.hud-title{flex:1;text-align:right;color:var(--muted);font-size:14px}
+main{padding:0 var(--page) 80px;max-width:1400px;margin:0 auto}
+.hero{padding:clamp(40px,8vh,96px) 0 32px;display:grid;gap:18px}
+.kicker,.mono{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:500;letter-spacing:-.02em;line-height:1.05;font-size:clamp(36px,6vw,80px)}
+h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
+.lede{color:var(--muted);max-width:62ch;font-size:18px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 rgba(213,234,146,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(213,234,146,0)}100%{box-shadow:0 0 0 0 rgba(213,234,146,0)}}
+@media (prefers-reduced-motion:reduce){.live i{animation:none}}
+.controls{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:28px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.seg span{font-size:13px;color:var(--muted);margin-right:4px}
+.seg button{font:600 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+@media (hover:hover){.seg button:hover{border-color:var(--accent)}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:28px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.kpi b{display:block;font-size:clamp(26px,3vw,36px);font-weight:600;line-height:1.1}
+.kpi span{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 22px;min-width:0}
+.panel h2{font-size:22px;font-weight:500;margin-bottom:4px}
+.panel .sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.bars{list-style:none;padding:0;display:grid;gap:10px}
+.bars li{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:12px;align-items:center;font-size:14px}
+.bars .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bars .track{height:10px;background:rgba(240,240,231,.06);border-radius:4px;overflow:hidden;display:flex}
+.bars .track i{display:block;height:100%}
+.bars .track .a{background:var(--accent)}
+.bars .track .s{background:var(--sci)}
+.bars .val{font-variant-numeric:tabular-nums;color:var(--muted);min-width:3ch;text-align:right}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--muted);margin-bottom:14px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.empty{color:var(--muted);font-size:14px}
+.wide{grid-column:1/-1}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td a{color:var(--accent)}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);margin:0 4px 4px 0;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.about{display:grid;gap:14px;margin-top:40px;max-width:72ch}
+.about h2{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(26px,3vw,40px)}
+.about p,.about li{color:var(--muted)}
+.about ol{padding-left:20px;display:grid;gap:6px}
+code{font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:1px 6px;word-break:break-all}
+.status{padding:20px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);margin-bottom:24px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hud">
+  <a class="hud-back" href="../#work">Portfolio</a>
+  <p class="hud-title">Morocco Data Jobs</p>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="kicker">Data &middot; Live project &middot; ACSP</p>
+    <h1>Who hires <em>data people</em> in Morocco?</h1>
+    <p class="lede">A live tracker of data analyst and data scientist postings across Morocco. A collector on my own Ubuntu server gathers new postings every 6 hours and publishes them here. The same feed powers a Power BI report.</p>
+    <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
+  </section>
+
+  <div class="status" id="status" hidden></div>
+
+  <div class="controls" role="group" aria-label="Filters">
+    <div class="seg" id="roleSeg"><span>Role</span>
+      <button type="button" data-v="all" aria-pressed="true">All</button>
+      <button type="button" data-v="Data Analyst" aria-pressed="false">Data Analyst</button>
+      <button type="button" data-v="Data Scientist" aria-pressed="false">Data Scientist</button>
+    </div>
+    <div class="seg" id="daysSeg"><span>Posted within</span>
+      <button type="button" data-v="30" aria-pressed="false">30 days</button>
+      <button type="button" data-v="90" aria-pressed="false">90 days</button>
+      <button type="button" data-v="all" aria-pressed="true">All time</button>
+    </div>
+  </div>
+
+  <section class="kpis" aria-label="Key figures">
+    <div class="kpi"><b id="kPost">&ndash;</b><span>Postings</span></div>
+    <div class="kpi"><b id="kAna">&ndash;</b><span>Data Analyst</span></div>
+    <div class="kpi"><b id="kSci">&ndash;</b><span>Data Scientist</span></div>
+    <div class="kpi"><b id="kCity">&ndash;</b><span>Cities</span></div>
+    <div class="kpi"><b id="kEmp">&ndash;</b><span>Named employers</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>Top skills</h2>
+      <p class="sub">Number of postings that ask for each skill</p>
+      <div class="legend"><span><i style="background:var(--accent)"></i>Data Analyst</span><span><i style="background:var(--sci)"></i>Data Scientist</span></div>
+      <ol class="bars" id="skills"></ol>
+      <p class="note" id="skillNote"></p>
+    </section>
+    <section class="panel">
+      <h2>Who is hiring?</h2>
+      <p class="sub">Postings per named employer</p>
+      <ol class="bars" id="emps"></ol>
+    </section>
+    <section class="panel">
+      <h2>Where</h2>
+      <p class="sub">Postings per city</p>
+      <ol class="bars" id="cities"></ol>
+    </section>
+    <section class="panel">
+      <h2>Experience asked</h2>
+      <p class="sub">Years of experience in the posting</p>
+      <ol class="bars" id="exp"></ol>
+    </section>
+    <section class="panel wide">
+      <h2>Latest postings</h2>
+      <p class="sub" id="tableSub">Newest first</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th scope="col">Role</th><th scope="col">Employer</th><th scope="col">City</th><th scope="col">Skills</th><th scope="col">Posted</th><th scope="col">Source</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+    </section>
+  </div>
+
+  <section class="about">
+    <h2>How it works</h2>
+    <ol>
+      <li>Every 6 hours, a Python collector on my Oracle Cloud Ubuntu server searches for data analyst and data scientist postings in Morocco. It currently searches LinkedIn and Emploi.ma.</li>
+      <li>Postings go into SQLite, with duplicates removed by URL. Skills such as SQL, Power BI, Python, Excel and DAX are extracted from the text.</li>
+      <li>The server pushes a fresh JSON and CSV export next to this page. Nothing ever connects in to the server.</li>
+    </ol>
+    <p>To use the data in Power BI, choose Get data, then Web, and paste <code id="csvUrl"></code>. Refresh to pull the latest postings.</p>
+    <p class="note">Skill counts are approximate. Some sources only expose a short extract of each ad, so skills and experience are missing for many postings.</p>
+  </section>
+</main>
+
+<script>
+// The jobs server pushes postings.json/csv next to this page after each collection.
+const BASE = new URL("./", location.href).href;
+const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "postings.json";
+const $ = (id) => document.getElementById(id);
+const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma" };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const state = { role: "all", days: "all", data: null };
+$("csvUrl").textContent = BASE + "postings.csv";
+
+function yearsOf(exp) {
+  const m = String(exp ?? "").match(/\d+/);
+  return m ? Number(m[0]) : null;
+}
+function expBucket(exp) {
+  const y = yearsOf(exp);
+  if (y === null) return "Not stated";
+  return y <= 1 ? "0 to 1 year" : y <= 3 ? "2 to 3 years" : y <= 5 ? "4 to 5 years" : "6+ years";
+}
+function skillsOf(p) {
+  return Array.isArray(p.skills) ? p.skills : String(p.skills || "").split(",").map((s) => s.trim()).filter(Boolean);
+}
+function inWindow(p) {
+  if (state.days === "all") return true;
+  const t = Date.parse(p.posted_at);
+  return !isNaN(t) && Date.now() - t <= state.days * 864e5;
+}
+function filtered() {
+  return state.data.postings.filter((p) => (state.role === "all" || p.role_family === state.role) && inWindow(p));
+}
+function countBy(list, key) {
+  const m = new Map();
+  for (const p of list) {
+    for (const k of [].concat(key(p))) {
+      if (!k) continue;
+      const fam = p.role_family === "Data Scientist" ? "s" : "a";
+      const e = m.get(k) || { a: 0, s: 0 };
+      e[fam]++;
+      m.set(k, e);
+    }
+  }
+  return [...m].map(([name, v]) => ({ name, a: v.a, s: v.s, n: v.a + v.s })).sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
+}
+function bars(el, items, limit = 10, keepOrder = false) {
+  const top = keepOrder ? items : items.slice(0, limit);
+  if (!top.length) { el.innerHTML = '<li class="empty">No data for this filter yet.</li>'; return; }
+  const max = Math.max(...top.map((i) => i.n));
+  el.innerHTML = top.map((i) =>
+    `<li><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" role="img" aria-label="${esc(i.name)}: ${i.a} analyst, ${i.s} scientist"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i></span><span class="val">${i.n}</span></li>`
+  ).join("");
+}
+function fmtDate(s) {
+  const t = Date.parse(s);
+  return isNaN(t) ? "Undated" : new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+}
+function render() {
+  const list = filtered();
+  const all = state.data.postings;
+  $("kPost").textContent = list.length;
+  $("kAna").textContent = list.filter((p) => p.role_family === "Data Analyst").length;
+  $("kSci").textContent = list.filter((p) => p.role_family === "Data Scientist").length;
+  $("kCity").textContent = new Set(list.map((p) => p.city).filter(Boolean)).size;
+  $("kEmp").textContent = new Set(list.map((p) => p.company_name).filter(Boolean)).size;
+
+  bars($("skills"), countBy(list, skillsOf), 12);
+  const withSkills = list.filter((p) => skillsOf(p).length).length;
+  $("skillNote").textContent = `Skills were found in ${withSkills} of ${list.length} postings, so treat these counts as approximate.`;
+  bars($("emps"), countBy(list, (p) => p.company_name), 10);
+  bars($("cities"), countBy(list, (p) => p.city), 10);
+  const order = ["0 to 1 year", "2 to 3 years", "4 to 5 years", "6+ years", "Not stated"];
+  const exp = countBy(list, (p) => expBucket(p.experience));
+  bars($("exp"), order.map((o) => exp.find((e) => e.name === o) || { name: o, a: 0, s: 0, n: 0 }).filter((e) => e.n), 0, true);
+
+  const sorted = [...list].sort((x, y) => (Date.parse(y.posted_at) || 0) - (Date.parse(x.posted_at) || 0));
+  const undated = all.filter((p) => isNaN(Date.parse(p.posted_at))).length;
+  $("tableSub").textContent = state.days === "all"
+    ? `Newest first. ${undated} postings have no date and are listed last.`
+    : `Newest first. Undated postings only appear under All time.`;
+  $("rows").innerHTML = sorted.slice(0, 50).map((p) => {
+    const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
+    const role = safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.role)}</a>` : esc(p.role);
+    return `<tr><td>${role}<br><span class="tag">${esc(p.role_family || "")}</span></td><td>${esc(p.company_name || "Not named")}</td><td>${esc(p.city || "")}</td><td>${skillsOf(p).map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</td><td>${fmtDate(p.posted_at)}</td><td>${esc(SOURCES[p.source] || p.source || "")}</td></tr>`;
+  }).join("") || '<tr><td colspan="6" class="empty">No postings for this filter yet.</td></tr>';
+}
+function bindSeg(id, key) {
+  $(id).addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    state[key] = b.dataset.v === "all" ? "all" : (key === "days" ? Number(b.dataset.v) : b.dataset.v);
+    for (const x of $(id).querySelectorAll("button")) x.setAttribute("aria-pressed", String(x === b));
+    if (state.data) render();
+  });
+}
+bindSeg("roleSeg", "role");
+bindSeg("daysSeg", "days");
+
+async function load() {
+  try {
+    const r = await fetch(DATA_URL + (DATA_URL.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    if (!d || !Array.isArray(d.postings)) throw new Error("Unexpected data format");
+    state.data = d;
+    $("status").hidden = true;
+    const t = Date.parse(d.updated_at);
+    $("updated").lastElementChild.textContent = isNaN(t) ? `${d.postings.length} postings` :
+      `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} postings collected`;
+    render();
+  } catch (err) {
+    $("updated").lastElementChild.textContent = "Live data unavailable";
+    $("status").hidden = false;
+    $("status").textContent = "The live data feed could not be loaded right now. Please check back soon.";
+  }
+}
+load();
+setInterval(load, 10 * 60 * 1000);
+</script>
+</body>
+</html>

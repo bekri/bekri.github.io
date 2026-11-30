@@ -44,6 +44,7 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 @media (hover:hover){.seg button:hover{border-color:var(--accent)}}
 .pick{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.pick input{font:600 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:40px;width:220px;max-width:100%}
 .pick select{font:600 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:40px;max-width:200px}
 .reset{font:600 14px Manrope,sans-serif;color:var(--text);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;align-self:flex-end}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:28px}
@@ -154,6 +155,7 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
       <button type="button" data-v="90" aria-pressed="false">90 days</button>
       <button type="button" data-v="all" aria-pressed="true">All time</button>
     </div>
+    <label class="pick">Search<input type="search" id="fText" placeholder="Role, company, city, skill" autocomplete="off"></label>
     <label class="pick">City<select id="fCity"></select></label>
     <label class="pick">Source<select id="fSource"></select></label>
     <label class="pick">Employer<select id="fEmp"></select></label>
@@ -212,6 +214,17 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
     </ol>
     <p>To use the data in Power BI, choose Get data, then Web, and paste <code id="csvUrl"></code>. Refresh to pull the latest postings.</p>
     <p class="note">Skill counts are approximate. Some sources only expose a short extract of each ad, so skills and experience are missing for many postings.</p>
+  </section>
+
+  <section class="about" id="terms" aria-labelledby="termsH">
+    <h2 id="termsH">Terms and legal information</h2>
+    <p><b>Purpose.</b> This is a school project for education and research. It is not commercial: it has no ads, no accounts, no payments and no product for sale.</p>
+    <p><b>Where the data comes from.</b> Job information comes from search results provided by the TinyFish Search API about postings on LinkedIn and Emploi.ma. The collector does not open those websites directly. Rekrute and Indeed are not published here. Their connectors are switched off.</p>
+    <p><b>What is collected and shown.</b> Only short factual fields: job title, employer, city, skills and experience found in the text, posting date and the link to the original ad. Complete job descriptions, logos and images are not reproduced. The downloadable CSV also contains the short extract of text that the search results provided.</p>
+    <p><b>Attribution.</b> Every posting links to its original advertisement. The ads and their content belong to their publishers and employers.</p>
+    <p><b>Permissions and rules.</b> I have not asked any of these sites for permission. I have not reviewed the terms of LinkedIn or Emploi.ma. Rekrute's legal notice forbids using or extracting its databases and linking to its inner pages without written consent, which is why it is not published. I looked at the terms and robots.txt rules of Indeed and Rekrute, and at EU text and data mining rules and one US court decision, as background. I do not claim that this project is legally compliant with any site's terms or any law, and none of this is legal advice. I am responsible for the project and for the decision to publish it.</p>
+    <p><b>Personal information.</b> I do not intentionally collect personal data about candidates or recruiters. I have not audited every posting for personal data.</p>
+    <p><b>Limits.</b> Data may be old, incomplete or wrong, and some ads may have been removed since. Skills and experience are found by simple text patterns and are missing for many postings. Do not rely on this page for decisions about employment.</p>
   </section>
 </main>
 
@@ -310,7 +323,7 @@ const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "pos
 const $ = (id) => document.getElementById(id);
 const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma" };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const state = { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", data: null };
+const state = { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", q: "", data: null };
 $("csvUrl").textContent = BASE + "postings.csv";
 
 function yearsOf(exp) {
@@ -336,7 +349,8 @@ function filtered() {
     && (state.source === "all" || p.source === state.source)
     && (state.emp === "all" || p.company_name === state.emp)
     && (state.skill === "all" || skillsOf(p).includes(state.skill))
-    && (state.exp === "all" || expBucket(p.experience) === state.exp));
+    && (state.exp === "all" || expBucket(p.experience) === state.exp)
+    && (!state.q || [p.role, p.company_name, p.city, skillsOf(p).join(" ")].join(" ").toLowerCase().includes(state.q)));
 }
 function countBy(list, key) {
   const m = new Map();
@@ -404,9 +418,11 @@ function fillPicks() {
     $(id).value = state[key];
   }
 }
+$("fText").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); if (state.data) render(); });
 for (const [id, key] of PICKS) $(id).addEventListener("change", (e) => { state[key] = e.target.value; if (state.data) render(); });
 $("reset").addEventListener("click", () => {
-  Object.assign(state, { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all" });
+  Object.assign(state, { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", q: "" });
+  $("fText").value = "";
   for (const id of ["roleSeg", "daysSeg"]) for (const x of $(id).querySelectorAll("button")) x.setAttribute("aria-pressed", String(x.dataset.v === "all"));
   if (state.data) { fillPicks(); render(); }
 });

@@ -98,7 +98,7 @@ dialog.how::backdrop{background:rgba(8,10,9,.72);backdrop-filter:blur(3px)}
 .how-body p,.how-body li{color:var(--muted);font-size:15px}
 .how-body h3{font-size:16px;font-weight:600;margin-bottom:6px;color:var(--text)}
 .how-body h3 span{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
-.how-body ul{padding-left:18px;display:grid;gap:4px}
+.how-body ul,.how-body ol{padding-left:18px;display:grid;gap:4px}
 .flow{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .flow li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--text)!important}
 .flow li.arrow{background:none;border:0;padding:0;color:var(--accent)!important}
@@ -244,7 +244,23 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
         <text class="lb" x="440" y="236">search</text><text class="lb" x="433" y="316">git push</text><text class="lb" x="433" y="342">deploy key</text><text class="lb" x="440" y="76">tunnel</text><text class="lb" x="593" y="208">indexes</text><text class="lb" x="593" y="378">postings.json</text><text class="lb" x="460" y="386">postings.csv</text><text class="lb" x="714" y="214" transform="rotate(90 714 214)">Fetch button</text>
       </svg></div>
       <p class="note swipe">Swipe sideways to see the whole diagram.</p>
+      <p class="note">The diagram shows the TinyFish path. The newer sources (Jooble and Indeed through HasData) are called by the same collector run and follow the same road to GitHub.</p>
       <p class="note">The page and Power BI only ever read from GitHub. The button's request travels through Cloudflare and down a tunnel the server itself opened, so nothing connects directly to the server.</p>
+    </section>
+    <section>
+      <h3><span>00</span>Words to know first</h3>
+      <div class="tablewrap"><table class="scripts">
+        <tr><th scope="row">Server</th><td>A computer that stays on all the time and does work for you</td></tr>
+        <tr><th scope="row">API</th><td>A way for one program to ask another program for something. Like a waiter: you order, the waiter fetches it from the kitchen</td></tr>
+        <tr><th scope="row">API key</th><td>A private password that tells a service who is asking. Mine are kept in a <code>.env</code> file on the server and never on GitHub</td></tr>
+        <tr><th scope="row">Port</th><td>A numbered door into a server. No port was opened for this project</td></tr>
+        <tr><th scope="row">Database</th><td>An organised place where data is stored. Here it is SQLite, one file</td></tr>
+        <tr><th scope="row">git, push, repository</th><td>git records every change to a project folder (a repository). A push sends the latest changes to GitHub</td></tr>
+        <tr><th scope="row">Connector</th><td>One small script per source that fetches jobs and turns them into the same standard row</td></tr>
+        <tr><th scope="row">robots.txt</th><td>A public file where a website says what automated visitors may open</td></tr>
+        <tr><th scope="row">HTTP 403 and bot challenges</th><td>403 means the site refused a request. A CAPTCHA or "Just a moment" page is a check meant to stop automated visitors. I do not get past either</td></tr>
+        <tr><th scope="row">Slicing and dicing</th><td>Slicing is filtering by one condition. Dicing is combining several, such as role, city and skill</td></tr>
+      </table></div>
     </section>
     <section>
       <h3><span>01</span>The server</h3>
@@ -253,7 +269,8 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
     <section>
       <h3><span>02</span>Collecting the postings</h3>
       <ul>
-        <li>A Python 3.12 collector queries the <b>TinyFish Search API</b> for data analyst and data scientist jobs in Morocco, covering LinkedIn and Emploi.ma listings. It reads search results only and never logs in to any site.</li>
+        <li>A Python 3.12 collector gets data analyst and data scientist jobs in Morocco from several sources, each through its own connector: the <b>TinyFish Search API</b> for LinkedIn and Emploi.ma listings, the official <b>Jooble API</b> (a key for the Moroccan Jooble site), and Indeed through <b>HasData</b>, a paid third-party API. I do not open those sites myself and never log in to any of them.</li>
+        <li>A <b>Rekrute</b> connector exists but is switched off, because Rekrute's legal notice requires written permission.</li>
         <li>For each posting, it keeps the title, employer, city, date, link and a short extract of the ad.</li>
         <li>Skills such as SQL, Power BI, Python, Excel and DAX, plus years of experience, are pulled from that extract by keyword matching. Because extracts are short, the skill counts are approximate.</li>
       </ul>
@@ -263,6 +280,8 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
       <div class="tablewrap"><table class="scripts">
         <tbody>
           <tr><th scope="row"><code>collectors/linkedin.py</code>, <code>emploi.py</code></th><td>Ask the TinyFish Search API for data jobs in Morocco from each site, and turn the results into rows</td></tr>
+          <tr><th scope="row"><code>config/sources.json</code></th><td>The switches for each source: on or off, shown on the page or kept private, with or without ad text</td></tr>
+          <tr><th scope="row"><code>collectors/</code> (one file per source)</th><td>The connectors for Jooble, Indeed (HasData) and Rekrute, in the same standard row format as the others</td></tr>
           <tr><th scope="row"><code>collectors/common.py</code></th><td>Shared helpers: skill and experience extraction, city clean-up, saving to SQLite</td></tr>
           <tr><th scope="row"><code>collectors/run.py</code></th><td>Runs every collector. One failing source never stops the others</td></tr>
           <tr><th scope="row"><code>collectors/job.py</code></th><td>One full run (collect, then publish) behind a lock, used by both the timer and the button</td></tr>
@@ -311,7 +330,30 @@ def extract_skills(text):
         <li>The dashboard is plain HTML, CSS and JavaScript, with no libraries. It reads the JSON in your browser and draws the charts itself.</li>
         <li>Power BI connects to the same CSV with Get data, then Web, so the report and the page always show the same data.</li>
       </ul>
-      <div class="chips"><span class="tag">Oracle Cloud</span><span class="tag">Ubuntu 24.04</span><span class="tag">Python 3.12</span><span class="tag">TinyFish API</span><span class="tag">httpx</span><span class="tag">SQLite</span><span class="tag">systemd</span><span class="tag">FastAPI</span><span class="tag">Uvicorn</span><span class="tag">Cloudflare Tunnel</span><span class="tag">Git</span><span class="tag">GitHub deploy key</span><span class="tag">GitHub Pages</span><span class="tag">Power BI</span></div>
+      <div class="chips"><span class="tag">Oracle Cloud</span><span class="tag">Ubuntu 24.04</span><span class="tag">Python 3.12</span><span class="tag">TinyFish API</span><span class="tag">Jooble API</span><span class="tag">HasData API</span><span class="tag">httpx</span><span class="tag">SQLite</span><span class="tag">systemd</span><span class="tag">FastAPI</span><span class="tag">Uvicorn</span><span class="tag">Cloudflare Tunnel</span><span class="tag">Git</span><span class="tag">GitHub deploy key</span><span class="tag">GitHub Pages</span><span class="tag">Power BI</span></div>
+    </section>
+    <section>
+      <h3><span>08</span>Built step by step</h3>
+      <ol>
+        <li>Connected to the server over SSH with a key file, and looked around without changing anything.</li>
+        <li>Tested the sources. TinyFish Search worked. Direct requests to Rekrute and Emploi.ma were refused, so I did not use them directly.</li>
+        <li>Prepared a SQLite table with a unique link, so the same ad is never stored twice.</li>
+        <li>Wrote the collectors in Python (httpx for requests, python-dotenv for the keys), with text patterns for skills, cities and experience.</li>
+        <li>Scheduled a collection every 6 hours with a systemd service and timer.</li>
+        <li>Published two files, JSON and CSV, to GitHub with git over SSH and a deploy key.</li>
+        <li>Built this page with HTML, CSS and JavaScript on GitHub Pages, added through pull requests.</li>
+        <li>Added the "Fetch new data now" button: FastAPI, Uvicorn and a Cloudflare quick tunnel.</li>
+        <li>Added more sources as separate connectors with a settings file, then filters, a search box, duplicate removal and a Terms section.</li>
+        <li>Built with help from Claude, and checked by running real fetches and tests.</li>
+      </ol>
+    </section>
+    <section>
+      <h3><span>09</span>Sources and rules</h3>
+      <ul>
+        <li>Each source has its own on and off switch, so one can be replaced without touching the others.</li>
+        <li>If a site answers 403 or shows a bot check, I diagnose it and stop for that source. I do not solve CAPTCHAs, spoof browsers or rotate proxies.</li>
+        <li>Only short facts and a link back to the original ad are shown. The Terms and legal information section at the bottom of the page explains this and does not claim legal compliance.</li>
+      </ul>
     </section>
   </div>
 </dialog>

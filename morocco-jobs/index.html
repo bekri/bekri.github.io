@@ -43,6 +43,9 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
 .seg button{font:600 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
 @media (hover:hover){.seg button:hover{border-color:var(--accent)}}
+.pick{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.pick select{font:600 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-height:40px;max-width:200px}
+.reset{font:600 14px Manrope,sans-serif;color:var(--text);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;align-self:flex-end}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:28px}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .kpi b{display:block;font-size:clamp(26px,3vw,36px);font-weight:600;line-height:1.1}
@@ -151,6 +154,12 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
       <button type="button" data-v="90" aria-pressed="false">90 days</button>
       <button type="button" data-v="all" aria-pressed="true">All time</button>
     </div>
+    <label class="pick">City<select id="fCity"></select></label>
+    <label class="pick">Source<select id="fSource"></select></label>
+    <label class="pick">Employer<select id="fEmp"></select></label>
+    <label class="pick">Skill<select id="fSkill"></select></label>
+    <label class="pick">Experience<select id="fExp"></select></label>
+    <button type="button" class="reset" id="reset">Reset filters</button>
   </div>
 
   <section class="kpis" aria-label="Key figures">
@@ -301,7 +310,7 @@ const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "pos
 const $ = (id) => document.getElementById(id);
 const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma" };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const state = { role: "all", days: "all", data: null };
+const state = { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", data: null };
 $("csvUrl").textContent = BASE + "postings.csv";
 
 function yearsOf(exp) {
@@ -322,7 +331,12 @@ function inWindow(p) {
   return !isNaN(t) && Date.now() - t <= state.days * 864e5;
 }
 function filtered() {
-  return state.data.postings.filter((p) => (state.role === "all" || p.role_family === state.role) && inWindow(p));
+  return state.data.postings.filter((p) => (state.role === "all" || p.role_family === state.role) && inWindow(p)
+    && (state.city === "all" || p.city === state.city)
+    && (state.source === "all" || p.source === state.source)
+    && (state.emp === "all" || p.company_name === state.emp)
+    && (state.skill === "all" || skillsOf(p).includes(state.skill))
+    && (state.exp === "all" || expBucket(p.experience) === state.exp));
 }
 function countBy(list, key) {
   const m = new Map();
@@ -378,6 +392,24 @@ function render() {
     return `<tr><td>${role}<br><span class="tag">${esc(p.role_family || "")}</span></td><td>${esc(p.company_name || "Not named")}</td><td>${esc(p.city || "")}</td><td>${skillsOf(p).map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</td><td>${fmtDate(p.posted_at)}</td><td>${esc(SOURCES[p.source] || p.source || "")}</td></tr>`;
   }).join("") || '<tr><td colspan="6" class="empty">No postings for this filter yet.</td></tr>';
 }
+const EXP_ORDER = ["0 to 1 year", "2 to 3 years", "4 to 5 years", "6+ years", "Not stated"];
+const PICKS = [["fCity", "city", "All cities", (p) => p.city], ["fSource", "source", "All sources", (p) => p.source],
+  ["fEmp", "emp", "All employers", (p) => p.company_name], ["fSkill", "skill", "All skills", skillsOf], ["fExp", "exp", "Any experience", (p) => expBucket(p.experience)]];
+function fillPicks() {
+  for (const [id, key, label, get] of PICKS) {
+    const vals = [...new Set(state.data.postings.flatMap((p) => [].concat(get(p))).filter(Boolean))]
+      .sort((a, b) => key === "exp" ? EXP_ORDER.indexOf(a) - EXP_ORDER.indexOf(b) : a.localeCompare(b));
+    if (state[key] !== "all" && !vals.includes(state[key])) state[key] = "all";
+    $(id).innerHTML = `<option value="all">${label}</option>` + vals.map((v) => `<option value="${esc(v)}">${esc(key === "source" ? SOURCES[v] || v : v)}</option>`).join("");
+    $(id).value = state[key];
+  }
+}
+for (const [id, key] of PICKS) $(id).addEventListener("change", (e) => { state[key] = e.target.value; if (state.data) render(); });
+$("reset").addEventListener("click", () => {
+  Object.assign(state, { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all" });
+  for (const id of ["roleSeg", "daysSeg"]) for (const x of $(id).querySelectorAll("button")) x.setAttribute("aria-pressed", String(x.dataset.v === "all"));
+  if (state.data) { fillPicks(); render(); }
+});
 function bindSeg(id, key) {
   $(id).addEventListener("click", (e) => {
     const b = e.target.closest("button");
@@ -397,6 +429,7 @@ async function load() {
     const d = await r.json();
     if (!d || !Array.isArray(d.postings)) throw new Error("Unexpected data format");
     state.data = d;
+    fillPicks();
     $("status").hidden = true;
     const t = Date.parse(d.updated_at);
     $("updated").lastElementChild.textContent = isNaN(t) ? `${d.postings.length} postings` :

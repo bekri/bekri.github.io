@@ -205,6 +205,12 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
     </section>
   </div>
 
+  <section class="panel" id="srcPanel" aria-labelledby="srcH" hidden style="margin-top:24px">
+    <h2 id="srcH">Indeed source status</h2>
+    <p class="sub">Collected through HasData, read live from the server</p>
+    <p id="srcMsg" role="status"></p>
+  </section>
+
   <section class="about">
     <h2>How it works</h2>
     <ol>
@@ -494,6 +500,7 @@ async function load() {
       `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} postings collected`;
     render();
     $("refresh").hidden = !refreshUrl();
+    loadSource();
   } catch (err) {
     $("updated").lastElementChild.textContent = "Live data unavailable";
     $("status").hidden = false;
@@ -517,6 +524,31 @@ function refreshUrl() {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const hhmm = (iso) => new Date(iso).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
 function say(msg) { $("refreshMsg").textContent = msg; }
+
+function showSource(s) {
+  const when = (iso) => new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+  const connection = { ok: "Connected", error: "Error on the last run", "no key": "Not set up", "not tried": "Not run yet" };
+  const lines = [
+    `Connection: ${connection[s.connection] || "Unknown"}`,
+    `Collection: ${s.enabled ? "on" : "off"}`,
+    `Last successful collection: ${s.last_success ? when(s.last_success) : "never"}`,
+    `Results in the last run: ${s.results ?? "none yet"}`,
+    `Errors: ${s.error || "none"}`,
+  ];
+  $("srcMsg").replaceChildren(...lines.flatMap((line) => [line, document.createElement("br")]));
+}
+
+async function loadSource() {
+  const base = refreshUrl();
+  if (!base) return;
+  $("srcPanel").hidden = false;
+  try {
+    const s = (await (await fetch(base + "/status")).json()).sources.indeed;
+    showSource(s);
+  } catch (e) {
+    $("srcMsg").textContent = "Status is unavailable: the server cannot be reached right now.";
+  }
+}
 
 $("refreshBtn").addEventListener("click", async () => {
   const base = refreshUrl();

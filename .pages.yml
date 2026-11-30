@@ -20,7 +20,7 @@ content:
         type: select
         required: true
         options:
-          values: [3D, Design, Illustration, Web & UI, Game dev]
+          values: [3D, Design, Illustration, Web & UI, Game dev, Data]
       - name: published
         label: Show on portfolio
         type: boolean

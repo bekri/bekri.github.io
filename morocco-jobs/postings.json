@@ -1,8 +1,161 @@
 {
- "updated_at": "2026-11-30T18:08:59Z",
- "count": 55,
+ "updated_at": "2026-11-30T20:44:08Z",
+ "count": 71,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
+  {
+   "id": 571,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-5498794636536418294",
+   "role": "Stage PFE - Business Analyst - Data Analytics & IA",
+   "role_family": "Data Analyst",
+   "company_name": "Société Générale",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-28",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
+  },
+  {
+   "id": 580,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/5882085823095067944",
+   "role": "Data Scientist / Machine Learning Engineer (F/H)",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-11-27",
+   "fetched_at": "2026-11-30T20:43:50+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "njoyn.com"
+  },
+  {
+   "id": 576,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-5043478231100731389",
+   "role": "Data Scientist (Databricks / Pyspark)",
+   "role_family": "Data Scientist",
+   "company_name": "ALTEN",
+   "city": "Fès",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Power BI",
+    "Spark",
+    "Machine Learning"
+   ],
+   "posted_at": "2026-11-27",
+   "fetched_at": "2026-11-30T20:43:47+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "smartrecruiters.com"
+  },
+  {
+   "id": 573,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-3315319143990946381",
+   "role": "Senior Data Scientist H/F",
+   "role_family": "Data Scientist",
+   "company_name": "Devoteam Morocco",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-25",
+   "fetched_at": "2026-11-30T20:43:47+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "smartrecruiters.com"
+  },
+  {
+   "id": 575,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-4658110361310336778",
+   "role": "Data Scientist Senior",
+   "role_family": "Data Scientist",
+   "company_name": "ALTEN",
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-23",
+   "fetched_at": "2026-11-30T20:43:47+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "smartrecruiters.com"
+  },
+  {
+   "id": 581,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/5694659656084846355",
+   "role": "Data Science & Engineering Fellow",
+   "role_family": "Data Scientist",
+   "company_name": "Multiplier",
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-19",
+   "fetched_at": "2026-11-30T20:43:50+00:00",
+   "employment_type": null,
+   "work_mode": "Remote",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "codingjobboard.com"
+  },
+  {
+   "id": 566,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/1966517980724592736",
+   "role": "Data Analyst (F/H)",
+   "role_family": "Data Analyst",
+   "company_name": "CGI",
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-06",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
+  },
   {
    "id": 21,
    "source": "linkedin",
@@ -23,7 +176,134 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 587,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-8507742926422677613",
+   "role": "Data Science Consultant Casablanca",
+   "role_family": "Data Scientist",
+   "company_name": "Management Solutions",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-04",
+   "fetched_at": "2026-11-30T20:43:53+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
+  },
+  {
+   "id": 583,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/2235229933412315940",
+   "role": "Data Analyst (F/H)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-03",
+   "fetched_at": "2026-11-30T20:43:50+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "njoyn.com"
+  },
+  {
+   "id": 572,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/1072046689514989314",
+   "role": "Supply Chain Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Capgemini",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-03",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "capgemini.com"
+  },
+  {
+   "id": 568,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/5680824863957818664",
+   "role": "Senior Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Société Générale",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-03",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
+  },
+  {
+   "id": 570,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-7856437018022330883",
+   "role": "Regulatory Reporting Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Société Générale",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-02",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
+  },
+  {
+   "id": 567,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/7254925009503252450",
+   "role": "Data Analyst - Senior",
+   "role_family": "Data Analyst",
+   "company_name": "Orange",
+   "city": "El Jadida",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-02",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
   },
   {
    "id": 7,
@@ -43,7 +323,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 18,
@@ -63,7 +344,29 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 569,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/7016325962729505492",
+   "role": "Data Analyst Confirmé F/H",
+   "role_family": "Data Analyst",
+   "company_name": "Deloitte Extended Services",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-10-19",
+   "fetched_at": "2026-11-30T20:43:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "myworkdayjobs.com"
   },
   {
    "id": 9,
@@ -83,7 +386,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 231,
@@ -103,7 +407,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 24,
@@ -123,7 +428,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 10,
@@ -143,7 +449,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 31,
@@ -163,7 +470,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 6,
@@ -186,7 +494,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 2,
@@ -209,7 +518,29 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 574,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-8626961842789575520",
+   "role": "Consultant Data Analytics (F/H)",
+   "role_family": "Data Analyst",
+   "company_name": "Deloitte Extended Services",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-09-14",
+   "fetched_at": "2026-11-30T20:43:47+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "myworkdayjobs.com"
   },
   {
    "id": 27,
@@ -229,7 +560,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 5,
@@ -251,7 +583,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 1,
@@ -271,7 +604,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 23,
@@ -291,7 +625,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 36,
@@ -317,7 +652,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 28,
@@ -337,7 +673,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 344,
@@ -359,7 +696,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 42,
@@ -379,7 +717,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 293,
@@ -399,7 +738,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 35,
@@ -419,7 +759,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 38,
@@ -439,7 +780,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 390,
@@ -459,7 +801,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 40,
@@ -479,7 +822,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 39,
@@ -499,7 +843,96 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 445,
+   "source": "emploi.ma",
+   "url": "https://www.emploi.ma/offre-emploi-maroc/data-scientist-7897856",
+   "role": "Data Scientist - Casablanca-Mohammedia",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-11-30T20:26:59+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 438,
+   "source": "emploi.ma",
+   "url": "https://www.emploi.ma/offre-emploi-maroc/data-analyst-7633864",
+   "role": "Data Analyst - Agadir",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Agadir",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "SQL"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-11-30T20:25:33+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 416,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4333638501",
+   "role": "Junior Data Analyst at SPECTER ENGINEERING MOROCCO",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-11-30T20:23:56+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 413,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4466295613",
+   "role": "Analyste de données",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-11-30T20:23:15+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 398,
@@ -519,7 +952,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 348,
@@ -539,7 +973,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 337,
@@ -559,7 +994,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 323,
@@ -579,7 +1015,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 320,
@@ -599,7 +1036,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 306,
@@ -621,7 +1059,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 304,
@@ -641,7 +1080,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 290,
@@ -663,7 +1103,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 289,
@@ -683,7 +1124,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 288,
@@ -703,7 +1145,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 282,
@@ -723,7 +1166,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 277,
@@ -743,7 +1187,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 275,
@@ -763,7 +1208,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 268,
@@ -783,7 +1229,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 256,
@@ -803,7 +1250,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 255,
@@ -823,7 +1271,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 253,
@@ -843,7 +1292,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 252,
@@ -863,7 +1313,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 217,
@@ -883,7 +1334,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 37,
@@ -907,7 +1359,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 26,
@@ -927,7 +1380,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 25,
@@ -947,7 +1401,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 19,
@@ -967,27 +1422,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
-  },
-  {
-   "id": 15,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4230027872",
-   "role": "Data scientist (H/F)",
-   "role_family": "Data Scientist",
-   "company_name": "Sofrecom Maroc",
-   "city": "Casablanca",
-   "country": "Morocco",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-11-30T01:42:36+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 14,
@@ -1007,7 +1443,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 13,
@@ -1027,7 +1464,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 12,
@@ -1049,7 +1487,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 11,
@@ -1069,27 +1508,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
-  },
-  {
-   "id": 8,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4395950613",
-   "role": "Data Analys (Entry / Junior)",
-   "role_family": "Data Analyst",
-   "company_name": "Morocco's 40 under 40",
-   "city": null,
-   "country": "Morocco",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-11-30T01:42:07+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 4,
@@ -1109,27 +1529,8 @@
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
-   "education": null
-  },
-  {
-   "id": 3,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4485756707",
-   "role": "Data Analyst Engineer H F Casablanca Maroc",
-   "role_family": "Data Analyst",
-   "company_name": "Eskimoz",
-   "city": "Casablanca",
-   "country": "Morocco",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-11-30T01:42:07+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null
+   "education": null,
+   "origin_site": null
   }
  ]
 }

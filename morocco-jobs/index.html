@@ -154,7 +154,7 @@ code{font-size:13px;background:var(--panel);border:1px solid var(--line);border-
     <ol>
       <li>Every 6 hours, a Python collector on my Oracle Cloud Ubuntu server searches for data analyst and data scientist postings in Morocco. It currently searches LinkedIn and Emploi.ma.</li>
       <li>Postings go into SQLite, with duplicates removed by URL. Skills such as SQL, Power BI, Python, Excel and DAX are extracted from the text.</li>
-      <li>The server pushes a JSON and a CSV export to a public GitHub repo. This page reads the JSON, and nothing ever connects in to the server.</li>
+      <li>The server pushes a fresh JSON and CSV export next to this page. Nothing ever connects in to the server.</li>
     </ol>
     <p>To use the data in Power BI, choose Get data, then Web, and paste <code id="csvUrl"></code>. Refresh to pull the latest postings.</p>
     <p class="note">Skill counts are approximate. Some sources only expose a short extract of each ad, so skills and experience are missing for many postings.</p>
@@ -162,8 +162,8 @@ code{font-size:13px;background:var(--panel);border:1px solid var(--line);border-
 </main>
 
 <script>
-// Data is pushed by the server to this public repo; see the How it works section.
-const BASE = "https://raw.githubusercontent.com/bekri/morocco-data-jobs/main/";
+// The jobs server pushes postings.json/csv next to this page after each collection.
+const BASE = new URL("./", location.href).href;
 const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "postings.json";
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

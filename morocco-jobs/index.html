@@ -166,6 +166,7 @@ code{font-size:13px;background:var(--panel);border:1px solid var(--line);border-
 const BASE = new URL("./", location.href).href;
 const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "postings.json";
 const $ = (id) => document.getElementById(id);
+const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma" };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const state = { role: "all", days: "all", data: null };
 $("csvUrl").textContent = BASE + "postings.csv";
@@ -241,7 +242,7 @@ function render() {
   $("rows").innerHTML = sorted.slice(0, 50).map((p) => {
     const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
     const role = safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.role)}</a>` : esc(p.role);
-    return `<tr><td>${role}<br><span class="tag">${esc(p.role_family || "")}</span></td><td>${esc(p.company_name || "Not named")}</td><td>${esc(p.city || "")}</td><td>${skillsOf(p).map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</td><td>${fmtDate(p.posted_at)}</td><td>${esc(p.source || "")}</td></tr>`;
+    return `<tr><td>${role}<br><span class="tag">${esc(p.role_family || "")}</span></td><td>${esc(p.company_name || "Not named")}</td><td>${esc(p.city || "")}</td><td>${skillsOf(p).map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</td><td>${fmtDate(p.posted_at)}</td><td>${esc(SOURCES[p.source] || p.source || "")}</td></tr>`;
   }).join("") || '<tr><td colspan="6" class="empty">No postings for this filter yet.</td></tr>';
 }
 function bindSeg(id, key) {

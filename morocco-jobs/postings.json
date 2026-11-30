@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T12:07:29Z",
- "count": 53,
+ "updated_at": "2026-11-30T18:08:59Z",
+ "count": 55,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -442,6 +442,26 @@
    "education": null
   },
   {
+   "id": 390,
+   "source": "emploi.ma",
+   "url": "https://www.emploi.ma/offre-emploi-maroc/lead-data-scientist-phd-6899639",
+   "role": "Lead Data Scientist (PhD) - Marrakesh - Marrakech-Safi",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Marrakech",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2022-04-17",
+   "fetched_at": "2026-11-30T18:07:34+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null
+  },
+  {
    "id": 40,
    "source": "emploi.ma",
    "url": "https://www.emploi.ma/offre-emploi-maroc/data-analyst-erp-sap-production-planning-3204150",
@@ -474,6 +494,26 @@
    "skills": [],
    "posted_at": "2017-03-11",
    "fetched_at": "2026-11-30T01:44:06+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null
+  },
+  {
+   "id": 398,
+   "source": "emploi.ma",
+   "url": "https://www.emploi.ma/offre-emploi-maroc/data-scientist-6787471",
+   "role": "Data Scientist - Casablanca - Mohammedia",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-11-30T18:08:52+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

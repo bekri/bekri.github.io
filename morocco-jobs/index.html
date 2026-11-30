@@ -182,12 +182,12 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
     </section>
     <section class="panel">
       <h2>Who is hiring?</h2>
-      <p class="sub">Postings per named employer</p>
+      <p class="sub" id="empSub">Postings per named employer</p>
       <ol class="bars" id="emps"></ol>
     </section>
     <section class="panel">
       <h2>Where</h2>
-      <p class="sub">Postings per city</p>
+      <p class="sub" id="citySub">Postings per city</p>
       <ol class="bars" id="cities"></ol>
     </section>
     <section class="panel">
@@ -421,6 +421,20 @@ function bars(el, items, limit = 10, keepOrder = false) {
     `<li><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" role="img" aria-label="${esc(i.name)}: ${i.a} analyst, ${i.s} scientist"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i></span><span class="val">${i.n}</span></li>`
   ).join("");
 }
+// Top 10 plus "Other" and "Unknown" rows, so the bars add up to the number of postings.
+function coverage(id, subId, noun, unknownLabel, list, key) {
+  const known = list.filter((p) => key(p));
+  const all = countBy(known, key);
+  const top = all.slice(0, 10);
+  const sum = (a) => a.reduce((t, i) => ({ a: t.a + i.a, s: t.s + i.s }), { a: 0, s: 0 });
+  const rows = [...top];
+  const rest = sum(all.slice(10));
+  if (all.length > 10) rows.push({ name: `Other (${all.length - 10} more)`, ...rest, n: rest.a + rest.s });
+  const unk = sum(countBy(list.filter((p) => !key(p)), () => "x"));
+  if (unk.a + unk.s) rows.push({ name: unknownLabel, ...unk, n: unk.a + unk.s });
+  bars($(id), rows, 0, true);
+  $(subId).textContent = `Postings per ${noun}. The ${noun} is known for ${known.length} of ${list.length} postings.`;
+}
 function fmtDate(s) {
   const t = Date.parse(s);
   return isNaN(t) ? "Undated" : new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
@@ -437,8 +451,8 @@ function render() {
   bars($("skills"), countBy(list, skillsOf), 12);
   const withSkills = list.filter((p) => skillsOf(p).length).length;
   $("skillNote").textContent = `Skills were found in ${withSkills} of ${list.length} postings, so treat these counts as approximate.`;
-  bars($("emps"), countBy(list, (p) => p.company_name), 10);
-  bars($("cities"), countBy(list, (p) => p.city), 10);
+  coverage("emps", "empSub", "employer", "Not named", list, (p) => p.company_name);
+  coverage("cities", "citySub", "city", "City not known", list, (p) => p.city);
   const order = ["0 to 1 year", "2 to 3 years", "4 to 5 years", "6+ years", "Not stated"];
   const exp = countBy(list, (p) => expBucket(p.experience));
   bars($("exp"), order.map((o) => exp.find((e) => e.name === o) || { name: o, a: 0, s: 0, n: 0 }).filter((e) => e.n), 0, true);
@@ -486,12 +500,28 @@ function bindSeg(id, key) {
 bindSeg("roleSeg", "role");
 bindSeg("daysSeg", "days");
 
+const nameKey = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+// Merge employer name variants using employer-aliases.json ({"Main name": ["Variant", ...]}); names that differ only in case, accents, spaces or punctuation merge automatically.
+async function mergeEmployers(postings) {
+  let aliases = {};
+  try { aliases = await (await fetch("employer-aliases.json", { cache: "no-store" })).json(); } catch (e) { /* the page still works without the alias file */ }
+  const canon = new Map();
+  for (const [main, variants] of Object.entries(aliases)) for (const v of [main, ...variants]) canon.set(nameKey(v), main);
+  const first = new Map();
+  for (const p of postings) {
+    if (!p.company_name) continue;
+    const k = nameKey(p.company_name);
+    if (!canon.has(k)) { if (!first.has(k)) first.set(k, p.company_name); canon.set(k, first.get(k)); }
+    p.company_name = canon.get(k);
+  }
+}
 async function load() {
   try {
     const r = await fetch(DATA_URL + (DATA_URL.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error("HTTP " + r.status);
     const d = await r.json();
     if (!d || !Array.isArray(d.postings)) throw new Error("Unexpected data format");
+    await mergeEmployers(d.postings);
     state.data = d;
     fillPicks();
     $("status").hidden = true;

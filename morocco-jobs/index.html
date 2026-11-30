@@ -421,15 +421,16 @@ function bars(el, items, limit = 10, keepOrder = false) {
     `<li><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" role="img" aria-label="${esc(i.name)}: ${i.a} analyst, ${i.s} scientist"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i></span><span class="val">${i.n}</span></li>`
   ).join("");
 }
-// Top 10 plus "Other" and "Unknown" rows, so the bars add up to the number of postings.
+// Top 10, one row for all the other named ones, and one for postings with no value, so the bars add up to the number of postings.
 function coverage(id, subId, noun, unknownLabel, list, key) {
+  const plural = noun === "city" ? "cities" : noun + "s";
   const known = list.filter((p) => key(p));
   const all = countBy(known, key);
   const top = all.slice(0, 10);
   const sum = (a) => a.reduce((t, i) => ({ a: t.a + i.a, s: t.s + i.s }), { a: 0, s: 0 });
   const rows = [...top];
   const rest = sum(all.slice(10));
-  if (all.length > 10) rows.push({ name: `Other (${all.length - 10} more)`, ...rest, n: rest.a + rest.s });
+  if (all.length > 10) rows.push({ name: `${all.length - 10} other ${plural}`, ...rest, n: rest.a + rest.s });
   const unk = sum(countBy(list.filter((p) => !key(p)), () => "x"));
   if (unk.a + unk.s) rows.push({ name: unknownLabel, ...unk, n: unk.a + unk.s });
   bars($(id), rows, 0, true);
@@ -451,8 +452,8 @@ function render() {
   bars($("skills"), countBy(list, skillsOf), 12);
   const withSkills = list.filter((p) => skillsOf(p).length).length;
   $("skillNote").textContent = `Skills were found in ${withSkills} of ${list.length} postings, so treat these counts as approximate.`;
-  coverage("emps", "empSub", "employer", "Not named", list, (p) => p.company_name);
-  coverage("cities", "citySub", "city", "City not known", list, (p) => p.city);
+  coverage("emps", "empSub", "employer", "No employer in the ad", list, (p) => p.company_name);
+  coverage("cities", "citySub", "city", "No city in the ad", list, (p) => p.city);
   const order = ["0 to 1 year", "2 to 3 years", "4 to 5 years", "6+ years", "Not stated"];
   const exp = countBy(list, (p) => expBucket(p.experience));
   bars($("exp"), order.map((o) => exp.find((e) => e.name === o) || { name: o, a: 0, s: 0, n: 0 }).filter((e) => e.n), 0, true);

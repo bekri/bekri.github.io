@@ -258,7 +258,7 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
         <tr><th scope="row">git, push, repository</th><td>git records every change to a project folder (a repository). A push sends the latest changes to GitHub</td></tr>
         <tr><th scope="row">Connector</th><td>One small script per source that fetches jobs and turns them into the same standard row</td></tr>
         <tr><th scope="row">robots.txt</th><td>A public file where a website says what automated visitors may open</td></tr>
-        <tr><th scope="row">HTTP 403 and bot challenges</th><td>403 means the site refused a request. A CAPTCHA or "Just a moment" page is a check meant to stop automated visitors. I do not get past either</td></tr>
+        <tr><th scope="row">HTTP 403 and bot challenges</th><td>403 means the site refused a request. A CAPTCHA or "Just a moment" page is a check meant to stop automated visitors. I do not solve either, and I look for another legitimate route to the same jobs</td></tr>
         <tr><th scope="row">Slicing and dicing</th><td>Slicing is filtering by one condition. Dicing is combining several, such as role, city and skill</td></tr>
       </table></div>
     </section>
@@ -351,7 +351,7 @@ def extract_skills(text):
       <h3><span>09</span>Sources and rules</h3>
       <ul>
         <li>Each source has its own on and off switch, so one can be replaced without touching the others.</li>
-        <li>If a site answers 403 or shows a bot check, I diagnose it and stop for that source. I do not solve CAPTCHAs, spoof browsers or rotate proxies.</li>
+        <li>If a request gets a 403 or a bot check, I record it and look for another legitimate route to the same jobs: a search index, an official API, an employer's own job board or a data provider. A refusal on one route does not close a source. I do not solve CAPTCHAs, spoof browsers or rotate proxies.</li>
         <li>Only short facts and a link back to the original ad are shown. The Terms and legal information section at the bottom of the page explains this and does not claim legal compliance.</li>
       </ul>
     </section>

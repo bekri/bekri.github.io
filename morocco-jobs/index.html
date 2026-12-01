@@ -14,7 +14,7 @@
 <link rel="alternate icon" href="/favicon.ico">
 <style>
 @font-face{font-family:"Manrope";src:url("../media/manrope-latin.woff") format("woff");font-weight:200 800;font-display:swap}
-:root{--bg:#111512;--panel:#1a201b;--text:#f0f0e7;--muted:#a0a89e;--accent:#d5ea92;--sci:#9fc7e8;
+:root{--bg:#111512;--panel:#1a201b;--text:#f0f0e7;--muted:#a0a89e;--accent:#d5ea92;--sci:#9fc7e8;--eng:#e8b89f;
   --line:rgba(217,229,205,.16);--page:clamp(16px,5.25vw,100px);--serif:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box;margin:0}
 html{background:var(--bg);color:var(--text);font:400 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -62,6 +62,7 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
 .bars .track i{display:block;height:100%}
 .bars .track .a{background:var(--accent)}
 .bars .track .s{background:var(--sci)}
+.bars .track .e{background:var(--eng)}
 .bars .val{font-variant-numeric:tabular-nums;color:var(--muted);min-width:3ch;text-align:right}
 .legend{display:flex;gap:16px;font-size:13px;color:var(--muted);margin-bottom:14px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
@@ -208,6 +209,7 @@ tr.old td{opacity:.6}
       <button type="button" data-v="all" aria-pressed="true">All</button>
       <button type="button" data-v="Data Analyst" aria-pressed="false">Data Analyst</button>
       <button type="button" data-v="Data Scientist" aria-pressed="false">Data Scientist</button>
+      <button type="button" data-v="BI / Data Engineer" aria-pressed="false">BI / Data Engineer</button>
     </div>
     <div class="seg" id="daysSeg"><span>Posted</span>
       <button type="button" data-v="30" aria-pressed="false">30 days</button>
@@ -231,7 +233,7 @@ tr.old td{opacity:.6}
     <section class="panel">
       <h2>Skills asked for</h2>
       <p class="sub" id="skillSub"></p>
-      <div class="legend"><span><i style="background:var(--accent)"></i>Data Analyst</span><span><i style="background:var(--sci)"></i>Data Scientist</span></div>
+      <div class="legend"><span><i style="background:var(--accent)"></i>Data Analyst</span><span><i style="background:var(--sci)"></i>Data Scientist</span><span><i style="background:var(--eng)"></i>BI / Data Engineer</span></div>
       <ol class="bars" id="skills"></ol>
       <p class="note">Most sources show only a short extract of each ad, so many skills are missed.</p>
     </section>
@@ -531,19 +533,19 @@ function countBy(list, key) {
   for (const p of list) {
     for (const k of [].concat(key(p))) {
       if (!k) continue;
-      const e = m.get(k) || { a: 0, s: 0 };
-      e[p.role_family === "Data Scientist" ? "s" : "a"]++;
+      const e = m.get(k) || { a: 0, s: 0, e: 0 };
+      e[p.role_family === "Data Scientist" ? "s" : p.role_family === "BI / Data Engineer" ? "e" : "a"]++;
       m.set(k, e);
     }
   }
-  return [...m].map(([name, v]) => ({ name, a: v.a, s: v.s, n: v.a + v.s })).sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
+  return [...m].map(([name, v]) => ({ name, a: v.a, s: v.s, e: v.e, n: v.a + v.s + v.e })).sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
 }
 function bars(el, items, key) {
   if (!items.length) { el.innerHTML = '<li class="empty">No data for these filters.</li>'; return; }
   const max = Math.max(...items.map((i) => i.n));
   el.innerHTML = items.map((i) => {
     const on = state[key] === i.name;
-    return `<li><button type="button" class="bar" data-k="${key}" data-v="${esc(i.name)}" aria-pressed="${on}" aria-label="${esc(i.name)}: ${plural(i.n, "ad", "ads")}, ${i.a} analyst, ${i.s} scientist. ${on ? "Remove filter" : "Filter by this"}"><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" aria-hidden="true"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i></span><span class="val">${i.n}</span></button></li>`;
+    return `<li><button type="button" class="bar" data-k="${key}" data-v="${esc(i.name)}" aria-pressed="${on}" aria-label="${esc(i.name)}: ${plural(i.n, "ad", "ads")}, ${i.a} analyst, ${i.s} scientist, ${i.e || 0} BI or data engineer. ${on ? "Remove filter" : "Filter by this"}"><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" aria-hidden="true"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i><i class="e" style="width:${((i.e || 0) / max) * 100}%"></i></span><span class="val">${i.n}</span></button></li>`;
   }).join("");
 }
 // Top 8 as bars; the rest and the ads with no value are stated in words, so they never dwarf the bars.
@@ -559,11 +561,12 @@ function topWithNote(list, key, k, one, many, unknown) {
 }
 function renderFacts(list) {
   const n = list.length, a = list.filter((p) => p.role_family === "Data Analyst").length;
+  const eng = list.filter((p) => p.role_family === "BI / Data Engineer").length, sci = n - a - eng;
   const placed = list.filter((p) => p.city), city = countBy(placed, (p) => p.city)[0];
   const emps = countBy(list, (p) => p.company_name), emp = emps[0];
   const dated = list.filter((p) => ageDays(p) !== null), recent = dated.filter((p) => ageDays(p) <= 30).length;
   const cards = [
-    [n, n === 1 ? "job ad" : "job ads", `${a} data analyst · ${n - a} data scientist`],
+    [n, n === 1 ? "job ad" : "job ads", `${a} data analyst · ${sci} data scientist${eng ? ` · ${eng} BI / data engineer` : ""}`],
     city ? [`${Math.round((city.n / placed.length) * 100)}%`, `in ${city.name}`, `${city.n} of ${placed.length} ads that name a city`]
          : ["–", "city", "No ad here names a city"],
     emp ? [emp.name, "posts the most", `${plural(emp.n, "ad", "ads")} · ${plural(emps.length, "employer", "employers")} named in total`, true]

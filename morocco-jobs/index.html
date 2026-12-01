@@ -177,7 +177,7 @@ tr.old td{opacity:.6}
 .diagram .ahd{fill:var(--accent)}
 .swipe{display:none}
 @media (max-width:660px){.swipe{display:block}}
-#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .hero .lede{display:none}body.mk-other .meta>:not(a[href="dashboard.html"]){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
+dialog.dash{width:min(1180px,calc(100vw - 32px))}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .hero .lede{display:none}body.mk-other .meta>:not(#dashBtn){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
 </style>
 </head>
 <body>
@@ -193,7 +193,7 @@ tr.old td{opacity:.6}
     <h1>Who hires <em>data people</em> in Morocco?</h1>
     <p class="lede">Data analyst and data scientist job ads from LinkedIn, Indeed, Rekrute, Emploi.ma and Jooble, collected every 6 hours.</p>
     <div class="meta">
-      <a class="ghost" href="dashboard.html">Dashboard</a>
+      <button type="button" class="ghost" id="dashBtn" aria-haspopup="dialog" aria-controls="dashDlg">Dashboard</button>
       <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
       <a class="ghost" href="postings.csv" download>Download CSV</a>
       <button type="button" class="ghost" id="refreshBtn" hidden>Check for new ads</button>
@@ -207,7 +207,7 @@ tr.old td{opacity:.6}
       <button type="button" data-mk="Morocco" aria-pressed="true">Morocco</button>
       <button type="button" data-mk="France" aria-pressed="false">France</button>
       <button type="button" data-mk="Middle East (UAE + Saudi Arabia)" aria-pressed="false">Middle East</button>
-      <button type="button" data-mk="compare" aria-pressed="false">Compare</button>
+      <button type="button" data-mk="compare" aria-pressed="false">Compare countries</button>
       <span>Middle East only:</span>
       <button type="button" data-mk="United Arab Emirates" aria-pressed="false">UAE</button>
       <button type="button" data-mk="Saudi Arabia" aria-pressed="false">Saudi Arabia</button>
@@ -291,6 +291,10 @@ tr.old td{opacity:.6}
 </main>
 
 <button class="help-fab" id="howBtn" type="button" aria-haspopup="dialog" aria-controls="how" aria-label="How this was built" title="How this was built">?</button>
+<dialog class="how dash" id="dashDlg" aria-labelledby="dashH">
+  <div class="how-head"><h2 id="dashH">Data jobs explorer</h2><button class="how-close" type="button" id="dashClose">Close</button></div>
+  <div class="how-body" style="display:block"><div id="dashHost"></div></div>
+</dialog>
 <dialog class="how" id="termsDlg" aria-labelledby="termsH">
   <div class="how-head"><h2 id="termsH">Terms and legal information</h2><button class="how-close" type="button" id="termsClose">Close</button></div>
   <div class="how-body">
@@ -493,6 +497,7 @@ def skills(text):
 </dialog>
 
 <script src="countries.js" defer></script>
+<script src="dashboard.js" defer></script>
 <script>
 // The jobs server pushes postings.json/csv next to this page after each collection.
 const BASE = new URL("./", location.href).href;

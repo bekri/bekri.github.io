@@ -195,9 +195,15 @@ fetch("countries.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   picked = ["Morocco", "France", MIDDLE];
   $("go").disabled = false;
   show(document.querySelector("#mkSeg [aria-pressed=true]").dataset.mk);
+  fromHash();
 }).catch(() => { $("out").replaceChildren(el("p", {class: "lede"}, "The country data could not be loaded.")); });
 
 const seg = document.getElementById("mkSeg");
+function fromHash() {
+  const b = location.hash === "#compare" && seg.querySelector('[data-mk="compare"]');
+  if (b) b.click();
+}
+addEventListener("hashchange", fromHash);
 seg.addEventListener("click", e => {
   const b = e.target.closest("button[data-mk]");
   if (!b) return;

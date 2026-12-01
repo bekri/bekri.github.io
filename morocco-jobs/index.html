@@ -177,6 +177,7 @@ tr.old td{opacity:.6}
 .diagram .ahd{fill:var(--accent)}
 .swipe{display:none}
 @media (max-width:660px){.swipe{display:block}}
+#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .hero .lede{display:none}body.mk-other .meta>:not(a[href="dashboard.html"]){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
 </style>
 </head>
 <body>
@@ -192,7 +193,6 @@ tr.old td{opacity:.6}
     <h1>Who hires <em>data people</em> in Morocco?</h1>
     <p class="lede">Data analyst and data scientist job ads from LinkedIn, Indeed, Rekrute, Emploi.ma and Jooble, collected every 6 hours.</p>
     <div class="meta">
-      <a class="ghost" href="compare.html">Compare countries</a>
       <a class="ghost" href="dashboard.html">Dashboard</a>
       <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
       <a class="ghost" href="postings.csv" download>Download CSV</a>
@@ -200,6 +200,20 @@ tr.old td{opacity:.6}
       <span class="msg" id="refreshMsg" role="status" aria-live="polite"></span>
     </div>
   </section>
+
+  <div id="mkWrap">
+    <div class="seg" id="mkSeg" role="group" aria-label="Market">
+      <span>Market</span>
+      <button type="button" data-mk="Morocco" aria-pressed="true">Morocco</button>
+      <button type="button" data-mk="France" aria-pressed="false">France</button>
+      <button type="button" data-mk="Middle East (UAE + Saudi Arabia)" aria-pressed="false">Middle East</button>
+      <button type="button" data-mk="compare" aria-pressed="false">Compare</button>
+      <span>Middle East only:</span>
+      <button type="button" data-mk="United Arab Emirates" aria-pressed="false">UAE</button>
+      <button type="button" data-mk="Saudi Arabia" aria-pressed="false">Saudi Arabia</button>
+    </div>
+    <div id="mkOut" hidden></div>
+  </div>
 
   <div class="status" id="status" hidden></div>
 
@@ -478,6 +492,7 @@ def skills(text):
   </div>
 </dialog>
 
+<script src="countries.js" defer></script>
 <script>
 // The jobs server pushes postings.json/csv next to this page after each collection.
 const BASE = new URL("./", location.href).href;

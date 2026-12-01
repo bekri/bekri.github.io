@@ -164,6 +164,19 @@ tr.old td{opacity:.6}
   .help-fab{width:46px;height:46px;font-size:22px}
 }
 .more[hidden],.active[hidden]{display:none}
+.diagram{overflow-x:auto;margin:0 -6px}
+.diagram svg{display:block;width:100%;min-width:640px;height:auto}
+.diagram .grp{fill:none;stroke:var(--accent);stroke-opacity:.45;stroke-dasharray:6 5}
+.diagram .gl{text-anchor:start;fill:var(--accent);font-size:12px;font-weight:600}
+.diagram .nd rect{fill:var(--bg);stroke:var(--line)}
+.diagram .nd.ext rect{fill:#151a16;stroke:rgba(159,199,232,.45)}
+.diagram text{fill:var(--text);font:600 13px Manrope,sans-serif;text-anchor:middle}
+.diagram text.sm{fill:var(--muted);font-weight:400;font-size:11px}
+.diagram text.lb{text-anchor:start;fill:var(--accent);font-size:11px;font-weight:600}
+.diagram .ar{fill:none;stroke:var(--accent);stroke-width:1.5}
+.diagram .ahd{fill:var(--accent)}
+.swipe{display:none}
+@media (max-width:660px){.swipe{display:block}}
 </style>
 </head>
 <body>
@@ -289,6 +302,20 @@ tr.old td{opacity:.6}
         <li><b>Publish</b><span>two data files are sent to GitHub</span></li>
         <li><b>Show</b><span>this page and Power BI read those files</span></li>
       </ol>
+    </section>
+
+    <section>
+      <div class="diagram"><svg viewBox="0 0 760 530" role="img" aria-labelledby="dgT dgD">
+        <title id="dgT">How the parts connect</title>
+        <desc id="dgD">On the Oracle server, a systemd timer, or the button through Cloudflare, the tunnel and FastAPI, starts job.py. The collectors request ads from the TinyFish Search API (LinkedIn, Emploi.ma, Rekrute), the Jooble API and HasData (Indeed), and save them in SQLite, which backup.py copies daily. publish.py cleans the data and pushes JSON and CSV to GitHub Pages, which serves this page and Power BI.</desc>
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs>
+        <rect class="grp" x="20" y="22" width="420" height="420" rx="12"/>
+        <text class="gl" x="36" y="44">Oracle Cloud server · Ubuntu 24.04 · no port opened for this project</text>
+        <g class="nd"><rect x="40" y="60" width="170" height="46" rx="8"/><text x="125" y="80">systemd timer</text><text class="sm" x="125" y="96">every 6 hours</text></g><g class="nd"><rect x="250" y="60" width="170" height="46" rx="8"/><text x="335" y="80">cloudflared</text><text class="sm" x="335" y="96">tunnel.py</text></g><g class="nd"><rect x="40" y="140" width="170" height="46" rx="8"/><text x="125" y="160">job.py</text><text class="sm" x="125" y="176">one run at a time (lock)</text></g><g class="nd"><rect x="250" y="140" width="170" height="46" rx="8"/><text x="335" y="160">FastAPI + Uvicorn</text><text class="sm" x="335" y="176">/refresh · /status</text></g><g class="nd"><rect x="40" y="220" width="170" height="46" rx="8"/><text x="125" y="240">Collectors</text><text class="sm" x="125" y="256">one connector per source</text></g><g class="nd"><rect x="40" y="300" width="170" height="46" rx="8"/><text x="125" y="320">SQLite</text><text class="sm" x="125" y="336">labour_market.db</text></g><g class="nd"><rect x="250" y="300" width="170" height="46" rx="8"/><text x="335" y="320">publish.py</text><text class="sm" x="335" y="336">clean, merge, export</text></g><g class="nd"><rect x="40" y="380" width="170" height="46" rx="8"/><text x="125" y="400">backup.py</text><text class="sm" x="125" y="416">daily copy, last 14 kept</text></g><g class="nd ext"><rect x="520" y="60" width="170" height="46" rx="8"/><text x="605" y="80">Cloudflare edge</text><text class="sm" x="605" y="96">temporary HTTPS address</text></g><g class="nd ext"><rect x="520" y="130" width="170" height="46" rx="8"/><text x="605" y="150">TinyFish Search API</text><text class="sm" x="605" y="166">LinkedIn · Emploi.ma · Rekrute</text></g><g class="nd ext"><rect x="520" y="190" width="170" height="46" rx="8"/><text x="605" y="210">Jooble API</text><text class="sm" x="605" y="226">Moroccan listings</text></g><g class="nd ext"><rect x="520" y="250" width="170" height="46" rx="8"/><text x="605" y="270">HasData</text><text class="sm" x="605" y="286">Indeed listings</text></g><g class="nd ext"><rect x="520" y="330" width="170" height="46" rx="8"/><text x="605" y="350">GitHub repo → Pages</text><text class="sm" x="605" y="366">postings.json · .csv</text></g><g class="nd ext"><rect x="520" y="430" width="170" height="46" rx="8"/><text x="605" y="450">Visitor's browser</text><text class="sm" x="605" y="466">this page</text></g><g class="nd ext"><rect x="250" y="460" width="170" height="46" rx="8"/><text x="335" y="480">Power BI</text><text class="sm" x="335" y="496">Get data → Web</text></g>
+        <path class="ar" d="M125 106V138" marker-end="url(#ah)"/><path class="ar" d="M335 106V138" marker-end="url(#ah)"/><path class="ar" d="M248 163H212" marker-end="url(#ah)"/><path class="ar" d="M125 186V218" marker-end="url(#ah)"/><path class="ar" d="M212 243H470V153H518" marker-end="url(#ah)"/><path class="ar" d="M470 213H518" marker-end="url(#ah)"/><path class="ar" d="M470 273H518" marker-end="url(#ah)"/><path class="ar" d="M125 266V298" marker-end="url(#ah)"/><path class="ar" d="M212 323H248" marker-end="url(#ah)"/><path class="ar" d="M125 346V378" marker-end="url(#ah)"/><path class="ar" d="M422 323L518 350" marker-end="url(#ah)"/><path class="ar" d="M605 376V428" marker-end="url(#ah)"/><path class="ar" d="M518 366L422 476" marker-end="url(#ah)"/><path class="ar" d="M692 453H725V83H692" marker-end="url(#ah)"/><path class="ar" d="M518 83H422" marker-end="url(#ah)"/>
+        <text class="lb" x="300" y="237">requests</text><text class="lb" x="436" y="318">git push</text><text class="lb" x="434" y="77">tunnel</text><text class="lb" x="614" y="406">reads files</text><text class="lb" x="734" y="230" transform="rotate(90 734 230)">Check for new ads button</text>
+      </svg></div>
+      <p class="note swipe">Swipe sideways to see the whole diagram.</p>
     </section>
 
     <section>

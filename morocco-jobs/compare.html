@@ -129,11 +129,24 @@ function render() {
   const lines = [
     "Numbers: " + cs.map(c => `${c.name} ${c.postings}`).join(", ") + ".",
     ...cs.map(c => `${c.name}: ${top(c, x => x.skills).map(([s, n]) => `${s} ${pct(n, c.postings)}%`).join(", ") || "no skills found"}; ` +
-      (c.experience_stated ? `years stated in ${c.experience_stated} postings, most often ${BANDS[top(c, x => x.experience)[0][0]]}.` : "no years stated.")),
+      (c.experience_stated ? `years stated in ${c.experience_stated} ${c.experience_stated === 1 ? "posting" : "postings"}, most often ${BANDS[top(c, x => x.experience)[0][0]]}.` : "no years stated.")),
+  ];
+  const lead = c => top(c, x => x.skills).map(([s]) => s);
+  const shared = lead(cs[0]).filter(s => cs.every(c => lead(c).includes(s)));
+  const thin = cs.filter(c => c.with_skills < 10).map(c => `${c.name} (${c.with_skills} of ${c.postings})`);
+  const sizes = cs.map(c => c.postings), big = Math.max(...sizes), small = Math.min(...sizes);
+  const verdict = [
+    `Size: the markets differ. ${cs.find(c => c.postings === big).name} has ${big} postings and ${cs.find(c => c.postings === small).name} has ${small}, about ${(big / Math.max(1, small)).toFixed(1)} times as many.`,
+    shared.length ? `Skills: the most named skills overlap (${shared.join(", ")} ${shared.length > 1 ? "are" : "is"} in every selected top three), so the markets look similar in what they ask for.`
+      : "Skills: the three most named skills are different in each selected country, so the markets look different in what they ask for.",
+    thin.length ? `Reliability: few postings carry a skill (${thin.join(", ")}), so skill differences are indicative only.` : "Reliability: every selected country has at least 10 postings with a skill found.",
+    cs.filter(c => c.experience_stated >= 5).length > 1 ? "Years of experience: stated in several countries, see the chart for the bands."
+      : "Years of experience: stated in too few postings (under 5) to compare more than one country.",
   ];
   const panel = (title, sub, ...kids) => el("section", {class: "panel", style: "margin-bottom:16px"}, el("h2", {}, title), el("p", {class: "sub"}, sub), ...kids);
   $("out").replaceChildren(
     panel("Differences", "", el("ul", {style: "padding-left:18px;color:var(--muted)"}, ...lines.map(l => el("li", {}, l)))),
+    panel("Are the markets similar or different?", "", el("ul", {style: "padding-left:18px;color:var(--muted)"}, ...verdict.map(l => el("li", {}, l)))),
     panel("Postings", "Data analyst and data scientist postings after removing repeats", 
       postingsChart(cs)),
     panel("Skills asked", "Share of postings naming the skill (top 8)", key(cs),

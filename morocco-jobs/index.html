@@ -99,28 +99,19 @@ dialog.how::backdrop{background:rgba(8,10,9,.72);backdrop-filter:blur(3px)}
 .how-body h3{font-size:16px;font-weight:600;margin-bottom:6px;color:var(--text)}
 .how-body h3 span{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
 .how-body ul,.how-body ol{padding-left:18px;display:grid;gap:4px}
-.flow{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.flow li{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--text)!important}
-.flow li.arrow{background:none;border:0;padding:0;color:var(--accent)!important}
-.diagram{overflow-x:auto;margin:0 -6px}
-.diagram svg{display:block;width:100%;min-width:620px;height:auto}
-.diagram .grp{fill:none;stroke:var(--accent);stroke-opacity:.45;stroke-dasharray:6 5}
-.diagram .gl{text-anchor:start;fill:var(--accent);font-size:12px;font-weight:600}
-.diagram .nd rect{fill:var(--bg);stroke:var(--line)}
-.diagram .nd.ext rect{fill:#151a16;stroke:rgba(159,199,232,.45)}
-.diagram text{fill:var(--text);font:600 13px Manrope,sans-serif;text-anchor:middle}
-.diagram text.sm{fill:var(--muted);font-weight:400;font-size:11px}
-.diagram text.lb{text-anchor:start;fill:var(--accent);font-size:11px;font-weight:600}
-.diagram .ar{fill:none;stroke:var(--accent);stroke-width:1.5}
-.diagram .ar.dash{stroke-dasharray:4 4;stroke:var(--muted)}
-.diagram .ahd{fill:var(--accent)}
 .scripts th{font-weight:400;white-space:nowrap;padding-right:16px}
 .scripts td{color:var(--muted)}
 pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;overflow-x:auto;margin-top:8px}
 pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);white-space:pre;word-break:normal}
-.swipe{display:none}
-@media (max-width:660px){.swipe{display:block}}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.flow{list-style:none;padding:0!important;margin-top:12px;counter-reset:step;display:grid;gap:6px}
+.how-body .flow li{display:flex;flex-wrap:wrap;gap:4px 10px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;counter-increment:step}
+.flow li::before{content:counter(step);color:var(--accent);font-weight:700}
+.flow b{color:var(--text);min-width:4.5em}
+.how-body th,.how-body td{font-size:14px}
+.how-head h2{min-width:0}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
+.foot button{font:600 14px Manrope,sans-serif;color:var(--muted);background:none;border:0;padding:8px 0;min-height:44px;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
@@ -222,8 +213,17 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
     <p class="note">Skill counts are approximate. Some sources only expose a short extract of each ad, so skills and experience are missing for many postings.</p>
   </section>
 
-  <section class="about" id="terms" aria-labelledby="termsH">
-    <h2 id="termsH">Terms and legal information</h2>
+  <footer class="foot">
+    <button type="button" id="howLink" aria-haspopup="dialog" aria-controls="how">How it's built</button>
+    <button type="button" id="termsBtn" aria-haspopup="dialog" aria-controls="termsDlg">Terms and legal information</button>
+  </footer>
+</main>
+
+<button class="help-fab" id="howBtn" type="button" aria-haspopup="dialog" aria-controls="how" aria-label="How this was built" title="How this was built">?</button>
+<dialog class="how" id="termsDlg" aria-labelledby="termsH">
+  <div class="how-head"><h2 id="termsH">Terms and legal information</h2><button class="how-close" type="button" id="termsClose">Close</button></div>
+  <div class="how-body">
+    
     <p><b>Purpose.</b> This is a school project for education and research. It is not commercial: it has no ads, no accounts, no payments and no product for sale.</p>
     <p><b>Where the data comes from.</b> Job information comes from three services. The TinyFish Search API provides search results about postings on LinkedIn and Emploi.ma, and the collector does not open those websites directly. The Jooble API (the Moroccan Jooble site, with an API key issued to me) provides job listings that Jooble collects from other sites, and each posting keeps the name of the site Jooble reports. Indeed job listings come from HasData, a paid third-party API, and I do not collect from Indeed myself. Only job title, company, city, date and a link are shown for them, with no ad text. Rekrute listings are also found through the TinyFish Search API, without opening rekrute.com. Only short facts and a link are shown for them, with no ad text.</p>
     <p><b>What is collected and shown.</b> Only short factual fields: job title, employer, city, skills and experience found in the text, posting date and the link to the original ad. Complete job descriptions, logos and images are not reproduced. The downloadable CSV also contains the short extract of text that the search results provided.</p>
@@ -231,135 +231,178 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
     <p><b>Permissions and rules.</b> I have not asked LinkedIn, Emploi.ma, Jooble or Indeed for permission. I have not reviewed the terms of LinkedIn or Emploi.ma. Jooble's terms say its content may not be copied for republication and do not say how the API may be used, so only short facts and a link are shown for Jooble postings. I looked at the terms and robots.txt rules of Indeed and Rekrute, and at EU text and data mining rules and one US court decision, as background. I do not claim that this project is legally compliant with any site's terms or any law, and none of this is legal advice. I am responsible for the project and for the decision to publish it.</p>
     <p><b>Personal information.</b> I do not intentionally collect personal data about candidates or recruiters. I have not audited every posting for personal data.</p>
     <p><b>Limits.</b> Data may be old, incomplete or wrong, and some ads may have been removed since. Skills and experience are found by simple text patterns and are missing for many postings. Do not rely on this page for decisions about employment.</p>
-  </section>
-</main>
+  </div>
+</dialog>
 
-<button class="help-fab" id="howBtn" type="button" aria-haspopup="dialog" aria-controls="how" aria-label="How this was built" title="How this was built">?</button>
 <dialog class="how" id="how" aria-labelledby="howTitle">
   <div class="how-head"><h2 id="howTitle">How it's built</h2><button class="how-close" type="button" id="howClose">Close</button></div>
   <div class="how-body">
     <section>
-      <div class="diagram"><svg viewBox="0 0 740 466" role="img" aria-labelledby="dgT dgD">
-        <title id="dgT">How the parts connect</title>
-        <desc id="dgD">On the Oracle server, a systemd timer or a button press through the Cloudflare tunnel and FastAPI starts job.py. The collectors query the TinyFish Search API, which indexes LinkedIn and Emploi.ma, and save to SQLite. publish.py pushes JSON and CSV with git to the GitHub repo, and GitHub Pages serves them to this page in the browser and to Power BI.</desc>
-        <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs>
-        <rect class="grp" x="20" y="22" width="410" height="346" rx="12"/>
-        <text class="gl" x="36" y="44">Oracle Cloud server · Ubuntu 24.04 · no port opened for this project</text>
-        <g class="nd"><rect x="40" y="60" width="170" height="46" rx="8"/><text x="125" y="80">systemd timer</text><text class="sm" x="125" y="96">every 6 hours</text></g><g class="nd"><rect x="240" y="60" width="170" height="46" rx="8"/><text x="325" y="80">cloudflared</text><text class="sm" x="325" y="96">tunnel.py</text></g><g class="nd"><rect x="40" y="140" width="170" height="46" rx="8"/><text x="125" y="160">job.py</text><text class="sm" x="125" y="176">one run at a time (lock)</text></g><g class="nd"><rect x="240" y="140" width="170" height="46" rx="8"/><text x="325" y="160">FastAPI + Uvicorn</text><text class="sm" x="325" y="176">app/main.py · /refresh /status</text></g><g class="nd"><rect x="40" y="220" width="170" height="46" rx="8"/><text x="125" y="240">Collectors</text><text class="sm" x="125" y="256">linkedin.py · emploi.py</text></g><g class="nd"><rect x="40" y="300" width="170" height="46" rx="8"/><text x="125" y="320">SQLite</text><text class="sm" x="125" y="336">labour_market.db</text></g><g class="nd"><rect x="240" y="300" width="170" height="46" rx="8"/><text x="325" y="320">publish.py</text><text class="sm" x="325" y="336">JSON + CSV export</text></g><g class="nd ext"><rect x="500" y="60" width="170" height="46" rx="8"/><text x="585" y="80">Cloudflare edge</text><text class="sm" x="585" y="96">temporary HTTPS address</text></g><g class="nd ext"><rect x="500" y="140" width="170" height="46" rx="8"/><text x="585" y="160">LinkedIn · Emploi.ma</text><text class="sm" x="585" y="176">job listings</text></g><g class="nd ext"><rect x="500" y="220" width="170" height="46" rx="8"/><text x="585" y="240">TinyFish Search API</text><text class="sm" x="585" y="256">search index</text></g><g class="nd ext"><rect x="500" y="300" width="170" height="46" rx="8"/><text x="585" y="320">GitHub repo → Pages</text><text class="sm" x="585" y="336">bekri.github.io</text></g><g class="nd ext"><rect x="500" y="400" width="170" height="46" rx="8"/><text x="585" y="420">Visitor's browser</text><text class="sm" x="585" y="436">this page + button</text></g><g class="nd ext"><rect x="240" y="400" width="170" height="46" rx="8"/><text x="325" y="420">Power BI</text><text class="sm" x="325" y="436">Get data → Web</text></g>
-        <path class="ar" d="M125 106V138" marker-end="url(#ah)"/><path class="ar" d="M325 106V138" marker-end="url(#ah)"/><path class="ar" d="M238 163H212" marker-end="url(#ah)"/><path class="ar" d="M125 186V218" marker-end="url(#ah)"/><path class="ar" d="M125 266V298" marker-end="url(#ah)"/><path class="ar" d="M212 323H238" marker-end="url(#ah)"/><path class="ar" d="M412 323H498" marker-end="url(#ah)"/><path class="ar" d="M212 243H498" marker-end="url(#ah)"/><path class="ar dash" d="M585 218V188" marker-end="url(#ah)"/><path class="ar" d="M585 346V398" marker-end="url(#ah)"/><path class="ar" d="M498 340L412 410" marker-end="url(#ah)"/><path class="ar" d="M672 423H705V83H672" marker-end="url(#ah)"/><path class="ar" d="M498 83H412" marker-end="url(#ah)"/>
-        <text class="lb" x="440" y="236">search</text><text class="lb" x="433" y="316">git push</text><text class="lb" x="433" y="342">deploy key</text><text class="lb" x="440" y="76">tunnel</text><text class="lb" x="593" y="208">indexes</text><text class="lb" x="593" y="378">postings.json</text><text class="lb" x="460" y="386">postings.csv</text><text class="lb" x="714" y="214" transform="rotate(90 714 214)">Fetch button</text>
-      </svg></div>
-      <p class="note swipe">Swipe sideways to see the whole diagram.</p>
-      <p class="note">The diagram shows the TinyFish path. The newer sources (Jooble and Indeed through HasData) are called by the same collector run and follow the same road to GitHub.</p>
-      <p class="note">The postings that the page and Power BI show are read from GitHub. The button's request travels through Cloudflare and down a tunnel the server itself opened, so nothing connects directly to the server.</p>
-    </section>
-    <section>
-      <h3><span>00</span>Words to know first</h3>
-      <div class="tablewrap"><table class="scripts">
-        <tr><th scope="row">Server</th><td>A computer that stays on all the time and does work for you</td></tr>
-        <tr><th scope="row">API</th><td>A way for one program to ask another program for something. Like a waiter: you order, the waiter fetches it from the kitchen</td></tr>
-        <tr><th scope="row">API key</th><td>A private password that tells a service who is asking. Mine are kept in a <code>.env</code> file on the server and never on GitHub</td></tr>
-        <tr><th scope="row">Port</th><td>A numbered door into a server. No port was opened for this project</td></tr>
-        <tr><th scope="row">Database</th><td>An organised place where data is stored. Here it is SQLite, one file</td></tr>
-        <tr><th scope="row">git, push, repository</th><td>git records every change to a project folder (a repository). A push sends the latest changes to GitHub</td></tr>
-        <tr><th scope="row">Connector</th><td>One small script per source that fetches jobs and turns them into the same standard row</td></tr>
-        <tr><th scope="row">robots.txt</th><td>A public file where a website says what automated visitors may open</td></tr>
-        <tr><th scope="row">HTTP 403 and bot challenges</th><td>403 means the site refused a request. A CAPTCHA or "Just a moment" page is a check meant to stop automated visitors. I do not solve either, and I look for another legitimate route to the same jobs</td></tr>
-        <tr><th scope="row">Slicing and dicing</th><td>Slicing is filtering by one condition. Dicing is combining several, such as role, city and skill</td></tr>
-      </table></div>
-    </section>
-    <section>
-      <h3><span>01</span>The server</h3>
-      <p>Everything runs on my own Oracle Cloud virtual machine, running Ubuntu 24.04 with 1 GB of RAM. It hosts other projects too, so each part here is kept small. No port was opened for this project: its API listens only inside the server and is reached through the Cloudflare tunnel.</p>
-    </section>
-    <section>
-      <h3><span>02</span>Collecting the postings</h3>
-      <ul>
-        <li>A Python 3.12 collector gets data analyst and data scientist jobs in Morocco from several sources, each through its own connector: the <b>TinyFish Search API</b> for LinkedIn and Emploi.ma listings, the official <b>Jooble API</b> (a key for the Moroccan Jooble site), and Indeed through <b>HasData</b>, a paid third-party API. I do not open those sites myself and never log in to any of them.</li>
-        <li>A <b>Rekrute</b> connector finds Rekrute ads through the TinyFish Search API.</li>
-        <li>For each posting, it keeps the title, employer, city, date, link and a short extract of the ad.</li>
-        <li>Skills such as SQL, Power BI, Python, Excel and DAX, plus years of experience, are pulled from that extract by keyword matching. Because extracts are short, the skill counts are approximate.</li>
-      </ul>
-    </section>
-    <section>
-      <h3><span>03</span>The custom scripts</h3>
-      <div class="tablewrap"><table class="scripts">
-        <tbody>
-          <tr><th scope="row"><code>collectors/linkedin.py</code>, <code>emploi.py</code></th><td>Ask the TinyFish Search API for data jobs in Morocco from each site, and turn the results into rows</td></tr>
-          <tr><th scope="row"><code>config/sources.json</code></th><td>The switches for each source: on or off, shown on the page or kept private, with or without ad text</td></tr>
-          <tr><th scope="row"><code>collectors/</code> (one file per source)</th><td>The connectors for Jooble, Indeed (HasData) and Rekrute, in the same standard row format as the others</td></tr>
-          <tr><th scope="row"><code>collectors/common.py</code></th><td>Shared helpers: search, skill and experience extraction, city clean-up</td></tr>
-          <tr><th scope="row"><code>collectors/run.py</code></th><td>Runs every collector and saves to SQLite. One failing source never stops the others</td></tr>
-          <tr><th scope="row"><code>collectors/job.py</code></th><td>One full run (collect, then publish) behind a lock, used by both the timer and the button</td></tr>
-          <tr><th scope="row"><code>collectors/publish.py</code></th><td>Exports JSON and CSV and git-pushes them when they changed</td></tr>
-          <tr><th scope="row"><code>collectors/tunnel.py</code></th><td>Reads the tunnel's current address and publishes it for the button</td></tr>
-          <tr><th scope="row"><code>app/main.py</code></th><td>The FastAPI app: <code>POST /refresh</code> and <code>GET /status</code>, with a 30-minute limit</td></tr>
-        </tbody>
-      </table></div>
-      <p>Here is a simplified example of how skills are found in an ad's text:</p>
-      <pre><code>SKILLS = {"SQL": r"\bsql\b", "Power BI": r"power\s?bi",
-          "Python": r"\bpython\b", "Excel": r"\bexcel\b",
-          "DAX": r"\bdax\b", ...}
-
-def extract_skills(text):
-    text = text.lower()
-    return [name for name, pattern in SKILLS.items()
-            if re.search(pattern, text)]</code></pre>
-    </section>
-    <section>
-      <h3><span>04</span>Storing and scheduling</h3>
-      <ul>
-        <li>Postings are stored in <b>SQLite</b>, with the posting URL as a unique key so repeated runs never create duplicates.</li>
-        <li>A <b>systemd timer</b> runs the collector every 6 hours and catches up after downtime. A lock file makes sure two collections never overlap.</li>
-      </ul>
-    </section>
-    <section>
-      <h3><span>05</span>Publishing with GitHub</h3>
-      <ul>
-        <li>After each run, <code>publish.py</code> exports <code>postings.json</code> and <code>postings.csv</code>, commits them, and runs <b>git push</b> to this portfolio's GitHub repository, but only when the data changed.</li>
-        <li>The server authenticates with a <b>GitHub deploy key</b>: an SSH key created on the server whose public half is added in the repository's Settings, under Deploy keys, with write access. It works for this one repository only, needs no password or personal token, and can be revoked with one click.</li>
-        <li>The script only ever commits those two files, and it syncs to the latest version first, so edits made to the rest of the portfolio are never overwritten.</li>
-        <li><b>GitHub Pages</b> then publishes them next to this page within a minute or so. That makes GitHub the public "front door": visitors and Power BI read from GitHub, never from the server.</li>
-      </ul>
-    </section>
-    <section>
-      <h3><span>06</span>The "Fetch new data now" button</h3>
-      <ul>
-        <li>A tiny <b>FastAPI</b> app, served by <b>Uvicorn</b>, listens only inside the server. It has two actions: start a collection, and report its status.</li>
-        <li>A <b>Cloudflare quick tunnel</b> (cloudflared) connects <em>out</em> from the server and gives it a temporary HTTPS address. The server publishes that address in the JSON feed, so the button always knows where to call.</li>
-        <li>One fetch is allowed every 30 minutes, so the button can't be used to flood the server or burn the API quota. A fetch takes about 5 minutes.</li>
-      </ul>
-    </section>
-    <section>
-      <h3><span>07</span>This page and Power BI</h3>
-      <ul>
-        <li>The dashboard is plain HTML, CSS and JavaScript, with no libraries. It reads the JSON in your browser and draws the charts itself.</li>
-        <li>Power BI connects to the same CSV with Get data, then Web, so the report and the page always show the same data.</li>
-      </ul>
-      <div class="chips"><span class="tag">Oracle Cloud</span><span class="tag">Ubuntu 24.04</span><span class="tag">Python 3.12</span><span class="tag">TinyFish API</span><span class="tag">Jooble API</span><span class="tag">HasData API</span><span class="tag">httpx</span><span class="tag">SQLite</span><span class="tag">systemd</span><span class="tag">FastAPI</span><span class="tag">Uvicorn</span><span class="tag">Cloudflare Tunnel</span><span class="tag">Git</span><span class="tag">GitHub deploy key</span><span class="tag">GitHub Pages</span><span class="tag">Power BI</span></div>
-    </section>
-    <section>
-      <h3><span>08</span>Built step by step</h3>
-      <ol>
-        <li>Connected to the server over SSH with a key file, and looked around without changing anything.</li>
-        <li>Tested the sources. TinyFish Search worked. Direct requests to Rekrute and Emploi.ma were refused, so I did not use them directly.</li>
-        <li>Prepared a SQLite table with a unique link, so the same ad is never stored twice.</li>
-        <li>Wrote the collectors in Python (httpx for requests, python-dotenv for the keys), with text patterns for skills, cities and experience.</li>
-        <li>Scheduled a collection every 6 hours with a systemd service and timer.</li>
-        <li>Published two files, JSON and CSV, to GitHub with git over SSH and a deploy key.</li>
-        <li>Built this page with HTML, CSS and JavaScript on GitHub Pages, added through pull requests.</li>
-        <li>Added the "Fetch new data now" button: FastAPI, Uvicorn and a Cloudflare quick tunnel.</li>
-        <li>Added more sources as separate connectors with a settings file, then filters, a search box, duplicate removal and a Terms section.</li>
-        <li>Built with help from Claude, and checked by running real fetches and tests.</li>
+      <p>This page answers one question: who is hiring data analysts and data scientists in Morocco, and what do the ads ask for? A small program on a server collects job ads, tidies them, saves them and publishes the result here. The steps below follow one ad from a job site to this page.</p>
+      <ol class="flow">
+        <li><b>Search</b><span>job ads are requested from search services and APIs</span></li>
+        <li><b>Read</b><span>each result becomes one row with the same columns</span></li>
+        <li><b>Store</b><span>rows are saved in a database on the server</span></li>
+        <li><b>Clean</b><span>employer names are merged and repeated ads removed</span></li>
+        <li><b>Publish</b><span>two data files are sent to GitHub</span></li>
+        <li><b>Show</b><span>this page and Power BI read those files</span></li>
       </ol>
     </section>
+
     <section>
-      <h3><span>09</span>Sources and rules</h3>
+      <h3>Words used on this page</h3>
+      <div class="tablewrap"><table class="scripts">
+        <tr><th scope="row">Server</th><td>A computer that stays on all the time and runs programs</td></tr>
+        <tr><th scope="row">API</th><td>A way for one program to ask another for data, like ordering from a waiter instead of walking into the kitchen</td></tr>
+        <tr><th scope="row">API key</th><td>A private password that tells a service who is asking. Kept in a <code>.env</code> file on the server and never on GitHub</td></tr>
+        <tr><th scope="row">Database</th><td>An organised place to store data. Here it is SQLite, a database in a single file</td></tr>
+        <tr><th scope="row">Row, column</th><td>One job ad is a row. Title, employer and city are columns</td></tr>
+        <tr><th scope="row">JSON, CSV</th><td>Two plain file formats. The page reads JSON. Spreadsheets and Power BI read CSV</td></tr>
+        <tr><th scope="row">git, push</th><td>git records every change to a folder of files. A push sends the changes to GitHub</td></tr>
+        <tr><th scope="row">Port, tunnel</th><td>A port is a numbered door into a server. A tunnel is a connection the server opens outwards, so no new door is needed</td></tr>
+      </table></div>
+    </section>
+
+    <section>
+      <h3>1. The server and its schedule</h3>
+      <p>An Oracle Cloud virtual machine with 1 GB of RAM runs Ubuntu 24.04 and Python 3.12. It hosts other projects too, so this one is kept small.</p>
       <ul>
-        <li>Each source has its own on and off switch, so one can be replaced without touching the others.</li>
-        <li>If a request gets a 403 or a bot check, I record it and look for another legitimate route to the same jobs: a search index, an official API, an employer's own job board or a data provider. A refusal on one route does not close a source. I do not solve CAPTCHAs, spoof browsers or rotate proxies.</li>
-        <li>Only short facts and a link back to the original ad are shown. The Terms and legal information section at the bottom of the page explains this and does not claim legal compliance.</li>
+        <li>A <b>systemd timer</b>, the Linux scheduler that does the job of cron, starts a collection every 6 hours. If the server was off, it catches up afterwards.</li>
+        <li>A <b>lock file</b> allows only one collection at a time.</li>
+        <li>One collection takes about 8 to 10 minutes, mostly because it pauses between requests.</li>
       </ul>
+    </section>
+
+    <section>
+      <h3>2. Where the ads come from</h3>
+      <p>Each source has its own small script, called a connector. The job sites are not opened directly and no account is used on them.</p>
+      <div class="tablewrap"><table>
+        <thead><tr><th scope="col">Source</th><th scope="col">How it is read</th><th scope="col">How much</th></tr></thead>
+        <tbody>
+          <tr><td>LinkedIn</td><td>TinyFish Search API, a search engine for programs</td><td>8 search phrases, up to 3 result pages each</td></tr>
+          <tr><td>Emploi.ma</td><td>TinyFish Search API</td><td>8 phrases, up to 3 pages each</td></tr>
+          <tr><td>Rekrute</td><td>TinyFish Search API</td><td>8 phrases, once for the last 30 days and once without a date limit</td></tr>
+          <tr><td>Jooble</td><td>Jooble's official API for Morocco</td><td>4 phrases, at most every 6 hours</td></tr>
+          <tr><td>Indeed</td><td>HasData, a paid service that returns Indeed listings</td><td>3 requests once a day, at most 90 a month</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>Employer search.</b> A second pass looks for data jobs at 10 chosen employers, listed in a text file, among LinkedIn, Emploi.ma and Rekrute results. Each ad found is labelled with the site it is on.</p>
+      <p><b>Refusals.</b> If a service refuses a request or shows a bot check, it is recorded and not forced. Connectors for some employer job boards exist but are switched off.</p>
+    </section>
+
+    <section>
+      <h3>3. Turning a result into a row</h3>
+      <p>Search results are messy, so each connector pulls out the same facts: job title, employer, city, posting date and link.</p>
+      <ul>
+        <li><b>Which jobs are kept.</b> Only titles that read as data analyst (including "analyste de données" and business intelligence analyst) or data scientist. Other titles are discarded.</li>
+        <li><b>City.</b> The place is matched against a list of Moroccan cities. Casablanca district names from Indeed count as Casablanca.</li>
+        <li><b>Skills.</b> The title and any short extract are searched for 16 words and phrases, such as SQL, Python, Power BI, Excel, R and Machine Learning. "Statistics" is not counted when it only names a degree.</li>
+        <li><b>Experience.</b> A number of years is kept only when it appears next to the word "experience".</li>
+      </ul>
+      <p>A simplified version of the skill search:</p>
+      <pre><code>SKILLS = {"SQL": r"\bSQL\b", "Python": r"\bpython\b",
+          "Power BI": r"\bpower[\s-]?bi\b"}
+
+def skills(text):
+    return [name for name, pattern in SKILLS.items()
+            if re.search(pattern, text, re.I)]</code></pre>
+      <p>Example: "Data Analyst, SQL and PowerBI required" gives <code>SQL, Power BI</code>.</p>
+    </section>
+
+    <section>
+      <h3>4. Storing the rows</h3>
+      <p>Rows go into <b>SQLite</b>. The link of each ad must be unique, so collecting the same link again adds nothing. The stored row is not updated afterwards.</p>
+    </section>
+
+    <section>
+      <h3>5. Cleaning before publishing</h3>
+      <ul>
+        <li><b>One name per employer.</b> Differences in capitals, accents, spaces and punctuation are ignored, and a short list maps other variants. "Société Générale Maroc" is counted as "Société Générale".</li>
+        <li><b>Repeated ads.</b> The same employer, city and title count as one ad, even from two sites. If one copy has no city, it is removed when employer, title and date match.</li>
+        <li><b>Ads with no named employer</b> are all kept, because there is no safe way to compare them.</li>
+      </ul>
+      <p>The database keeps every row. Cleaning only affects what is published, so the number here is smaller than the number collected.</p>
+    </section>
+
+    <section>
+      <h3>6. Publishing</h3>
+      <ul>
+        <li><code>publish.py</code> writes <code>postings.json</code> and <code>postings.csv</code> and pushes them to this website's GitHub repository, only when something changed.</li>
+        <li>It signs in with a <b>deploy key</b> that works for this one repository.</li>
+        <li><b>GitHub Pages</b> serves the files within a few minutes. Visitors read them from GitHub, not from the server.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>7. The "Fetch new data now" button and the API</h3>
+      <p>A small <b>FastAPI</b> program, run by <b>Uvicorn</b>, listens only inside the server. A <b>Cloudflare quick tunnel</b> gives it a temporary web address, which the server writes into the data file so the button can find it.</p>
+      <div class="tablewrap"><table class="scripts">
+        <tr><th scope="row"><code>POST /refresh</code></th><td>Starts a collection. It answers "started", "already running" or "wait": one start is allowed every 30 minutes</td></tr>
+        <tr><th scope="row"><code>GET /status</code></th><td>Says whether a collection is running, how the last one ended, and the state of the Indeed connection</td></tr>
+      </table></div>
+    </section>
+
+    <section>
+      <h3>8. This page</h3>
+      <p>Plain HTML, CSS and JavaScript with no chart library. The browser downloads the JSON file, applies your filters and draws the bars itself. Each posting links to its original ad.</p>
+    </section>
+
+    <section>
+      <h3>9. Using the data in Power BI</h3>
+      <ol>
+        <li>Choose <b>Get data</b>, then <b>Web</b>.</li>
+        <li>Paste the address ending in <code>postings.csv</code>, shown on the main page.</li>
+        <li>In Power Query, set <code>posted_at</code> to a date.</li>
+        <li>To count skills, duplicate the query, keep <code>id</code> and <code>skills</code>, and split <code>skills</code> by comma into rows. Link it to the main table on <code>id</code>.</li>
+        <li>Press <b>Refresh</b> later to load newer data.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h3>10. Backups and checks</h3>
+      <ul>
+        <li>The database is copied once a day and the last 14 copies are kept. They are on the same server, so they protect against mistakes, not against losing the machine.</li>
+        <li>Self-tests check the connectors, duplicate removal, publishing and backup without using the real services.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>11. The scripts</h3>
+      <div class="tablewrap"><table class="scripts">
+        <tr><th scope="row"><code>collectors/linkedin.py</code>, <code>emploi.py</code>, <code>rekrute.py</code></th><td>Read search results for each site</td></tr>
+        <tr><th scope="row"><code>collectors/jooble.py</code>, <code>indeed.py</code></th><td>Call Jooble and HasData</td></tr>
+        <tr><th scope="row"><code>collectors/employers.py</code></th><td>The employer search, using <code>config/employers.txt</code></td></tr>
+        <tr><th scope="row"><code>collectors/common.py</code></th><td>Shared search, skill, experience and city rules</td></tr>
+        <tr><th scope="row"><code>collectors/run.py</code></th><td>Runs every connector and saves the rows. One failing source does not stop the others</td></tr>
+        <tr><th scope="row"><code>collectors/publish.py</code></th><td>Cleans, exports and pushes the data</td></tr>
+        <tr><th scope="row"><code>collectors/job.py</code></th><td>One full run, used by the timer and the button</td></tr>
+        <tr><th scope="row"><code>collectors/backup.py</code></th><td>The daily database copy</td></tr>
+        <tr><th scope="row"><code>collectors/tunnel.py</code>, <code>app/main.py</code></th><td>The tunnel and the two-address API</td></tr>
+        <tr><th scope="row"><code>config/sources.json</code></th><td>The switches for each source: on or off, published or not, with or without ad text</td></tr>
+      </table></div>
+    </section>
+
+    <section>
+      <h3>12. What the numbers can and cannot say</h3>
+      <ul>
+        <li>This is a sample of ads found by fixed search phrases, not the whole job market.</li>
+        <li>Most results give only a short extract, so skills and experience are missing for most ads. Salary is not available.</li>
+        <li>Some ads are old or have no date, and a closed ad is not detected.</li>
+        <li>Collection started recently, so the data does not show a trend over time.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>How it was built</h3>
+      <ol>
+        <li>Connected to the server over SSH with a key file and looked around without changing anything.</li>
+        <li>Tested the sources. Direct requests to Rekrute and Emploi.ma were refused, so search and API services are used instead.</li>
+        <li>Created the SQLite table, wrote the first connectors and scheduled them.</li>
+        <li>Published JSON and CSV to GitHub and built this page.</li>
+        <li>Added the fetch button, more sources, filters, duplicate removal, name merging and backups.</li>
+        <li>Built with help from Claude, and checked by running real fetches and tests.</li>
+      </ol>
+      <div class="chips"><span class="tag">Oracle Cloud</span><span class="tag">Ubuntu 24.04</span><span class="tag">Python 3.12</span><span class="tag">systemd</span><span class="tag">TinyFish API</span><span class="tag">Jooble API</span><span class="tag">HasData API</span><span class="tag">httpx</span><span class="tag">SQLite</span><span class="tag">FastAPI</span><span class="tag">Uvicorn</span><span class="tag">Cloudflare Tunnel</span><span class="tag">Git</span><span class="tag">GitHub Pages</span><span class="tag">Power BI</span></div>
     </section>
   </div>
 </dialog>
@@ -544,7 +587,12 @@ const how = $("how");
 $("howBtn").addEventListener("click", () => how.showModal());
 $("howClose").addEventListener("click", () => how.close());
 how.addEventListener("click", (e) => { if (e.target === how) how.close(); });  // click on backdrop
-how.addEventListener("close", () => $("howBtn").focus());
+$("howLink").addEventListener("click", () => how.showModal());
+const terms = $("termsDlg");
+$("termsBtn").addEventListener("click", () => terms.showModal());
+$("termsClose").addEventListener("click", () => terms.close());
+terms.addEventListener("click", (e) => { if (e.target === terms) terms.close(); });
+if (location.hash === "#terms") terms.showModal();
 
 // The server publishes its current Cloudflare quick-tunnel address in the feed; it changes when the tunnel restarts.
 function refreshUrl() {

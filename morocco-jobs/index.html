@@ -112,6 +112,58 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
 .how-head h2{min-width:0}
 .foot{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
 .foot button{font:600 14px Manrope,sans-serif;color:var(--muted);background:none;border:0;padding:8px 0;min-height:44px;text-decoration:underline;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero{padding:clamp(28px,6vh,64px) 0 22px;gap:14px}
+h1{font-size:clamp(34px,5vw,64px)}
+.lede{font-size:17px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.ghost{font:600 13px Manrope,sans-serif;color:var(--text);background:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.ghost:disabled{opacity:.6;cursor:progress}
+@media (hover:hover){.ghost:hover{border-color:var(--accent)}}
+.msg{font-size:13px;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-bottom:26px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px 16px;display:grid;align-content:start;gap:2px;min-width:0}
+.fact b{font-size:clamp(30px,3.4vw,44px);font-weight:600;line-height:1.1;letter-spacing:-.015em;overflow-wrap:anywhere}
+.fact b.word{font-size:clamp(24px,2.6vw,32px);line-height:1.2;padding:4px 0 2px}
+.fact span{font-size:15px}
+.fact small{font-size:13px;color:var(--muted);margin-top:6px}
+.fact:first-child b{color:var(--accent)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.find input{font:500 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;width:min(300px,100%)}
+.find{flex:0 1 300px}
+.more{display:flex;flex-wrap:wrap;gap:12px 16px;padding:0 0 16px}
+.active{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0 0;border-top:1px solid var(--line)}
+.chip{font:600 13px Manrope,sans-serif;color:var(--bg);background:var(--accent);border:0;border-radius:999px;padding:6px 12px;min-height:32px;cursor:pointer}
+.chip b{font-weight:700;margin-left:6px}
+.clear{font:600 13px Manrope,sans-serif;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer;min-height:32px;padding:0 6px}
+#charts{margin-top:20px}
+.bars li{display:block}
+.bar{box-sizing:border-box;width:calc(100% + 12px);margin:0 -6px;display:grid;grid-template-columns:minmax(90px,38%) 1fr 3ch;gap:12px;align-items:center;font:inherit;font-size:14px;color:var(--text);text-align:left;background:none;border:0;border-radius:6px;padding:4px 6px;cursor:pointer}
+@media (hover:hover){.bar:hover{background:rgba(240,240,231,.05)}}
+.bar[aria-pressed="true"]{background:rgba(213,234,146,.12)}
+.bar[aria-pressed="true"] .name{color:var(--accent);font-weight:600}
+.bars .val{font-variant-numeric:normal;font-feature-settings:normal;color:var(--text)}
+.panel .note{margin-top:14px}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 24px}
+#list{margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:0 4px;margin-top:4px}
+.posted small{display:block;color:var(--muted);font-size:12px}
+.none{color:var(--muted)}
+tr.old td{opacity:.6}
+.moreRows{margin-top:16px}
+.foot a{font:600 14px Manrope,sans-serif;color:var(--muted);padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:700px){
+  #list table,#list tbody{display:block}
+  #list thead{display:none}
+  #list tr{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  #list td{border:0;padding:0}
+  #list td.role,#list td.skills{grid-column:1/-1}
+  #list td.skills:empty{display:none}
+  #list td[data-l]::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  #list .tablewrap{overflow:visible}
+  .help-fab{width:46px;height:46px;font-size:22px}
+}
+.more[hidden],.active[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -125,97 +177,87 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
   <section class="hero">
     <p class="kicker">Data &middot; Live project &middot; ACSP</p>
     <h1>Who hires <em>data people</em> in Morocco?</h1>
-    <p class="lede">A live tracker of data analyst and data scientist postings across Morocco. A collector on my own Ubuntu server gathers new postings every 6 hours and publishes them here. The same feed powers a Power BI report.</p>
-    <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
-    <div class="refresh" id="refresh" hidden>
-      <button type="button" id="refreshBtn">Fetch new data now</button>
-      <span id="refreshMsg" role="status" aria-live="polite"></span>
+    <p class="lede">Data analyst and data scientist job ads from LinkedIn, Indeed, Rekrute, Emploi.ma and Jooble, collected every 6 hours.</p>
+    <div class="meta">
+      <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
+      <a class="ghost" href="postings.csv" download>Download CSV</a>
+      <button type="button" class="ghost" id="refreshBtn" hidden>Check for new ads</button>
+      <span class="msg" id="refreshMsg" role="status" aria-live="polite"></span>
     </div>
   </section>
 
   <div class="status" id="status" hidden></div>
 
-  <div class="controls" role="group" aria-label="Filters">
+  <section class="facts" id="facts" aria-label="Headline figures"></section>
+
+  <div class="toolbar" role="group" aria-label="Filters">
     <div class="seg" id="roleSeg"><span>Role</span>
       <button type="button" data-v="all" aria-pressed="true">All</button>
       <button type="button" data-v="Data Analyst" aria-pressed="false">Data Analyst</button>
       <button type="button" data-v="Data Scientist" aria-pressed="false">Data Scientist</button>
     </div>
-    <div class="seg" id="daysSeg"><span>Posted within</span>
+    <div class="seg" id="daysSeg"><span>Posted</span>
       <button type="button" data-v="30" aria-pressed="false">30 days</button>
       <button type="button" data-v="90" aria-pressed="false">90 days</button>
-      <button type="button" data-v="all" aria-pressed="true">All time</button>
+      <button type="button" data-v="365" aria-pressed="false">12 months</button>
+      <button type="button" data-v="all" aria-pressed="true">Any time</button>
     </div>
-    <label class="pick">Search<input type="search" id="fText" placeholder="Role, company, city, skill" autocomplete="off"></label>
+    <label class="find"><span class="sr">Search</span><input type="search" id="fText" placeholder="Search role, employer, city, skill" autocomplete="off"></label>
+    <button type="button" class="ghost" id="moreBtn" aria-expanded="false" aria-controls="more">More filters</button>
+  </div>
+  <div class="more" id="more" hidden>
     <label class="pick">City<select id="fCity"></select></label>
-    <label class="pick">Source<select id="fSource"></select></label>
     <label class="pick">Employer<select id="fEmp"></select></label>
     <label class="pick">Skill<select id="fSkill"></select></label>
-    <label class="pick">Experience<select id="fExp"></select></label>
-    <button type="button" class="reset" id="reset">Reset filters</button>
+    <label class="pick">Level<select id="fLevel"></select></label>
+    <label class="pick">Source<select id="fSource"></select></label>
   </div>
+  <div class="active" id="active" hidden></div>
 
-  <section class="kpis" aria-label="Key figures">
-    <div class="kpi"><b id="kPost">&ndash;</b><span>Postings</span></div>
-    <div class="kpi"><b id="kAna">&ndash;</b><span>Data Analyst</span></div>
-    <div class="kpi"><b id="kSci">&ndash;</b><span>Data Scientist</span></div>
-    <div class="kpi"><b id="kCity">&ndash;</b><span>Cities</span></div>
-    <div class="kpi"><b id="kEmp">&ndash;</b><span>Named employers</span></div>
-  </section>
-
-  <div class="grid">
+  <div class="grid" id="charts">
     <section class="panel">
-      <h2>Top skills</h2>
-      <p class="sub">Number of postings that ask for each skill</p>
+      <h2>Skills asked for</h2>
+      <p class="sub" id="skillSub"></p>
       <div class="legend"><span><i style="background:var(--accent)"></i>Data Analyst</span><span><i style="background:var(--sci)"></i>Data Scientist</span></div>
       <ol class="bars" id="skills"></ol>
-      <p class="note" id="skillNote"></p>
+      <p class="note">Most sources show only a short extract of each ad, so many skills are missed.</p>
     </section>
     <section class="panel">
       <h2>Who is hiring?</h2>
-      <p class="sub" id="empSub">Postings per named employer</p>
+      <p class="sub">Ads per employer</p>
       <ol class="bars" id="emps"></ol>
+      <p class="note" id="empNote"></p>
     </section>
     <section class="panel">
       <h2>Where</h2>
-      <p class="sub" id="citySub">Postings per city</p>
+      <p class="sub">Ads per city</p>
       <ol class="bars" id="cities"></ol>
+      <p class="note" id="cityNote"></p>
     </section>
     <section class="panel">
-      <h2>Experience asked</h2>
-      <p class="sub">Years of experience in the posting</p>
-      <ol class="bars" id="exp"></ol>
-    </section>
-    <section class="panel wide">
-      <h2>Latest postings</h2>
-      <p class="sub" id="tableSub">Newest first</p>
-      <div class="tablewrap"><table>
-        <thead><tr><th scope="col">Role</th><th scope="col">Employer</th><th scope="col">City</th><th scope="col">Skills</th><th scope="col">Posted</th><th scope="col">Source</th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table></div>
+      <h2>Level</h2>
+      <p class="sub">Read from the job title</p>
+      <ol class="bars" id="levels"></ol>
+      <p class="note" id="levelNote"></p>
     </section>
   </div>
+  <p class="hint">Click any bar to filter the whole page.</p>
 
-  <section class="panel" id="srcPanel" aria-labelledby="srcH" hidden style="margin-top:24px">
-    <h2 id="srcH">Indeed source status</h2>
-    <p class="sub">Collected through HasData, read live from the server</p>
-    <p id="srcMsg" role="status"></p>
-  </section>
-
-  <section class="about">
-    <h2>How it works</h2>
-    <ol>
-      <li>Every 6 hours, a Python collector on my Oracle Cloud Ubuntu server searches for data analyst and data scientist postings in Morocco. It gets LinkedIn and Emploi.ma listings from the TinyFish Search API, Moroccan listings from the Jooble API, and Indeed listings through HasData. Rekrute listings also come from the TinyFish Search API.</li>
-      <li>Postings go into SQLite, with duplicates removed by URL, and repeats of the same ad across sources removed when publishing. Skills such as SQL, Power BI, Python, Excel and DAX are extracted from the text.</li>
-      <li>The server pushes a fresh JSON and CSV export next to this page. The page and Power BI read from GitHub; only the fetch button and the source status panel reach the server, through a Cloudflare tunnel.</li>
-    </ol>
-    <p>To use the data in Power BI, choose Get data, then Web, and paste <code id="csvUrl"></code>. Refresh to pull the latest postings.</p>
-    <p class="note">Skill counts are approximate. Some sources only expose a short extract of each ad, so skills and experience are missing for many postings.</p>
+  <section class="panel" id="list" aria-labelledby="listH">
+    <h2 id="listH">The ads</h2>
+    <p class="sub" id="tableSub"></p>
+    <div class="tablewrap"><table>
+      <thead><tr><th scope="col">Role</th><th scope="col">Employer</th><th scope="col">City</th><th scope="col">Skills</th><th scope="col">Posted</th><th scope="col">Source</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <button type="button" class="ghost moreRows" id="moreRows" hidden></button>
   </section>
 
   <footer class="foot">
     <button type="button" id="howLink" aria-haspopup="dialog" aria-controls="how">How it's built</button>
     <button type="button" id="termsBtn" aria-haspopup="dialog" aria-controls="termsDlg">Terms and legal information</button>
+    <a href="postings.csv" download>Data as CSV</a>
+    <a href="postings.json">Data as JSON</a>
   </footer>
 </main>
 
@@ -410,140 +452,202 @@ def skills(text):
 <script>
 // The jobs server pushes postings.json/csv next to this page after each collection.
 const BASE = new URL("./", location.href).href;
-const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "postings.json";
+const DATA_URL = BASE + "postings.json";
 const $ = (id) => document.getElementById(id);
 const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma", jooble: "Jooble", indeed: "Indeed", rekrute: "Rekrute" };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const state = { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", q: "", data: null };
-$("csvUrl").textContent = BASE + "postings.csv";
+const PAGE = 25;
+const ALL = { role: "all", days: "all", city: "all", emp: "all", skill: "all", level: "all", source: "all", q: "" };
+const state = { ...ALL, shown: PAGE, data: null };
+const LEVELS = ["Internship", "Junior", "Senior or lead"];
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
-function yearsOf(exp) {
-  const m = String(exp ?? "").match(/\d+/);
-  return m ? Number(m[0]) : null;
-}
-function expBucket(exp) {
-  const y = yearsOf(exp);
-  if (y === null) return "Not stated";
-  return y <= 1 ? "0 to 1 year" : y <= 3 ? "2 to 3 years" : y <= 5 ? "4 to 5 years" : "6+ years";
+// Level comes from the title only; most ads state none.
+const W = "(?<![a-zà-ÿ])";
+const LEVEL_RULES = [
+  ["Internship", new RegExp(`${W}(stage|stagiaire|intern|internship|pfe|alternance|apprenti)(?![a-zà-ÿ])`, "i")],
+  ["Junior", new RegExp(`${W}(junior|entry|débutant|debutant)(?![a-zà-ÿ])`, "i")],
+  ["Senior or lead", new RegExp(`${W}(senior|sénior|lead|expert|expérimenté|experimente|confirmé|confirme|manager|principal|head|ii|iii)(?![a-zà-ÿ])`, "i")],
+];
+function levelOf(p) {
+  const hit = LEVEL_RULES.find(([, re]) => re.test(p.role || ""));
+  return hit ? hit[0] : null;
 }
 function skillsOf(p) {
   return Array.isArray(p.skills) ? p.skills : String(p.skills || "").split(",").map((s) => s.trim()).filter(Boolean);
 }
-function inWindow(p) {
-  if (state.days === "all") return true;
+function ageDays(p) {
   const t = Date.parse(p.posted_at);
-  return !isNaN(t) && Date.now() - t <= state.days * 864e5;
+  return isNaN(t) ? null : Math.max(0, Math.floor((Date.now() - t) / 864e5));
 }
+function ageText(d) {
+  if (d === 0) return "today";
+  if (d < 14) return `${plural(d, "day", "days")} ago`;
+  if (d < 60) return `${Math.round(d / 7)} weeks ago`;
+  if (d < 365) return `${Math.round(d / 30.4)} months ago`;
+  return `${plural(Math.floor(d / 365), "year", "years")} ago`;
+}
+function fmtDate(s) {
+  return new Date(Date.parse(s)).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+}
+const GET = { city: (p) => p.city, emp: (p) => p.company_name, skill: skillsOf, level: levelOf, source: (p) => p.source };
 function filtered() {
-  return state.data.postings.filter((p) => (state.role === "all" || p.role_family === state.role) && inWindow(p)
-    && (state.city === "all" || p.city === state.city)
-    && (state.source === "all" || p.source === state.source)
-    && (state.emp === "all" || p.company_name === state.emp)
-    && (state.skill === "all" || skillsOf(p).includes(state.skill))
-    && (state.exp === "all" || expBucket(p.experience) === state.exp)
-    && (!state.q || [p.role, p.company_name, p.city, skillsOf(p).join(" ")].join(" ").toLowerCase().includes(state.q)));
+  return state.data.postings.filter((p) => {
+    if (state.role !== "all" && p.role_family !== state.role) return false;
+    if (state.days !== "all") { const a = ageDays(p); if (a === null || a > state.days) return false; }
+    for (const k of Object.keys(GET)) if (state[k] !== "all" && ![].concat(GET[k](p)).includes(state[k])) return false;
+    return !state.q || [p.role, p.company_name, p.city, skillsOf(p).join(" ")].join(" ").toLowerCase().includes(state.q);
+  });
 }
 function countBy(list, key) {
   const m = new Map();
   for (const p of list) {
     for (const k of [].concat(key(p))) {
       if (!k) continue;
-      const fam = p.role_family === "Data Scientist" ? "s" : "a";
       const e = m.get(k) || { a: 0, s: 0 };
-      e[fam]++;
+      e[p.role_family === "Data Scientist" ? "s" : "a"]++;
       m.set(k, e);
     }
   }
   return [...m].map(([name, v]) => ({ name, a: v.a, s: v.s, n: v.a + v.s })).sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
 }
-function bars(el, items, limit = 10, keepOrder = false) {
-  const top = keepOrder ? items : items.slice(0, limit);
-  if (!top.length) { el.innerHTML = '<li class="empty">No data for this filter yet.</li>'; return; }
-  const max = Math.max(...top.map((i) => i.n));
-  el.innerHTML = top.map((i) =>
-    `<li><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" role="img" aria-label="${esc(i.name)}: ${i.a} analyst, ${i.s} scientist"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i></span><span class="val">${i.n}</span></li>`
-  ).join("");
+function bars(el, items, key) {
+  if (!items.length) { el.innerHTML = '<li class="empty">No data for these filters.</li>'; return; }
+  const max = Math.max(...items.map((i) => i.n));
+  el.innerHTML = items.map((i) => {
+    const on = state[key] === i.name;
+    return `<li><button type="button" class="bar" data-k="${key}" data-v="${esc(i.name)}" aria-pressed="${on}" aria-label="${esc(i.name)}: ${plural(i.n, "ad", "ads")}, ${i.a} analyst, ${i.s} scientist. ${on ? "Remove filter" : "Filter by this"}"><span class="name" title="${esc(i.name)}">${esc(i.name)}</span><span class="track" aria-hidden="true"><i class="a" style="width:${(i.a / max) * 100}%"></i><i class="s" style="width:${(i.s / max) * 100}%"></i></span><span class="val">${i.n}</span></button></li>`;
+  }).join("");
 }
-// Top 10 plus "Other" and "Unknown" rows, so the bars add up to the number of postings.
-function coverage(id, subId, noun, unknownLabel, list, key) {
-  const known = list.filter((p) => key(p));
-  const all = countBy(known, key);
-  const top = all.slice(0, 10);
-  const sum = (a) => a.reduce((t, i) => ({ a: t.a + i.a, s: t.s + i.s }), { a: 0, s: 0 });
-  const rows = [...top];
-  const rest = sum(all.slice(10));
-  if (all.length > 10) rows.push({ name: `Other (${all.length - 10} more)`, ...rest, n: rest.a + rest.s });
-  const unk = sum(countBy(list.filter((p) => !key(p)), () => "x"));
-  if (unk.a + unk.s) rows.push({ name: unknownLabel, ...unk, n: unk.a + unk.s });
-  bars($(id), rows, 0, true);
-  $(subId).textContent = `Postings per ${noun}. The ${noun} is known for ${known.length} of ${list.length} postings.`;
+// Top 8 as bars; the rest and the ads with no value are stated in words, so they never dwarf the bars.
+function topWithNote(list, key, k, one, many, unknown) {
+  const all = countBy(list, GET[k] || key);
+  bars($(k === "emp" ? "emps" : "cities"), all.slice(0, 8), k);
+  const rest = all.slice(8), restN = rest.reduce((t, i) => t + i.n, 0);
+  const unk = list.filter((p) => !(GET[k] || key)(p)).length;
+  const parts = [];
+  if (rest.length) parts.push(`${plural(rest.length, "other " + one, "other " + many)} ${rest.length === 1 ? "accounts" : "account"} for ${plural(restN, "ad", "ads")}.`);
+  if (unk) parts.push(`${unk} of ${list.length} ads ${unknown}.`);
+  $(k === "emp" ? "empNote" : "cityNote").textContent = parts.join(" ");
 }
-function fmtDate(s) {
-  const t = Date.parse(s);
-  return isNaN(t) ? "Undated" : new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+function renderFacts(list) {
+  const n = list.length, a = list.filter((p) => p.role_family === "Data Analyst").length;
+  const placed = list.filter((p) => p.city), city = countBy(placed, (p) => p.city)[0];
+  const emps = countBy(list, (p) => p.company_name), emp = emps[0];
+  const dated = list.filter((p) => ageDays(p) !== null), recent = dated.filter((p) => ageDays(p) <= 30).length;
+  const cards = [
+    [n, n === 1 ? "job ad" : "job ads", `${a} data analyst · ${n - a} data scientist`],
+    city ? [`${Math.round((city.n / placed.length) * 100)}%`, `in ${city.name}`, `${city.n} of ${placed.length} ads that name a city`]
+         : ["–", "city", "No ad here names a city"],
+    emp ? [emp.name, "posts the most", `${plural(emp.n, "ad", "ads")} · ${plural(emps.length, "employer", "employers")} named in total`, true]
+        : ["–", "employer", "No ad here names the employer"],
+    [recent, "posted in the last 30 days", `${dated.length} of ${n} ads show a posting date`],
+  ];
+  $("facts").innerHTML = cards.map(([big, label, small, word]) =>
+    `<div class="fact"><b class="${word ? "word" : ""}">${esc(big)}</b><span>${esc(label)}</span><small>${esc(small)}</small></div>`).join("");
+}
+const LABELS = { role: "Role", days: "Posted", city: "City", emp: "Employer", skill: "Skill", level: "Level", source: "Source", q: "Search" };
+function chipValue(k, v) {
+  if (k === "days") return v === 365 ? "last 12 months" : `last ${v} days`;
+  if (k === "source") return SOURCES[v] || v;
+  if (k === "q") return `"${v}"`;
+  return v;
+}
+function renderChips(list) {
+  const on = Object.keys(ALL).filter((k) => state[k] !== ALL[k]);
+  $("active").hidden = !on.length;
+  $("active").innerHTML = on.map((k) => `<button type="button" class="chip" data-k="${k}" aria-label="Remove filter ${LABELS[k]}: ${esc(chipValue(k, state[k]))}">${LABELS[k]}: ${esc(chipValue(k, state[k]))}<b aria-hidden="true">×</b></button>`).join("")
+    + `<button type="button" class="clear" data-clear>Clear all</button><span class="msg">${list.length} of ${state.data.postings.length} ads</span>`;
+}
+function renderTable(list) {
+  const sorted = [...list].sort((x, y) => (ageDays(x) ?? 1e9) - (ageDays(y) ?? 1e9));
+  const shown = sorted.slice(0, state.shown);
+  const undated = list.filter((p) => ageDays(p) === null).length;
+  $("tableSub").textContent = list.length
+    ? `Newest first. Showing ${shown.length} of ${list.length}.${undated ? ` ${plural(undated, "ad has", "ads have")} no date and ${undated === 1 ? "is" : "are"} listed last.` : ""} Faded rows are over a year old.`
+    : "";
+  $("rows").innerHTML = shown.map((p) => {
+    const age = ageDays(p), level = levelOf(p);
+    const url = /^https?:\/\//i.test(p.url || "") ? p.url : "";
+    const role = url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(p.role)}</a>` : esc(p.role);
+    const posted = age === null ? '<span class="none">No date</span>' : `${fmtDate(p.posted_at)}<small>${ageText(age)}</small>`;
+    return `<tr class="${age !== null && age > 365 ? "old" : ""}"><td class="role">${role}<div class="tags"><span class="tag">${esc(p.role_family || "")}</span>${level ? `<span class="tag">${level}</span>` : ""}</div></td>`
+      + `<td data-l="Employer">${p.company_name ? esc(p.company_name) : '<span class="none">Not named</span>'}</td>`
+      + `<td data-l="City">${p.city ? esc(p.city) : '<span class="none">Not given</span>'}</td>`
+      + `<td class="skills" data-l="Skills">${skillsOf(p).map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</td>`
+      + `<td class="posted" data-l="Posted">${posted}</td><td data-l="Source">${esc(SOURCES[p.source] || p.source || "")}</td></tr>`;
+  }).join("") || '<tr><td colspan="6" class="empty">No ads match these filters. <button type="button" class="clear" data-clear>Clear all filters</button></td></tr>';
+  const left = sorted.length - shown.length;
+  $("moreRows").hidden = left <= 0;
+  $("moreRows").textContent = `Show ${Math.min(PAGE, left)} more`;
 }
 function render() {
   const list = filtered();
-  const all = state.data.postings;
-  $("kPost").textContent = list.length;
-  $("kAna").textContent = list.filter((p) => p.role_family === "Data Analyst").length;
-  $("kSci").textContent = list.filter((p) => p.role_family === "Data Scientist").length;
-  $("kCity").textContent = new Set(list.map((p) => p.city).filter(Boolean)).size;
-  $("kEmp").textContent = new Set(list.map((p) => p.company_name).filter(Boolean)).size;
-
-  bars($("skills"), countBy(list, skillsOf), 12);
+  renderFacts(list);
+  renderChips(list);
+  bars($("skills"), countBy(list, skillsOf).slice(0, 10), "skill");
   const withSkills = list.filter((p) => skillsOf(p).length).length;
-  $("skillNote").textContent = `Skills were found in ${withSkills} of ${list.length} postings, so treat these counts as approximate.`;
-  coverage("emps", "empSub", "employer", "Not named", list, (p) => p.company_name);
-  coverage("cities", "citySub", "city", "City not known", list, (p) => p.city);
-  const order = ["0 to 1 year", "2 to 3 years", "4 to 5 years", "6+ years", "Not stated"];
-  const exp = countBy(list, (p) => expBucket(p.experience));
-  bars($("exp"), order.map((o) => exp.find((e) => e.name === o) || { name: o, a: 0, s: 0, n: 0 }).filter((e) => e.n), 0, true);
-
-  const sorted = [...list].sort((x, y) => (Date.parse(y.posted_at) || 0) - (Date.parse(x.posted_at) || 0));
-  const undated = all.filter((p) => isNaN(Date.parse(p.posted_at))).length;
-  $("tableSub").textContent = state.days === "all"
-    ? `Newest first. ${undated} postings have no date and are listed last.`
-    : `Newest first. Undated postings only appear under All time.`;
-  $("rows").innerHTML = sorted.slice(0, 50).map((p) => {
-    const safeUrl = /^https?:\/\//i.test(p.url || "") ? p.url : "";
-    const role = safeUrl ? `<a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.role)}</a>` : esc(p.role);
-    return `<tr><td>${role}<br><span class="tag">${esc(p.role_family || "")}</span></td><td>${esc(p.company_name || "Not named")}</td><td>${esc(p.city || "")}</td><td>${skillsOf(p).map((s) => `<span class="tag">${esc(s)}</span>`).join("")}</td><td>${fmtDate(p.posted_at)}</td><td>${esc(SOURCES[p.source] || p.source || "")}</td></tr>`;
-  }).join("") || '<tr><td colspan="6" class="empty">No postings for this filter yet.</td></tr>';
+  $("skillSub").textContent = withSkills
+    ? `Ads that mention each skill, out of the ${plural(withSkills, "ad", "ads")} (of ${list.length}) where skills could be read`
+    : "No skills could be read for these ads";
+  topWithNote(list, null, "emp", "employer", "employers", "don't name the employer");
+  topWithNote(list, null, "city", "city", "cities", "don't name a city");
+  const lv = countBy(list, levelOf);
+  bars($("levels"), LEVELS.map((l) => lv.find((e) => e.name === l)).filter(Boolean), "level");
+  const unstated = list.filter((p) => !levelOf(p)).length;
+  $("levelNote").textContent = unstated ? `${unstated} of ${list.length} ads don't state a level in the title.` : "";
+  renderTable(list);
 }
-const EXP_ORDER = ["0 to 1 year", "2 to 3 years", "4 to 5 years", "6+ years", "Not stated"];
-const PICKS = [["fCity", "city", "All cities", (p) => p.city], ["fSource", "source", "All sources", (p) => p.source],
-  ["fEmp", "emp", "All employers", (p) => p.company_name], ["fSkill", "skill", "All skills", skillsOf], ["fExp", "exp", "Any experience", (p) => expBucket(p.experience)]];
+
+const PICKS = [["fCity", "city", "All cities"], ["fEmp", "emp", "All employers"], ["fSkill", "skill", "All skills"],
+  ["fLevel", "level", "Any level"], ["fSource", "source", "All sources"]];
 function fillPicks() {
-  for (const [id, key, label, get] of PICKS) {
-    const vals = [...new Set(state.data.postings.flatMap((p) => [].concat(get(p))).filter(Boolean))]
-      .sort((a, b) => key === "exp" ? EXP_ORDER.indexOf(a) - EXP_ORDER.indexOf(b) : a.localeCompare(b));
+  for (const [id, key, label] of PICKS) {
+    const vals = key === "level" ? LEVELS : [...new Set(state.data.postings.flatMap((p) => [].concat(GET[key](p))).filter(Boolean))]
+      .sort((a, b) => String(SOURCES[a] || a).localeCompare(SOURCES[b] || b));
     if (state[key] !== "all" && !vals.includes(state[key])) state[key] = "all";
-    $(id).innerHTML = `<option value="all">${label}</option>` + vals.map((v) => `<option value="${esc(v)}">${esc(key === "source" ? SOURCES[v] || v : v)}</option>`).join("");
-    $(id).value = state[key];
+    $(id).innerHTML = `<option value="all">${label}</option>` + vals.map((v) => `<option value="${esc(v)}">${esc(SOURCES[v] || v)}</option>`).join("");
   }
 }
-$("fText").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); if (state.data) render(); });
-for (const [id, key] of PICKS) $(id).addEventListener("change", (e) => { state[key] = e.target.value; if (state.data) render(); });
-$("reset").addEventListener("click", () => {
-  Object.assign(state, { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", q: "" });
-  $("fText").value = "";
-  for (const id of ["roleSeg", "daysSeg"]) for (const x of $(id).querySelectorAll("button")) x.setAttribute("aria-pressed", String(x.dataset.v === "all"));
-  if (state.data) { fillPicks(); render(); }
-});
-function bindSeg(id, key) {
+function syncControls() {
+  for (const [id, key] of [["roleSeg", "role"], ["daysSeg", "days"]])
+    for (const b of $(id).querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.v === String(state[key])));
+  for (const [id, key] of PICKS) $(id).value = state[key];
+  $("fText").value = state.q;
+}
+function setFilter(key, value) {
+  state[key] = state[key] === value && key !== "role" && key !== "days" ? ALL[key] : value;
+  state.shown = PAGE;
+  syncControls();
+  if (state.data) render();
+}
+function clearAll() {
+  Object.assign(state, ALL, { shown: PAGE });
+  syncControls();
+  if (state.data) render();
+}
+for (const [id, key] of [["roleSeg", "role"], ["daysSeg", "days"]]) {
   $(id).addEventListener("click", (e) => {
     const b = e.target.closest("button");
-    if (!b) return;
-    state[key] = b.dataset.v === "all" ? "all" : (key === "days" ? Number(b.dataset.v) : b.dataset.v);
-    for (const x of $(id).querySelectorAll("button")) x.setAttribute("aria-pressed", String(x === b));
-    if (state.data) render();
+    if (b) setFilter(key, b.dataset.v === "all" ? "all" : key === "days" ? Number(b.dataset.v) : b.dataset.v);
   });
 }
-bindSeg("roleSeg", "role");
-bindSeg("daysSeg", "days");
+for (const [id, key] of PICKS) $(id).addEventListener("change", (e) => { state[key] = e.target.value; state.shown = PAGE; if (state.data) render(); });
+$("fText").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); state.shown = PAGE; if (state.data) render(); });
+$("charts").addEventListener("click", (e) => { const b = e.target.closest(".bar"); if (b) setFilter(b.dataset.k, b.dataset.v); });
+document.addEventListener("click", (e) => {
+  const chip = e.target.closest(".chip");
+  if (chip) setFilter(chip.dataset.k, ALL[chip.dataset.k]);
+  else if (e.target.closest("[data-clear]")) clearAll();
+});
+$("moreBtn").addEventListener("click", () => {
+  const open = $("more").hidden;
+  $("more").hidden = !open;
+  $("moreBtn").setAttribute("aria-expanded", String(open));
+});
+$("moreRows").addEventListener("click", () => { state.shown += PAGE; renderTable(filtered()); });
 
-const nameKey = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const nameKey = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 // Merge employer name variants using employer-aliases.json ({"Main name": ["Variant", ...]}); names that differ only in case, accents, spaces or punctuation merge automatically.
 async function mergeEmployers(postings) {
   let aliases = {};
@@ -560,20 +664,20 @@ async function mergeEmployers(postings) {
 }
 async function load() {
   try {
-    const r = await fetch(DATA_URL + (DATA_URL.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
+    const r = await fetch(DATA_URL + "?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error("HTTP " + r.status);
     const d = await r.json();
     if (!d || !Array.isArray(d.postings)) throw new Error("Unexpected data format");
     await mergeEmployers(d.postings);
     state.data = d;
     fillPicks();
+    syncControls();
     $("status").hidden = true;
     const t = Date.parse(d.updated_at);
-    $("updated").lastElementChild.textContent = isNaN(t) ? `${d.postings.length} postings` :
-      `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} postings collected`;
+    $("updated").lastElementChild.textContent = isNaN(t) ? `${d.postings.length} ads` :
+      `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} ads`;
     render();
-    $("refresh").hidden = !refreshUrl();
-    loadSource();
+    $("refreshBtn").hidden = !refreshUrl();
   } catch (err) {
     $("updated").lastElementChild.textContent = "Live data unavailable";
     $("status").hidden = false;
@@ -603,31 +707,6 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const hhmm = (iso) => new Date(iso).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
 function say(msg) { $("refreshMsg").textContent = msg; }
 
-function showSource(s) {
-  const when = (iso) => new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
-  const connection = { ok: "Connected", error: "Error on the last run", "no key": "Not set up", "not tried": "Not run yet" };
-  const lines = [
-    `Connection: ${connection[s.connection] || "Unknown"}`,
-    `Collection: ${s.enabled ? "on" : "off"}`,
-    `Last successful collection: ${s.last_success ? when(s.last_success) : "never"}`,
-    `Results in the last run: ${s.results ?? "none yet"}`,
-    `Errors: ${s.error || "none"}`,
-  ];
-  $("srcMsg").replaceChildren(...lines.flatMap((line) => [line, document.createElement("br")]));
-}
-
-async function loadSource() {
-  const base = refreshUrl();
-  if (!base) return;
-  $("srcPanel").hidden = false;
-  try {
-    const s = (await (await fetch(base + "/status")).json()).sources.indeed;
-    showSource(s);
-  } catch (e) {
-    $("srcMsg").textContent = "Status is unavailable: the server cannot be reached right now.";
-  }
-}
-
 $("refreshBtn").addEventListener("click", async () => {
   const base = refreshUrl();
   if (!base) return;
@@ -637,9 +716,9 @@ $("refreshBtn").addEventListener("click", async () => {
   try {
     const r = await fetch(base + "/refresh", { method: "POST" });
     const body = await r.json().catch(() => ({}));
-    if (r.status === 429) { say(`A fetch ran recently. You can fetch again after ${hhmm(body.next_allowed)}.`); return; }
+    if (r.status === 429) { say(`Checked recently. Try again after ${hhmm(body.next_allowed)}.`); return; }
     if (r.status !== 202 && r.status !== 409) throw new Error("HTTP " + r.status);
-    say("Collecting new postings on the server. This takes a few minutes…");
+    say("Collecting new ads on the server. This takes a few minutes…");
     let st;
     for (let i = 0; i < 60; i++) {   // up to 10 minutes
       await sleep(10000);
@@ -647,16 +726,16 @@ $("refreshBtn").addEventListener("click", async () => {
       if (!st.running) break;
     }
     if (st && st.running) { say("Still collecting. The page updates by itself when it's done."); return; }
-    if (st && st.last_ok === false) { say("The fetch failed on the server. Please try again later."); return; }
-    say("Fetch finished. Publishing the update…");
+    if (st && st.last_ok === false) { say("The check failed on the server. Please try again later."); return; }
+    say("Done. Publishing the update…");
     for (let i = 0; i < 18; i++) {   // GitHub Pages needs about a minute to publish
       await sleep(10000);
       await load();
-      if (state.data.updated_at !== before) { say(`Updated: ${state.data.postings.length} postings now.`); return; }
+      if (state.data.updated_at !== before) { say(`Updated: ${state.data.postings.length} ads now.`); return; }
     }
-    say("Fetch finished. No new postings were found this time.");
+    say("Done. No new ads were found this time.");
   } catch (e) {
-    say("The fetch server is offline right now. Please try again later.");
+    say("The server can't be reached right now. Please try again later.");
   } finally {
     btn.disabled = false;
   }

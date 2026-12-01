@@ -177,7 +177,7 @@ tr.old td{opacity:.6}
 .diagram .ahd{fill:var(--accent)}
 .swipe{display:none}
 @media (max-width:660px){.swipe{display:block}}
-dialog.dash{width:min(1180px,calc(100vw - 32px))}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .hero .lede{display:none}body.mk-other .meta>:not(#dashBtn){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
+dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:none}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .hero .lede{display:none}body.mk-other .meta>:not(#dashBtn){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
 </style>
 </head>
 <body>
@@ -195,7 +195,7 @@ dialog.dash{width:min(1180px,calc(100vw - 32px))}#mkWrap{padding:4px 0 20px}#mkS
     <div class="meta">
       <button type="button" class="ghost" id="dashBtn" aria-haspopup="dialog" aria-controls="dashDlg">Dashboard</button>
       <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
-      <a class="ghost" href="postings.csv" download>Download CSV</a>
+      <a class="ghost" href="postings.csv" data-csv download>Download CSV</a>
       <button type="button" class="ghost" id="refreshBtn" hidden>Check for new ads</button>
       <span class="msg" id="refreshMsg" role="status" aria-live="polite"></span>
     </div>
@@ -285,8 +285,8 @@ dialog.dash{width:min(1180px,calc(100vw - 32px))}#mkWrap{padding:4px 0 20px}#mkS
   <footer class="foot">
     <button type="button" id="howLink" aria-haspopup="dialog" aria-controls="how">How it's built</button>
     <button type="button" id="termsBtn" aria-haspopup="dialog" aria-controls="termsDlg">Terms and legal information</button>
-    <a href="postings.csv" download>Data as CSV</a>
-    <a href="postings.json">Data as JSON</a>
+    <a href="postings.csv" data-csv download>Data as CSV</a>
+    <a href="postings.json" data-json>Data as JSON</a>
   </footer>
 </main>
 
@@ -501,13 +501,22 @@ def skills(text):
 <script>
 // The jobs server pushes postings.json/csv next to this page after each collection.
 const BASE = new URL("./", location.href).href;
-const DATA_URL = BASE + "postings.json";
+const HERO_H1 = document.querySelector(".hero h1").innerHTML, HERO_LEDE = document.querySelector(".hero .lede").textContent;
+const SNAP = "Data analyst and data scientist job ads";
+// Each market has its own postings file with the same fields; Morocco's is refreshed by the server.
+const MARKETS = {
+  morocco: { file: "postings.json", csv: "postings.csv", h1: HERO_H1, lede: HERO_LEDE },
+  france: { file: "postings-france.json", csv: "postings-france.csv", h1: "Who hires <em>data people</em> in France?", lede: `${SNAP} in France, from Jooble and a web search index. A snapshot of 1 December 2026.` },
+  "middle-east": { file: "postings-middle-east.json", csv: "postings-middle-east.csv", h1: "Who hires <em>data people</em> in the Middle East?", lede: `${SNAP} in the UAE and Saudi Arabia, from Jooble, Indeed and a web search index. A snapshot of 1 December 2026.` },
+  uae: { file: "postings-uae.json", csv: "postings-uae.csv", h1: "Who hires <em>data people</em> in the UAE?", lede: `${SNAP} in the United Arab Emirates, from Jooble, Indeed and a web search index. A snapshot of 1 December 2026.` },
+  "saudi-arabia": { file: "postings-saudi-arabia.json", csv: "postings-saudi-arabia.csv", h1: "Who hires <em>data people</em> in Saudi Arabia?", lede: `${SNAP} in Saudi Arabia, from Jooble, Indeed and a web search index. A snapshot of 1 December 2026.` },
+};
 const $ = (id) => document.getElementById(id);
-const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma", jooble: "Jooble", indeed: "Indeed", rekrute: "Rekrute" };
+const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma", jooble: "Jooble", indeed: "Indeed", rekrute: "Rekrute", hasdata: "Indeed", tinyfish: "Web search" };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const PAGE = 25;
 const ALL = { role: "all", days: "all", city: "all", emp: "all", skill: "all", level: "all", source: "all", q: "" };
-const state = { ...ALL, shown: PAGE, data: null };
+const state = { ...ALL, shown: PAGE, data: null, market: "morocco" };
 const LEVELS = ["Internship", "Junior", "Senior or lead"];
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
@@ -713,11 +722,13 @@ async function mergeEmployers(postings) {
 }
 async function load() {
   try {
-    const r = await fetch(DATA_URL + "?t=" + Date.now(), { cache: "no-store" });
+    const market = state.market;
+    const r = await fetch(BASE + MARKETS[market].file + "?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) throw new Error("HTTP " + r.status);
     const d = await r.json();
     if (!d || !Array.isArray(d.postings)) throw new Error("Unexpected data format");
     await mergeEmployers(d.postings);
+    if (market !== state.market) return;  // the visitor switched market while this was loading
     state.data = d;
     fillPicks();
     syncControls();
@@ -726,7 +737,7 @@ async function load() {
     $("updated").lastElementChild.textContent = isNaN(t) ? `${d.postings.length} ads` :
       `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} ads`;
     render();
-    $("refreshBtn").hidden = !refreshUrl();
+    $("refreshBtn").hidden = !refreshUrl() || state.market !== "morocco";
   } catch (err) {
     $("updated").lastElementChild.textContent = "Live data unavailable";
     $("status").hidden = false;
@@ -735,6 +746,24 @@ async function load() {
 }
 load();
 setInterval(load, 10 * 60 * 1000);
+
+// Switch the whole page to another market's postings; the page code is the same for every market.
+window.setMarket = (key) => {
+  const m = MARKETS[key];
+  if (!m) return;
+  document.querySelector(".hero h1").innerHTML = m.h1;
+  document.querySelector(".hero .lede").textContent = m.lede;
+  if (key === state.market) return;
+  state.market = key;
+  Object.assign(state, ALL, { shown: PAGE, data: null });
+  for (const a of document.querySelectorAll("[data-csv]")) a.href = m.csv;
+  for (const a of document.querySelectorAll("[data-json]")) a.href = m.file;
+  $("refreshBtn").hidden = true;
+  $("updated").lastElementChild.textContent = "Loading…";
+  $("status").hidden = true;
+  syncControls();
+  load();
+};
 
 const how = $("how");
 $("howBtn").addEventListener("click", () => how.showModal());

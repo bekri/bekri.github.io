@@ -174,15 +174,18 @@ function pick(name) {
 }
 
 // The page's market buttons call this: a country name, or "compare".
+const KEYS = {Morocco: "morocco", France: "france", [MIDDLE]: "middle-east", "United Arab Emirates": "uae", "Saudi Arabia": "saudi-arabia"};
 function show(choice) {
-  document.body.classList.toggle("mk-other", choice !== "Morocco");
+  const cmp = choice === "compare";
+  document.body.classList.toggle("mk-other", cmp);
+  host.hidden = !cmp;
   const h1 = document.querySelector(".hero h1");
-  if (h1) h1.innerHTML = TITLES[choice] || `Who hires <em>data people</em> in ${choice}?`;
-  host.hidden = choice === "Morocco";
-  if (!data || choice === "Morocco") return;
-  $("picker").hidden = choice !== "compare";
-  if (choice === "compare") { for (const b of $("picker").querySelectorAll("button[data-name]")) b.setAttribute("aria-pressed", picked.includes(b.dataset.name)); run(); }
-  else single(named(choice));
+  if (!cmp) return window.setMarket && window.setMarket(KEYS[choice]);
+  if (h1) h1.innerHTML = TITLES.compare;
+  if (!data) return;
+  $("picker").hidden = false;
+  for (const b of $("picker").querySelectorAll("button[data-name]")) b.setAttribute("aria-pressed", picked.includes(b.dataset.name));
+  run();
 }
 
 fetch("countries.json", {cache: "no-cache"}).then(r => r.json()).then(d => {

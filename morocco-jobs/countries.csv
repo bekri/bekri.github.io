@@ -1,0 +1,128 @@
+﻿country,measure,item,postings
+Morocco,total,all,157
+Morocco,roles,Data Analyst,95
+Morocco,roles,Data Scientist,62
+Morocco,skills,SQL,8
+Morocco,skills,Power BI,8
+Morocco,skills,Python,8
+Morocco,skills,Excel,1
+Morocco,skills,DAX,0
+Morocco,skills,Tableau,0
+Morocco,skills,R,2
+Morocco,skills,Spark,3
+Morocco,skills,Machine Learning,9
+Morocco,skills,Statistics,2
+Morocco,skills,Pandas,0
+Morocco,skills,Azure,2
+Morocco,skills,AWS,0
+Morocco,skills,ETL,0
+Morocco,skills,Looker,1
+Morocco,skills,SAS,0
+Morocco,experience,0-1,2
+Morocco,experience,2-3,5
+Morocco,experience,4-5,2
+Morocco,experience,6+,4
+Morocco,sources,emploi.ma,39
+Morocco,sources,rekrute,33
+Morocco,sources,linkedin,29
+Morocco,sources,jooble,18
+Morocco,sources,indeed,38
+Morocco,city,Casablanca,93
+Morocco,city,Rabat,20
+Morocco,city,Fès,6
+Morocco,city,Marrakech,4
+Morocco,city,Agadir,3
+Morocco,city,Tanger,2
+Morocco,city,Mohammedia,2
+Morocco,city,Kénitra,2
+France,total,all,48
+France,roles,Data Analyst,25
+France,roles,Data Scientist,23
+France,skills,SQL,1
+France,skills,Power BI,0
+France,skills,Python,0
+France,skills,Excel,0
+France,skills,DAX,0
+France,skills,Tableau,1
+France,skills,R,0
+France,skills,Spark,0
+France,skills,Machine Learning,1
+France,skills,Statistics,0
+France,skills,Pandas,0
+France,skills,Azure,0
+France,skills,AWS,0
+France,skills,ETL,0
+France,skills,Looker,0
+France,skills,SAS,0
+France,experience,0-1,0
+France,experience,2-3,0
+France,experience,4-5,0
+France,experience,6+,0
+France,sources,jooble,29
+France,sources,tinyfish,19
+France,city,Paris,24
+France,city,Lyon,4
+France,city,Toulouse,3
+France,city,Marseille,2
+France,city,Île-de-France,2
+France,city,Boulogne-Billancourt,2
+France,city,Nantes,2
+France,city,Lille,1
+United Arab Emirates,total,all,47
+United Arab Emirates,roles,Data Analyst,21
+United Arab Emirates,roles,Data Scientist,26
+United Arab Emirates,skills,SQL,2
+United Arab Emirates,skills,Power BI,0
+United Arab Emirates,skills,Python,5
+United Arab Emirates,skills,Excel,1
+United Arab Emirates,skills,DAX,0
+United Arab Emirates,skills,Tableau,0
+United Arab Emirates,skills,R,2
+United Arab Emirates,skills,Spark,0
+United Arab Emirates,skills,Machine Learning,7
+United Arab Emirates,skills,Statistics,3
+United Arab Emirates,skills,Pandas,1
+United Arab Emirates,skills,Azure,2
+United Arab Emirates,skills,AWS,2
+United Arab Emirates,skills,ETL,0
+United Arab Emirates,skills,Looker,0
+United Arab Emirates,skills,SAS,0
+United Arab Emirates,experience,0-1,0
+United Arab Emirates,experience,2-3,0
+United Arab Emirates,experience,4-5,1
+United Arab Emirates,experience,6+,0
+United Arab Emirates,sources,jooble,33
+United Arab Emirates,sources,hasdata,11
+United Arab Emirates,sources,tinyfish,3
+United Arab Emirates,city,Dubai,28
+United Arab Emirates,city,Abu Dhabi,11
+United Arab Emirates,city,Ajman,1
+Saudi Arabia,total,all,21
+Saudi Arabia,roles,Data Analyst,9
+Saudi Arabia,roles,Data Scientist,12
+Saudi Arabia,skills,SQL,2
+Saudi Arabia,skills,Power BI,0
+Saudi Arabia,skills,Python,3
+Saudi Arabia,skills,Excel,0
+Saudi Arabia,skills,DAX,0
+Saudi Arabia,skills,Tableau,0
+Saudi Arabia,skills,R,0
+Saudi Arabia,skills,Spark,1
+Saudi Arabia,skills,Machine Learning,2
+Saudi Arabia,skills,Statistics,2
+Saudi Arabia,skills,Pandas,0
+Saudi Arabia,skills,Azure,0
+Saudi Arabia,skills,AWS,0
+Saudi Arabia,skills,ETL,0
+Saudi Arabia,skills,Looker,0
+Saudi Arabia,skills,SAS,0
+Saudi Arabia,experience,0-1,0
+Saudi Arabia,experience,2-3,0
+Saudi Arabia,experience,4-5,1
+Saudi Arabia,experience,6+,3
+Saudi Arabia,sources,jooble,15
+Saudi Arabia,sources,hasdata,4
+Saudi Arabia,sources,tinyfish,2
+Saudi Arabia,city,Riyadh,14
+Saudi Arabia,city,Dammam,1
+Saudi Arabia,city,Medina,1

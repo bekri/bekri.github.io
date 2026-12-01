@@ -214,7 +214,7 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
   <section class="about">
     <h2>How it works</h2>
     <ol>
-      <li>Every 6 hours, a Python collector on my Oracle Cloud Ubuntu server searches for data analyst and data scientist postings in Morocco. It gets LinkedIn and Emploi.ma listings from the TinyFish Search API, Moroccan listings from the Jooble API, and Indeed listings through HasData.</li>
+      <li>Every 6 hours, a Python collector on my Oracle Cloud Ubuntu server searches for data analyst and data scientist postings in Morocco. It gets LinkedIn and Emploi.ma listings from the TinyFish Search API, Moroccan listings from the Jooble API, and Indeed listings through HasData. Rekrute listings also come from the TinyFish Search API.</li>
       <li>Postings go into SQLite, with duplicates removed by URL, and repeats of the same ad across sources removed when publishing. Skills such as SQL, Power BI, Python, Excel and DAX are extracted from the text.</li>
       <li>The server pushes a fresh JSON and CSV export next to this page. The page and Power BI read from GitHub; only the fetch button and the source status panel reach the server, through a Cloudflare tunnel.</li>
     </ol>
@@ -225,10 +225,10 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
   <section class="about" id="terms" aria-labelledby="termsH">
     <h2 id="termsH">Terms and legal information</h2>
     <p><b>Purpose.</b> This is a school project for education and research. It is not commercial: it has no ads, no accounts, no payments and no product for sale.</p>
-    <p><b>Where the data comes from.</b> Job information comes from three services. The TinyFish Search API provides search results about postings on LinkedIn and Emploi.ma, and the collector does not open those websites directly. The Jooble API (the Moroccan Jooble site, with an API key issued to me) provides job listings that Jooble collects from other sites, and each posting keeps the name of the site Jooble reports. Indeed job listings come from HasData, a paid third-party API, and I do not collect from Indeed myself. Only job title, company, city, date and a link are shown for them, with no ad text. Rekrute is not published here.</p>
+    <p><b>Where the data comes from.</b> Job information comes from three services. The TinyFish Search API provides search results about postings on LinkedIn and Emploi.ma, and the collector does not open those websites directly. The Jooble API (the Moroccan Jooble site, with an API key issued to me) provides job listings that Jooble collects from other sites, and each posting keeps the name of the site Jooble reports. Indeed job listings come from HasData, a paid third-party API, and I do not collect from Indeed myself. Only job title, company, city, date and a link are shown for them, with no ad text. Rekrute listings are also found through the TinyFish Search API, without opening rekrute.com. Only short facts and a link are shown for them, with no ad text.</p>
     <p><b>What is collected and shown.</b> Only short factual fields: job title, employer, city, skills and experience found in the text, posting date and the link to the original ad. Complete job descriptions, logos and images are not reproduced. The downloadable CSV also contains the short extract of text that the search results provided.</p>
     <p><b>Attribution.</b> Every posting links to its original advertisement. The ads and their content belong to their publishers and employers.</p>
-    <p><b>Permissions and rules.</b> I have not asked any of these sites for permission. I have not reviewed the terms of LinkedIn or Emploi.ma. Jooble's terms say its content may not be copied for republication and do not say how the API may be used, so only short facts and a link are shown for Jooble postings. Rekrute's legal notice forbids using or extracting its databases and linking to its inner pages without written consent, which is why it is not published. I looked at the terms and robots.txt rules of Indeed and Rekrute, and at EU text and data mining rules and one US court decision, as background. I do not claim that this project is legally compliant with any site's terms or any law, and none of this is legal advice. I am responsible for the project and for the decision to publish it.</p>
+    <p><b>Permissions and rules.</b> I have not asked LinkedIn, Emploi.ma, Jooble or Indeed for permission. I have not reviewed the terms of LinkedIn or Emploi.ma. Jooble's terms say its content may not be copied for republication and do not say how the API may be used, so only short facts and a link are shown for Jooble postings. I looked at the terms and robots.txt rules of Indeed and Rekrute, and at EU text and data mining rules and one US court decision, as background. I do not claim that this project is legally compliant with any site's terms or any law, and none of this is legal advice. I am responsible for the project and for the decision to publish it.</p>
     <p><b>Personal information.</b> I do not intentionally collect personal data about candidates or recruiters. I have not audited every posting for personal data.</p>
     <p><b>Limits.</b> Data may be old, incomplete or wrong, and some ads may have been removed since. Skills and experience are found by simple text patterns and are missing for many postings. Do not rely on this page for decisions about employment.</p>
   </section>
@@ -276,8 +276,7 @@ pre code{background:none;border:0;padding:0;font-size:13px;color:var(--text);whi
       <h3><span>02</span>Collecting the postings</h3>
       <ul>
         <li>A Python 3.12 collector gets data analyst and data scientist jobs in Morocco from several sources, each through its own connector: the <b>TinyFish Search API</b> for LinkedIn and Emploi.ma listings, the official <b>Jooble API</b> (a key for the Moroccan Jooble site), and Indeed through <b>HasData</b>, a paid third-party API. I do not open those sites myself and never log in to any of them.</li>
-        <!-- REKRUTE LINE: pending decision. Keep while the collector runs. -->
-        <li>A <b>Rekrute</b> connector collects search results about Rekrute ads, but none are published, because Rekrute's legal notice requires written permission.</li>
+        <li>A <b>Rekrute</b> connector finds Rekrute ads through the TinyFish Search API.</li>
         <li>For each posting, it keeps the title, employer, city, date, link and a short extract of the ad.</li>
         <li>Skills such as SQL, Power BI, Python, Excel and DAX, plus years of experience, are pulled from that extract by keyword matching. Because extracts are short, the skill counts are approximate.</li>
       </ul>
@@ -370,7 +369,7 @@ def extract_skills(text):
 const BASE = new URL("./", location.href).href;
 const DATA_URL = new URLSearchParams(location.search).get("data") || BASE + "postings.json";
 const $ = (id) => document.getElementById(id);
-const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma", jooble: "Jooble", indeed: "Indeed" };
+const SOURCES = { linkedin: "LinkedIn", "emploi.ma": "Emploi.ma", jooble: "Jooble", indeed: "Indeed", rekrute: "Rekrute" };
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const state = { role: "all", days: "all", city: "all", source: "all", emp: "all", skill: "all", exp: "all", q: "", data: null };
 $("csvUrl").textContent = BASE + "postings.csv";

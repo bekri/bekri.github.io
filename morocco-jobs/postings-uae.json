@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T00:10:05Z",
- "count": 47,
+ "updated_at": "2026-12-02T12:45:05Z",
+ "count": 45,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -262,29 +262,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "getgulfjob.com"
-  },
-  {
-   "id": 86,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/6862703085204188105",
-   "role": "Data Scientist - Telecom Industry - Dubai",
-   "role_family": "Data Scientist",
-   "company_name": "Gentis Recruitment",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Statistics"
-   ],
-   "posted_at": "2026-04-14",
-   "fetched_at": "2026-12-01T21:32:05+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gentis.com"
   },
   {
    "id": 87,
@@ -712,27 +689,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulfcareerhunt.com"
-  },
-  {
-   "id": 63,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/2823090991918396791",
-   "role": "Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "Vertiv",
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-08-11",
-   "fetched_at": "2026-12-01T21:32:05+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "oracle.com"
   },
   {
    "id": 64,

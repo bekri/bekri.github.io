@@ -1,42 +1,42 @@
 ﻿country,measure,item,postings
-Morocco,total,all,164
-Morocco,roles,Data Analyst,100
-Morocco,roles,Data Scientist,64
-Morocco,skills,SQL,9
-Morocco,skills,Power BI,9
-Morocco,skills,Python,9
+Morocco,total,all,122
+Morocco,roles,Data Scientist,51
+Morocco,roles,Data Analyst,71
+Morocco,skills,SQL,7
+Morocco,skills,Power BI,8
+Morocco,skills,Python,7
 Morocco,skills,Excel,1
 Morocco,skills,DAX,0
 Morocco,skills,Tableau,0
-Morocco,skills,R,2
+Morocco,skills,R,1
 Morocco,skills,Spark,3
-Morocco,skills,Machine Learning,10
-Morocco,skills,Statistics,3
+Morocco,skills,Machine Learning,9
+Morocco,skills,Statistics,2
 Morocco,skills,Pandas,0
-Morocco,skills,Azure,2
+Morocco,skills,Azure,1
 Morocco,skills,AWS,0
 Morocco,skills,ETL,0
 Morocco,skills,Looker,1
 Morocco,skills,SAS,0
 Morocco,experience,0-1,2
-Morocco,experience,2-3,5
-Morocco,experience,4-5,2
-Morocco,experience,6+,4
-Morocco,sources,emploi.ma,40
-Morocco,sources,rekrute,33
-Morocco,sources,linkedin,32
-Morocco,sources,indeed,49
+Morocco,experience,2-3,4
+Morocco,experience,4-5,1
+Morocco,experience,6+,2
+Morocco,sources,rekrute,29
+Morocco,sources,emploi.ma,25
+Morocco,sources,linkedin,33
+Morocco,sources,indeed,25
 Morocco,sources,jooble,10
-Morocco,city,Casablanca,96
-Morocco,city,Rabat,21
+Morocco,city,Casablanca,64
+Morocco,city,Rabat,20
 Morocco,city,Fès,6
-Morocco,city,Marrakech,4
+Morocco,city,Marrakech,3
 Morocco,city,Agadir,3
 Morocco,city,Tanger,2
-Morocco,city,Kénitra,2
-Morocco,city,Mohammedia,2
-France,total,all,58
-France,roles,Data Scientist,25
+Morocco,city,El Jadida,1
+Morocco,city,Mohammedia,1
+France,total,all,57
+France,roles,Data Scientist,24
 France,roles,Data Analyst,33
 France,skills,SQL,2
 France,skills,Power BI,2
@@ -59,10 +59,10 @@ France,experience,2-3,0
 France,experience,4-5,1
 France,experience,6+,0
 France,sources,indeed,10
-France,sources,jooble,29
+France,sources,jooble,28
 France,sources,linkedin,3
 France,sources,welcometothejungle,16
-France,city,Paris,30
+France,city,Paris,29
 France,city,Lyon,4
 France,city,Boulogne-Billancourt,3
 France,city,Nantes,3
@@ -70,9 +70,9 @@ France,city,Toulouse,3
 France,city,Marseille,2
 France,city,Île-de-France,2
 France,city,Strasbourg,2
-United Arab Emirates,total,all,47
-United Arab Emirates,roles,Data Analyst,21
-United Arab Emirates,roles,Data Scientist,26
+United Arab Emirates,total,all,45
+United Arab Emirates,roles,Data Analyst,20
+United Arab Emirates,roles,Data Scientist,25
 United Arab Emirates,skills,SQL,2
 United Arab Emirates,skills,Power BI,0
 United Arab Emirates,skills,Python,5
@@ -82,7 +82,7 @@ United Arab Emirates,skills,Tableau,0
 United Arab Emirates,skills,R,2
 United Arab Emirates,skills,Spark,0
 United Arab Emirates,skills,Machine Learning,7
-United Arab Emirates,skills,Statistics,3
+United Arab Emirates,skills,Statistics,2
 United Arab Emirates,skills,Pandas,1
 United Arab Emirates,skills,Azure,2
 United Arab Emirates,skills,AWS,2
@@ -93,16 +93,16 @@ United Arab Emirates,experience,0-1,0
 United Arab Emirates,experience,2-3,0
 United Arab Emirates,experience,4-5,1
 United Arab Emirates,experience,6+,0
-United Arab Emirates,sources,jooble,33
+United Arab Emirates,sources,jooble,31
 United Arab Emirates,sources,indeed,11
 United Arab Emirates,sources,linkedin,1
 United Arab Emirates,sources,bayt,2
-United Arab Emirates,city,Dubai,28
+United Arab Emirates,city,Dubai,27
 United Arab Emirates,city,Abu Dhabi,11
 United Arab Emirates,city,Ajman,1
-Saudi Arabia,total,all,21
+Saudi Arabia,total,all,19
 Saudi Arabia,roles,Data Analyst,9
-Saudi Arabia,roles,Data Scientist,12
+Saudi Arabia,roles,Data Scientist,10
 Saudi Arabia,skills,SQL,2
 Saudi Arabia,skills,Power BI,0
 Saudi Arabia,skills,Python,3
@@ -124,9 +124,9 @@ Saudi Arabia,experience,2-3,0
 Saudi Arabia,experience,4-5,1
 Saudi Arabia,experience,6+,3
 Saudi Arabia,sources,jooble,15
-Saudi Arabia,sources,indeed,4
+Saudi Arabia,sources,indeed,2
 Saudi Arabia,sources,linkedin,1
 Saudi Arabia,sources,bayt,1
-Saudi Arabia,city,Riyadh,14
+Saudi Arabia,city,Riyadh,12
 Saudi Arabia,city,Dammam,1
 Saudi Arabia,city,Medina,1

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T12:45:05Z",
- "count": 19,
+ "updated_at": "2026-12-02T13:04:35Z",
+ "count": 20,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -75,7 +75,7 @@
    "company_name": "Devoteam",
    "city": "Riyadh",
    "country": "Saudi Arabia",
-   "experience": "5",
+   "experience": "5+",
    "skills": [],
    "posted_at": "2026-11-05",
    "fetched_at": "2026-12-01T21:45:46+00:00",
@@ -415,6 +415,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 221,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4491313441/",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "ماهر الأهليه",
+   "city": "Medina",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-23",
+   "fetched_at": "2026-12-02T13:02:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

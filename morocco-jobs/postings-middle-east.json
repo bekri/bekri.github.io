@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T12:45:05Z",
- "count": 64,
+ "updated_at": "2026-12-02T13:04:35Z",
+ "count": 67,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -12,7 +12,7 @@
    "company_name": null,
    "city": "Dubai",
    "country": "United Arab Emirates",
-   "experience": "5",
+   "experience": "5+",
    "skills": [],
    "posted_at": "2026-11-16",
    "fetched_at": "2026-12-01T21:32:05+00:00",
@@ -96,7 +96,7 @@
    "company_name": "Devoteam",
    "city": "Riyadh",
    "country": "Saudi Arabia",
-   "experience": "5",
+   "experience": "5+",
    "skills": [],
    "posted_at": "2026-11-05",
    "fetched_at": "2026-12-01T21:45:46+00:00",
@@ -107,6 +107,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "joinrs.com"
+  },
+  {
+   "id": 218,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-dnata-cargo-75410076/",
+   "role": "Data Analyst, dnata Cargo",
+   "role_family": "Data Analyst",
+   "company_name": "Emirates Airlines",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": "6-8",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-02T13:00:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 54,
@@ -1030,7 +1051,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-01",
+   "posted_at": "2026-12-02",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1356,6 +1377,27 @@
    "origin_site": "bayt.com"
   },
   {
+   "id": 219,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/uae/jobs/data-analyst-arabic-fluency-is-required-75406412/",
+   "role": "Data Analyst (Arabic fluency is required) في شركة Virtua ...",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-02T13:00:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 123,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4402867869/",
@@ -1396,6 +1438,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 221,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4491313441/",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "ماهر الأهليه",
+   "city": "Medina",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-23",
+   "fetched_at": "2026-12-02T13:02:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

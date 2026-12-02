@@ -1,5 +1,6 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
-65,jooble,https://ae.jooble.org/desc/8152689157353169618,[Hiring] Data Analyst Riyadh Saudi Arabia,Data Analyst,,Dubai,United Arab Emirates,5,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
+65,jooble,https://ae.jooble.org/desc/8152689157353169618,[Hiring] Data Analyst Riyadh Saudi Arabia,Data Analyst,,Dubai,United Arab Emirates,5+,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
+218,bayt,https://www.bayt.com/en/uae/jobs/data-analyst-dnata-cargo-75410076/,"Data Analyst, dnata Cargo",Data Analyst,Emirates Airlines,Dubai,United Arab Emirates,6-8,,,2026-12-02T13:00:14+00:00,,,,,,,bayt.com
 54,jooble,https://ae.jooble.org/desc/-8530916858694455413,Data Analyst,Data Analyst,ManpowerGroup Middle East,Dubai,United Arab Emirates,,Excel,2026-12-01,2026-12-01T21:32:05+00:00,,,,,,,edarabia.com
 71,jooble,https://ae.jooble.org/desc/-8840044377816228592,Data Scientist,Data Scientist,second-talent-4,Dubai,United Arab Emirates,,"Python, R, Azure, AWS",2026-11-25,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
 72,jooble,https://ae.jooble.org/desc/-9221560259937093144,Data Scientist (m/f/d),Data Scientist,"Halian | Managed Services, Recruitment Agency & Contract Sta...",Dubai,United Arab Emirates,,"SQL, Python, AWS",2026-11-26,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
@@ -35,7 +36,7 @@
 67,jooble,https://ae.jooble.org/desc/8890536122789975098,Safety & Security Data Analyst ( UAE National ),Data Analyst,,Dubai,United Arab Emirates,,,2026-11-10,2026-12-01T21:32:05+00:00,,,,,,,myworkdayjobs.com
 68,jooble,https://ae.jooble.org/desc/314349570419167646,[Hiring] Entry-Level Data Analyst Dubai UAE,Data Analyst,,Dubai,United Arab Emirates,,,2026-11-15,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
 69,jooble,https://ae.jooble.org/desc/-791502205114887014,[Hiring] Data Analyst & Document Controller Dubai UAE,Data Analyst,,Dubai,United Arab Emirates,,,2026-11-07,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
-70,jooble,https://ae.jooble.org/desc/4412239242889098807,Data Scientist,Data Scientist,DeepLight,Dubai,United Arab Emirates,,,2026-12-01,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
+70,jooble,https://ae.jooble.org/desc/4412239242889098807,Data Scientist,Data Scientist,DeepLight,Dubai,United Arab Emirates,,,2026-12-02,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
 73,jooble,https://ae.jooble.org/desc/1017315042173049185,Data Scientist,Data Scientist,NI,,United Arab Emirates,,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,oracle.com
 76,jooble,https://ae.jooble.org/desc/1040950242595153703,Data Scientist,Data Scientist,Masdar,Abu Dhabi,United Arab Emirates,,,2026-11-09,2026-12-01T21:32:05+00:00,,,,,,,jobsbylevel.com
 77,jooble,https://ae.jooble.org/desc/6486701634491409266,"Senior Data Scientist, Product",Data Scientist,RevenueCat,,United Arab Emirates,,,2026-11-19,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
@@ -44,3 +45,4 @@
 92,linkedin,https://www.linkedin.com/jobs/view/4387922644/,Data Analyst,Data Analyst,Construction Job Vacancy,,United Arab Emirates,,,2026-11-10,2026-12-01T21:32:27+00:00,,,,,,,linkedin.com
 94,bayt,https://www.bayt.com/ar/uae/jobs/data-analyst-intern-75426509/,Data Analyst - Intern في شركة Bayut | dubizzle,Data Analyst,,,United Arab Emirates,,,,2026-12-01T21:32:27+00:00,,,,,,,bayt.com
 95,bayt,https://www.bayt.com/ar/uae/jobs/data-scientist-5511765/,عالم بيانات- الإمارات العربية المتحدة - بيت.كوم,Data Scientist,,,United Arab Emirates,,,,2026-12-01T21:32:27+00:00,,,,,,,bayt.com
+219,bayt,https://www.bayt.com/ar/uae/jobs/data-analyst-arabic-fluency-is-required-75406412/,Data Analyst (Arabic fluency is required) في شركة Virtua ...,Data Analyst,,,United Arab Emirates,,,,2026-12-02T13:00:14+00:00,,,,,,,bayt.com

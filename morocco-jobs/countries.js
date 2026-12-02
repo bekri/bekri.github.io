@@ -38,8 +38,9 @@ details.panel>summary{cursor:pointer;font-size:18px;font-weight:500}
 
 .big{margin-bottom:0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:16px}[hidden],:host([hidden]){display:none!important}</style>
 <div class="controls" id="picker" role="group" aria-label="Countries to compare" hidden><span>Countries (2 or more)</span></div>
+<div class="controls" id="period" role="group" aria-label="Period" style="margin-top:-24px;border-top:0" hidden><span>Posted in the last</span><button type="button" data-days="30" aria-pressed="false">30 days</button><button type="button" data-days="90" aria-pressed="true">90 days</button></div>
 <div id="out" aria-live="polite"></div>
-<section class="panel foot"><h2>How the numbers are made</h2><p class="note">The same ad listed by several sources counts once. Ads dated more than 90 days ago are left out. Ads whose location points to another country, and remote ads with no clear local location, are left out and counted as held for review. Skills and years come from the ad title and the short text the source returns, not from full descriptions, so a missing skill or missing years means the text did not say, not that none is required. Morocco is searched in more sources and collected more often than the other markets, so the number of postings reflects the collection and not the size of the job market: compare shares of postings rather than raw counts. <span id="updated"></span></p></section>`;
+<section class="panel foot"><h2>How the numbers are made</h2><p class="note">The same ad listed by several sources counts once. Ads dated outside the selected period are left out, and so are ads with no posting date, because they cannot be placed in a period. Ads whose location points to another country, and remote ads with no clear local location, are left out and counted as held for review. Skills and years come from the ad title and the short text the source returns, not from full descriptions, so a missing skill or missing years means the text did not say, not that none is required. Morocco is searched in more sources and collected more often than the other markets, so the number of postings reflects the collection and not the size of the job market: compare shares of postings rather than raw counts. <span id="updated"></span></p></section>`;
 const $ = id => root.getElementById(id);
 // One colour per country, the same wherever the country appears.
 const COLOR_OF = {Morocco: "var(--c0)", France: "var(--c1)", "Middle East (UAE + Saudi Arabia)": "var(--c2)", "United Arab Emirates": "var(--c4)", "Saudi Arabia": "var(--c3)"};
@@ -50,7 +51,12 @@ const pct = (n, d) => d ? Math.round(100 * n / d) : 0;
 const TITLES = {Morocco: "Who hires <em>data people</em> in Morocco?", compare: "Who hires <em>data people</em> in each country?",
   "Middle East (UAE + Saudi Arabia)": "Who hires <em>data people</em> in the Middle East?"};
 const MIDDLE = "Middle East (UAE + Saudi Arabia)";
-let data, picked = [];
+let data, picked = [], days = 90;
+const RAW = {};
+let tabDays;
+const sync = () => { for (const b of $("period").querySelectorAll("button")) b.setAttribute("aria-pressed", b.dataset.days === String(days)); };
+const dayText = () => `${days} days`;
+const when = iso => new Date(iso).toLocaleDateString(undefined, {day: "numeric", month: "short", year: "numeric"});
 
 const el = (tag, attrs = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -72,7 +78,7 @@ const top = (c, f, n = 3) => Object.entries(f(c)).filter(([, v]) => v).sort((a, 
 
 // Sum the UAE and Saudi Arabia summaries into one Middle East entry.
 function merge(list) {
-  const out = {name: MIDDLE, postings: 0, records: 0, held_for_review: 0, with_skills: 0, experience_stated: 0, roles: {}, sources: {}, skills: {}, experience: {}, cities: []};
+  const out = {undated: list.reduce((t, c) => t + c.undated, 0), start: list.map(c => c.start).filter(Boolean).sort()[0], name: MIDDLE, postings: 0, records: 0, held_for_review: 0, with_skills: 0, experience_stated: 0, roles: {}, sources: {}, skills: {}, experience: {}, cities: []};
   const cities = {};
   for (const c of list) {
     for (const k of ["postings", "records", "held_for_review", "with_skills", "experience_stated"]) out[k] += c[k] || 0;
@@ -125,7 +131,7 @@ function single(c) {
   const a = c.roles["Data Analyst"] || 0, s = c.roles["Data Scientist"] || 0;
   const big = (n, l) => el("div", {}, el("b", {}, String(n)), el("span", {}, l));
   $("out").replaceChildren(
-    panel(c.name, "Data analyst and data scientist postings from the last 90 days, after removing repeats and held-for-review ads",
+    panel(c.name, "Data analyst and data scientist postings from the last ${dayText()}, after removing repeats and held-for-review ads",
       el("div", {class: "big"}, big(c.postings, "postings"), big(a, "Data Analyst"), big(s, "Data Scientist"), big(c.with_skills, "postings with a skill found"), big(c.experience_stated, "postings stating years"))),
     el("div", {class: "two"},
       panel("Skills asked", `Share of all ${c.postings} postings naming the skill`, sk.length ? bars(sk, "var(--c0)", c.postings) : el("p", {class: "note"}, "No skills were found in the ad text for this selection.")),
@@ -162,7 +168,8 @@ function compare(cs) {
     el("div", {class: "stats"}, ...cs.map(big)),
     panel("Differences", "Postings, most named skills and years of experience stated, per country", table),
     panel("Are the markets similar or different?", "", list(verdict)),
-    panel("Postings", "Data analyst and data scientist postings from the last 90 days, after removing repeats", postingsChart(cs)),
+    panel("Postings", `Data analyst and data scientist postings dated within the last ${dayText()}, after removing repeats`, postingsChart(cs),
+      el("p", {class: "note"}, "Collection started on: " + cs.map(c => `${short(c.name)} ${c.start ? when(c.start) : "unknown"}`).join(", ") + ". All countries use the same period of posting dates, but ads posted before a country's collection started appear only if they were still listed then, so a longer period favours the country collected for longer. Ads with no posting date are not counted: " + cs.map(c => `${short(c.name)} ${c.undated}`).join(", ") + ".")),
     panel("Skills asked", "Share of postings naming the skill (top 8)", key(cs), columns(cs, skills, (c, s) => pct(c.skills[s], c.postings), "Skills asked by country")),
     panel("Years of experience", "Share of postings stating that minimum number of years", key(cs),
       columns(cs, Object.values(BANDS), (c, label) => pct(c.experience[Object.keys(BANDS).find(b => BANDS[b] === label)], c.postings), "Years of experience by country"),
@@ -181,6 +188,10 @@ function pick(name) {
 
 // The page's market buttons call this: a country name, or "compare".
 const KEYS = {Morocco: "morocco", France: "france", [MIDDLE]: "middle-east", "United Arab Emirates": "uae", "Saudi Arabia": "saudi-arabia"};
+function lede() {
+  const l = document.querySelector(".hero .lede");
+  if (l) l.textContent = `Data analyst and data scientist job ads posted in the last ${dayText()}, the same period for every country below.`;
+}
 function show(choice) {
   const cmp = choice === "compare";
   document.body.classList.toggle("mk-other", cmp);
@@ -188,34 +199,45 @@ function show(choice) {
   const h1 = document.querySelector(".hero h1");
   if (!cmp) return window.setMarket && window.setMarket(KEYS[choice]);
   if (h1) h1.innerHTML = TITLES.compare;
-  const lede = document.querySelector(".hero .lede");
-  if (lede) lede.textContent = "Data analyst and data scientist job ads from the last 90 days in the countries below, counted the same way as on each country tab.";
+  // Start from the period chosen on the market tabs, once per change there.
+  if (typeof state !== "undefined" && state.days !== tabDays && (state.days === 30 || state.days === 90)) { days = tabDays = state.days; build(); sync(); }
+  tabDays = typeof state !== "undefined" ? state.days : tabDays;
   if (!data) return;
-  $("picker").hidden = false;
+  lede();
+  $("picker").hidden = $("period").hidden = false;
   for (const b of $("picker").querySelectorAll("button[data-name]")) b.setAttribute("aria-pressed", picked.includes(b.dataset.name));
   run();
 }
 
-// The same files the market tabs use, so the comparison always agrees with them. Ads dated over 90 days ago are left out; undated ads stay.
+// The same files the market tabs use, so the comparison always agrees with them. Only ads with a posting date inside the selected period are counted.
 const FILES = {Morocco: "postings.json", France: "postings-france.json", "United Arab Emirates": "postings-uae.json", "Saudi Arabia": "postings-saudi-arabia.json"};
 const SKILLS = ["SQL", "Power BI", "Python", "Excel", "DAX", "Tableau", "R", "Spark", "Machine Learning", "Statistics", "Pandas", "Azure", "AWS", "ETL", "Looker", "SAS"];
 const band = e => { const y = /^\d+/.exec(e || ""); return y ? (+y[0] < 2 ? "0-1" : +y[0] < 4 ? "2-3" : +y[0] < 6 ? "4-5" : "6+") : null; };
 const tally = (rows, f) => { const m = {}; rows.forEach(r => [].concat(f(r)).forEach(k => { if (k) m[k] = (m[k] || 0) + 1; })); return m; };
+// Rebuild every summary for the selected period; the Middle East entry is the UAE and Saudi Arabia together.
+function build() {
+  const countries = Object.entries(RAW).map(([n, rows]) => summary(n, rows));
+  data = {countries, updated_at: new Date().toISOString()};
+  data.middle = merge(countries.filter(c => c.name !== "Morocco" && c.name !== "France"));
+}
 function summary(name, all) {
-  const rows = all.filter(p => { const t = Date.parse(p.posted_at); return isNaN(t) || (Date.now() - t) / 864e5 <= 90; });
+  const rows = all.filter(p => { const t = Date.parse(p.posted_at); return !isNaN(t) && Math.floor((Date.now() - t) / 864e5) <= days; });  // same day count as the market tabs
   const sk = tally(rows, p => p.skills || []), ex = tally(rows, p => band(p.experience));
-  return {name, postings: rows.length, held_for_review: 0, roles: tally(rows, p => p.role_family), sources: tally(rows, p => p.source),
+  return {name, undated: all.filter(p => isNaN(Date.parse(p.posted_at))).length, start: all.map(p => (p.fetched_at || "").slice(0, 10)).filter(Boolean).sort()[0], postings: rows.length, held_for_review: 0, roles: tally(rows, p => p.role_family), sources: tally(rows, p => p.source),
     cities: Object.entries(tally(rows, p => p.city)).sort((x, y) => y[1] - x[1]).slice(0, 8), with_skills: rows.filter(p => (p.skills || []).length).length,
     skills: Object.fromEntries(SKILLS.map(s => [s, sk[s] || 0])), experience_stated: Object.values(ex).reduce((t, v) => t + v, 0),
     experience: Object.fromEntries(Object.keys(BANDS).map(b => [b, ex[b] || 0])), updated: all.updated};
 }
-Promise.all(Object.entries(FILES).map(([n, f]) => fetch(f + "?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).then(j => summary(n, j.postings)))).then(countries => {
-  const d = {countries, updated_at: new Date().toISOString()};
-  data = d;
-  d.middle = merge(d.countries.filter(c => c.name !== "Morocco" && c.name !== "France"));
-  $("updated").textContent = "Counted from the market pages, with ads older than 90 days left out.";
-  for (const n of [...d.countries.map(c => c.name), MIDDLE]) $("picker").append(el("button", {type: "button", "data-name": n, "aria-pressed": "false"}, short(n)));
+Promise.all(Object.entries(FILES).map(([n, f]) => fetch(f + "?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).then(j => { RAW[n] = j.postings; return n; }))).then(() => {
+  build();
+  $("updated").textContent = "Counted from the market pages, for the period selected above.";
+  for (const n of [...data.countries.map(c => c.name), MIDDLE]) $("picker").append(el("button", {type: "button", "data-name": n, "aria-pressed": "false"}, short(n)));
   $("picker").addEventListener("click", e => e.target.dataset.name && pick(e.target.dataset.name));
+  $("period").addEventListener("click", e => {
+    if (!e.target.dataset.days) return;
+    days = +e.target.dataset.days;
+    sync(); build(); lede(); run();
+  });
   picked = ["Morocco", "France", MIDDLE];
   show(document.querySelector("#mkSeg [aria-pressed=true]").dataset.mk);
   fromHash();

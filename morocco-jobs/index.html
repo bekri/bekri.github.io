@@ -768,7 +768,7 @@ window.setMarket = (key) => {
   document.querySelector(".hero .lede").textContent = m.lede;
   if (key === state.market) return;
   state.market = key;
-  Object.assign(state, ALL, { shown: PAGE, data: null });
+  Object.assign(state, ALL, { shown: PAGE, data: null, days: state.days });  // the chosen period carries over to the other tabs
   for (const a of document.querySelectorAll("[data-csv]")) a.href = m.csv;
   for (const a of document.querySelectorAll("[data-json]")) a.href = m.file;
   $("refreshBtn").hidden = true;

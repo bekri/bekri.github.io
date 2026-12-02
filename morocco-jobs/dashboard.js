@@ -51,7 +51,7 @@ th button{all:unset;cursor:pointer;font-weight:600}
 <label>Source <select id="src"></select></label>
 <label>City <select id="city"></select></label>
 <label>Skill asked <select id="skill"></select></label>
-<label>Posted <select id="per"><option value="">Any time</option><option value="90">Last 90 days</option><option value="30">Last 30 days</option></select></label>
+<label>Posted <select id="per"><option value="">Any time</option><option value="365">Last 12 months</option><option value="90">Last 90 days</option><option value="30">Last 30 days</option></select></label>
 <label><input type="checkbox" id="onlysk"> Only ads that list skills</label>
 <button class="chip" id="reset" type="button">Reset</button>
 </div></div>
@@ -74,10 +74,10 @@ th button{all:unset;cursor:pointer;font-weight:600}
 </div>
 <p class="foot">Sources: public Morocco export (postings.json) and the private France, UAE and Saudi Arabia collections, with ads held for location review left out. Skills and years come from ad titles and text snippets, so most ads show none: percentages for skills and years use only the ads that state them, and the count behind each is shown. Totals can differ by one from the published comparison page because this file removes repeats with a simplified rule. Ads dated more than 90 days ago are left out. Snapshot of 1 December 2026, not live.</p>
 `;
-let started = false;
+let started = false, syncPer = () => {};
 async function open() {
   dlg.showModal();
-  if (started) return;
+  if (started) return syncPer();
   started = true;
   try {
     // The same posting files the market tabs use, so the totals agree with them.
@@ -89,6 +89,7 @@ async function open() {
     // Same rule as the rest of the page: ads dated more than 90 days ago are left out; undated ads stay.
     const rows = all.filter(r => !r.dt || (Date.now() - Date.parse(r.dt)) / 864e5 <= 90);
     start(rows);
+    syncPer();
   } catch {
     started = false;
     const p = document.createElement("p");
@@ -112,12 +113,14 @@ function fillSel(id,vals,all){$(id).innerHTML=`<option value="">${all}</option>`
 fillSel("fam",uniq(r=>r.fam),"All roles");fillSel("src",uniq(r=>r.src),"All sources");fillSel("city",uniq(r=>r.city),"All cities");fillSel("skill",uniq(r=>r.sk),"Any");
 $("mk").innerHTML=Object.keys(MK).map(m=>`<button class="chip" type="button" data-m="${m}" aria-pressed="true" style="--c:var(${MK[m]})"><i></i>${sh(m)}</button>`).join("");
 $("mk").onclick=e=>{const b=e.target.closest("button");if(!b)return;const m=b.dataset.m;S.mk.has(m)?S.mk.delete(m):S.mk.add(m);b.setAttribute("aria-pressed",S.mk.has(m));draw()};
-for(const id of["fam","src","city","skill","per"])$(id).onchange=e=>{S[id]=e.target.value;draw()};
+for(const id of["fam","src","city","skill","per"])$(id).onchange=e=>{S[id]=e.target.value;if(id==="per"&&window.setFilter)setFilter("days",e.target.value?+e.target.value:"all");draw()};
+// The period is shared with the market tabs and Compare: take the page's value each time the pop-up opens.
+syncPer=()=>{const d=typeof state!=="undefined"&&state.days!=="all"?String(state.days):"";S.per=d;$("per").value=d;draw()};
 $("onlysk").onchange=e=>{S.only=e.target.checked;draw()};$("q").oninput=e=>{S.q=e.target.value.toLowerCase();draw()};
 $("reset").onclick=()=>{Object.assign(S,{mk:new Set(Object.keys(MK)),fam:"",src:"",city:"",skill:"",per:"",only:false,q:""});for(const id of["fam","src","city","skill","per"])$(id).value="";$("onlysk").checked=false;$("q").value="";root.querySelectorAll("#mk button").forEach(b=>b.setAttribute("aria-pressed",true));draw()};
 function setF(k,v){S[k]=S[k]===v?"":v;$(k).value=S[k];draw()}
 function filt(){return ROWS.filter(r=>S.mk.has(r.m)&&(!S.fam||r.fam===S.fam)&&(!S.src||r.src===S.src)&&(!S.city||r.city===S.city)&&(!S.skill||r.sk.includes(S.skill))&&(!S.only||r.sk.length)&&
- (!S.per||(r.dt&&(today-new Date(r.dt))/864e5<=+S.per))&&(!S.q||(r.role+" "+(r.co||"")).toLowerCase().includes(S.q)))}
+ (!S.per||(r.dt&&Math.floor((Date.now()-new Date(r.dt))/864e5)<=+S.per))&&(!S.q||(r.role+" "+(r.co||"")).toLowerCase().includes(S.q)))}
 function count(rows,f){const c={};rows.forEach(r=>{[].concat(f(r)).forEach(v=>{if(v!=null&&v!=="")c[v]=(c[v]||0)+1})});return Object.entries(c).sort((a,b)=>b[1]-a[1])}
 // horizontal bars; segs optional: [[label,value,colour],...]
 function bars(el,items,o={}){const mx=Math.max(1,...items.map(i=>i[1]));

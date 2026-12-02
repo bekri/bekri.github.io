@@ -236,6 +236,8 @@ Promise.all(Object.entries(FILES).map(([n, f]) => fetch(f + "?t=" + Date.now(), 
   $("period").addEventListener("click", e => {
     if (!e.target.dataset.days) return;
     days = +e.target.dataset.days;
+    if (window.setFilter) setFilter("days", days);  // the market tabs and the Dashboard share this period
+    tabDays = days;
     sync(); build(); lede(); run();
   });
   picked = ["Morocco", "France", MIDDLE];

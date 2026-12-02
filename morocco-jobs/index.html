@@ -181,7 +181,7 @@ tr.old td{opacity:.6}
 .diagram .ahd{fill:var(--accent)}
 .swipe{display:none}
 @media (max-width:660px){.swipe{display:block}}
-dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:none}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .meta>:not(#dashBtn){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
+dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:none}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .meta>:not(#dashBtn):not(#refreshBtn):not(#refreshMsg){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
 </style>
 </head>
 <body>
@@ -200,7 +200,7 @@ dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:non
       <button type="button" class="ghost" id="dashBtn" aria-haspopup="dialog" aria-controls="dashDlg">Dashboard</button>
       <p class="live" id="updated"><i aria-hidden="true"></i><span>Loading the latest data&hellip;</span></p>
       <a class="ghost" href="postings.csv" data-csv download>Download CSV</a>
-      <button type="button" class="ghost" id="refreshBtn" hidden>Check for new ads</button>
+      <button type="button" class="ghost" id="refreshBtn" title="Collects new ads for all countries" hidden>Check for new ads</button>
       <span class="msg" id="refreshMsg" role="status" aria-live="polite"></span>
     </div>
   </section>
@@ -750,7 +750,7 @@ async function load() {
       `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} ads`)
       + (state.old ? ` · ${state.old} older than 90 days left out` : "");
     render();
-    $("refreshBtn").hidden = !refreshUrl() || state.market !== "morocco";
+    $("refreshBtn").hidden = !refreshUrl();  // one run collects every country, so the button shows on every tab
   } catch (err) {
     $("updated").lastElementChild.textContent = "Live data unavailable";
     $("status").hidden = false;
@@ -809,7 +809,7 @@ $("refreshBtn").addEventListener("click", async () => {
     const body = await r.json().catch(() => ({}));
     if (r.status === 429) { say(`Checked recently. Try again after ${hhmm(body.next_allowed)}.`); return; }
     if (r.status !== 202 && r.status !== 409) throw new Error("HTTP " + r.status);
-    say("Collecting new ads on the server. This takes a few minutes…");
+    say("Collecting new ads for all countries on the server. This takes a few minutes…");
     let st;
     for (let i = 0; i < 60; i++) {   // up to 10 minutes
       await sleep(10000);
@@ -822,7 +822,7 @@ $("refreshBtn").addEventListener("click", async () => {
     for (let i = 0; i < 18; i++) {   // GitHub Pages needs about a minute to publish
       await sleep(10000);
       await load();
-      if (state.data.updated_at !== before) { say(`Updated: ${state.data.postings.length} ads now.`); return; }
+      if (state.data.updated_at !== before) { if (document.body.classList.contains("mk-other")) return location.reload(); say(`Updated: ${state.data.postings.length} ads now.`); return; }
     }
     say("Done. No new ads were found this time.");
   } catch (e) {

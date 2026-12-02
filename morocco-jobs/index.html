@@ -94,6 +94,15 @@ code{font-size:13px;background:var(--panel);border:1px solid var(--line);border-
 .help-fab{transition:transform .15s}
 @media (prefers-reduced-motion:reduce){.help-fab{transition:none}}
 dialog.how{margin:auto;width:min(760px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text)}
+.hist h2{font-size:18px;font-weight:600;margin:26px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--text)}
+.hist h2:first-child{margin-top:0}
+.hist h3{font-size:15px;font-weight:600;margin:20px 0 6px;color:var(--accent)}
+.hist ul{margin:6px 0;display:grid;gap:6px}
+.hist .tw{overflow-x:auto;margin:8px 0}
+.hist table{border-collapse:collapse;width:100%}
+.hist th,.hist td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.hist a{color:var(--accent)}
+.hist .hman{color:var(--accent)}
 dialog.how::backdrop{background:rgba(8,10,9,.72);backdrop-filter:blur(3px)}
 .how-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;background:var(--panel);border-bottom:1px solid var(--line)}
 .how-head h2{font-family:var(--serif);font-style:italic;font-weight:400;font-size:28px}
@@ -290,6 +299,7 @@ dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:non
   <footer class="foot">
     <button type="button" id="howLink" aria-haspopup="dialog" aria-controls="how">How it's built</button>
     <button type="button" id="termsBtn" aria-haspopup="dialog" aria-controls="termsDlg">Terms and legal information</button>
+    <button type="button" id="histBtn" aria-haspopup="dialog" aria-controls="histDlg">Project history</button>
     <a href="postings.csv" data-csv download>Data as CSV</a>
     <a href="postings.json" data-json>Data as JSON</a>
   </footer>
@@ -311,6 +321,178 @@ dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:non
     <p><b>Permissions and rules.</b> I have not asked LinkedIn, Emploi.ma, Jooble or Indeed for permission. I have not reviewed the terms of LinkedIn or Emploi.ma. Jooble's terms say its content may not be copied for republication and do not say how the API may be used, so only short facts and a link are shown for Jooble postings. I looked at the terms and robots.txt rules of Indeed and Rekrute, and at EU text and data mining rules and one US court decision, as background. I do not claim that this project is legally compliant with any site's terms or any law, and none of this is legal advice. I am responsible for the project and for the decision to publish it.</p>
     <p><b>Personal information.</b> I do not intentionally collect personal data about candidates or recruiters. I have not audited every posting for personal data.</p>
     <p><b>Limits.</b> Data may be old, incomplete or wrong, and some ads may have been removed since. Skills and experience are found by simple text patterns and are missing for many postings. Do not rely on this page for decisions about employment.</p>
+  </div>
+</dialog>
+
+<dialog class="how" id="histDlg" aria-labelledby="histH">
+  <div class="how-head"><h2 id="histH">Project history</h2><button class="how-close" type="button" id="histClose">Close</button></div>
+  <div class="how-body hist" style="display:block">
+<p>Chronological record of the project, from the first request on 30 November 2026 to 2 December 2026. Each entry gives the request (summarised), the work done by the AI assistant (Claude), and the manual work done by Zakariae. Times are UTC (Morocco is UTC+1). Commit links are in the public repository <code>bekri/bekri.github.io</code>.</p>
+<p>Legend: <strong>(student)</strong> = work done by Zakariae personally. <strong>(AI)</strong> = work done by the assistant.</p>
+<h2>Project summary</h2>
+<ul>
+<li><strong>Assignment:</strong> the previous week's task used a CSV of Data Analyst / Data Scientist postings in Morocco (postings, cities, employers, years of experience, skills). The new task was to gather updated data independently.</li>
+<li><strong>Approach chosen:</strong> an Ubuntu server (Oracle Cloud) collects postings every 6 hours, publishes them to a live page on the student's GitHub Pages portfolio, and exposes a CSV for Power BI.</li>
+<li><strong>Live page:</strong> https://bekri.github.io/morocco-jobs/</li>
+<li><strong>Power BI feed:</strong> https://bekri.github.io/morocco-jobs/postings.csv</li>
+</ul>
+<h2>Work done only by the student (summary)</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Created and configured the Ubuntu server (Oracle Cloud), SSH key <code>ssh-key-2026-11-19.key</code>, project folder <code>~/labour-intelligence</code>, TinyFish API key, Python/FastAPI/SQLite setup (done before the first request, listed in the first message)</td>
+<td>by 30 Nov</td>
+</tr>
+<tr>
+<td>Decided the architecture (no open server ports, no second repository, host on own portfolio)</td>
+<td>30 Nov</td>
+</tr>
+<tr>
+<td>Added the GitHub deploy key (write access) to <code>bekri.github.io</code></td>
+<td>30 Nov 02:04</td>
+</tr>
+<tr>
+<td>Requested a Jooble API key (US key, then Morocco key) and added both to the server <code>.env</code></td>
+<td>30 Nov 20:27 to 20:34</td>
+</tr>
+<tr>
+<td>Signed up to HasData and added the API key to the server <code>.env</code></td>
+<td>30 Nov 20:45</td>
+</tr>
+<tr>
+<td>Tested the Power BI connection (Web connector error; file downloaded fine in a browser)</td>
+<td>30 Nov 03:00</td>
+</tr>
+<tr>
+<td>Relayed the professor's instructions (dashboard and second-AI review; Morocco / France / Middle East comparison on a single page)</td>
+<td>30 Nov, 1 Dec</td>
+</tr>
+<tr>
+<td>Obtained written permission from Rekrute by email to publish its job ads (reported by the student on 1 Dec)</td>
+<td>by 1 Dec</td>
+</tr>
+<tr>
+<td>Ran the deployment scripts on their own PC against the server (<code>golive.sh</code>, <code>golive-rekrute.sh</code>)</td>
+<td>1 Dec</td>
+</tr>
+<tr>
+<td>Added France, UAE and Saudi Arabia to the server's data fetch</td>
+<td>1 Dec, before 22:58</td>
+</tr>
+<tr>
+<td>Reviewed every page change on the live site and gave feedback; approved or rejected each step</td>
+<td>throughout</td>
+</tr>
+<tr>
+<td>Confirmed that a server login from an unknown address was their own; approved removal of an unused <code>.env</code> file from the portfolio repository</td>
+<td>1 Dec</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Chronological log</h2>
+<h3>30 November 2026</h3>
+<p><strong>01:09 to 01:33 UTC: Project start and planning</strong>
+- <strong>Request (student):</strong> described the assignment (see summary above), asked for an Ubuntu-server-based live fetch, a live site and Power BI display. Provided the server key location, the existing <code>labour-intelligence</code> folder and the tools already installed (TinyFish API, httpx, BeautifulSoup4, lxml, Python 3.12, FastAPI, Uvicorn, SQLite, Git, curl). Asked to include LinkedIn.
+- <strong>AI:</strong> drafted a plan (collectors, scheduler, site, Power BI), then connected to the server read-only and reported its state: empty skeleton, 1 GB RAM, ports in use, no cron.</p>
+<p><strong>01:33 to 01:50: Collectors and schedule</strong>
+- <strong>Request (student):</strong> "go".
+- <strong>AI:</strong> tested LinkedIn, Rekrute and Emploi.ma from the server. Rekrute returned 403 and Emploi.ma a Cloudflare check; neither was bypassed. Extended the database schema (source, url, posted_at, fetched_at, role family), wrote collectors using the TinyFish Search API for LinkedIn and Emploi.ma, and ran them once (32 postings). Added a systemd timer (every 6 hours) and a FastAPI dashboard on port 8000.</p>
+<p><strong>01:50 to 02:10: Hosting decision and first live page</strong>
+- <strong>Request (student):</strong> refused to open port 8000; wanted the site on GitHub and rejected creating a second repository; asked to use the portfolio and a dedicated page instead.
+- <strong>AI:</strong> moved to a push model (the server pushes data files; nothing connects in), disabled the port-8000 site, generated a deploy key, built the <code>/morocco-jobs/</code> page in the portfolio style with a Data category on the homepage. Pull request #3.
+- <strong class="hman">Manual (student):</strong> added the deploy key ("Jobs Postings", write access) to <code>bekri.github.io</code> at about 02:04.
+- <strong>Result:</strong> PR #3 merged, page live: <a href="https://github.com/bekri/bekri.github.io/commit/7ee8031"><code>7ee8031</code></a>. First data pushed: <a href="https://github.com/bekri/bekri.github.io/commit/b909656"><code>b909656</code></a>.</p>
+<p><strong>02:13 to 02:35: "Fetch new data now" button and "?" panel</strong>
+- <strong>Request (student):</strong> a button on the page that triggers a new fetch; then a floating "?" button explaining the build (Oracle server, scripts, APIs, Cloudflare, with a diagram).
+- <strong>AI:</strong> installed a Cloudflare quick tunnel and a small FastAPI service (POST /refresh, GET /status, 30-minute cooldown), and added the button (PR #4, <a href="https://github.com/bekri/bekri.github.io/commit/193d6c3"><code>193d6c3</code></a>). Built the "How it's built" panel with a diagram (PR #5, <a href="https://github.com/bekri/bekri.github.io/commit/b23da24"><code>b23da24</code></a>).
+- <strong class="hman">Manual (student):</strong> approved installing the tunnel.</p>
+<p><strong>02:00 to 02:01: Source decision</strong>
+- <strong>Request (student):</strong> tried SerpApi (no Morocco support), then chose to keep the existing TinyFish-based fetcher.
+- <strong>AI:</strong> compared jobs APIs; Google Jobs-based services do not cover Morocco.</p>
+<p><strong>02:45 to 03:02: Explanations and Power BI</strong>
+- <strong>Request (student):</strong> asked what each script and tool does, wanted a message for teachers, asked how to connect Power BI.
+- <strong>AI:</strong> explained job.py, collectors, FastAPI, Uvicorn, the tunnel; drafted a teacher message; gave Power BI steps.
+- <strong class="hman">Manual (student):</strong> tried the Power BI Web connector (error "unable to retrieve the contents of the web page"). The CSV link downloaded correctly in a browser; the AI proposed the Text/CSV connector or a blank query. The history does not record the outcome.</p>
+<p><strong>15:16 to 15:45: Beginner documentation for the presentation</strong>
+- <strong>Request (student):</strong> an in-depth, beginner-level explanation of every tool and the full logic, since a presentation was required.
+- <strong>AI:</strong> produced a beginner explainer document (definitions, step-by-step build, diagram, file-by-file walkthrough read from the server code).</p>
+<p><strong>17:13 to 19:57: Additional sources and filters</strong>
+- <strong>Request (student):</strong> asked about other blocked sites, Indeed APIs and ways to collect from Rekrute and Indeed; relayed the professor's message about a second-AI code review and dashboard.
+- <strong>AI:</strong> checked robots.txt and sitemaps (Rekrute sitemap open; ad pages 403). Added city, source, employer, skill and experience filters (PR #6, <a href="https://github.com/bekri/bekri.github.io/commit/9995dd2"><code>9995dd2</code></a>).
+- <strong class="hman">Manual (student):</strong> approved the merge.</p>
+<p><strong>20:00 to 20:20: Legal and compliance discussion</strong>
+- <strong>Request (student):</strong> asked for legal grounds to collect from Rekrute and Indeed, then a detailed source-by-source reassessment (EU Directive 2019/790 Art. 4, hiQ v. LinkedIn, Indeed and Rekrute terms), asking for modular connectors with per-source compliance switches.
+- <strong>AI:</strong> declined to build CAPTCHA/anti-bot circumvention (stated limit, kept throughout), and produced a written source-by-source assessment for Indeed and Rekrute. Refactored collectors into connectors configured in <code>config/sources.json</code>.</p>
+<p><strong>20:27 to 21:03: Jooble and Indeed (via HasData)</strong>
+- <strong>Request (student):</strong> integrate Indeed through HasData as a separate connector; add Jooble.
+- <strong>AI:</strong> built both connectors, tested Moroccan coverage (Jooble Morocco: 15 data roles, mostly recent; Indeed Morocco via HasData: 44 postings), and published them on request ("publish jooble", "publish"). Page grew from 56 to 116 postings.
+- <strong class="hman">Manual (student):</strong> requested the Jooble API key (a US key first, which did not cover Morocco, then a Morocco key) and added both to <code>.env</code>; signed up to HasData and added its key to <code>.env</code> with a hidden-input command (key length checked, value never printed).</p>
+<p><strong>21:15 to 21:51: Page text and documentation</strong>
+- <strong>Request (student):</strong> asked why some sites were treated differently; asked to update the "?" panel with the beginner explainer and new sources; asked that headings in documentation read as neutral project documentation; asked that a CAPTCHA on one route should not mean the source is dropped.
+- <strong>AI:</strong> merged PR #7 (search box, Terms section, new "?" panel, <a href="https://github.com/bekri/bekri.github.io/commit/77cac3d"><code>77cac3d</code></a>) and PR #8 (block-handling wording, <a href="https://github.com/bekri/bekri.github.io/commit/300db02"><code>300db02</code></a>). Built Greenhouse/Lever/Workable and Dreamjob connectors (found no data roles; left disabled).</p>
+<p><strong>21:59 to 22:47: Employer search and data quality</strong>
+- <strong>Request (student):</strong> add an employer search to every run (ALTEN, AXA, Sofrecom, Coface, Société Générale, CGI, Orange, Devoteam, OCP, Capgemini) and merge the Indeed status panel and PR #8; noticed that the dashboard totals did not match the top employer count.
+- <strong>AI:</strong> added employer search (18 new postings in the first run; page 116 → 124); fixed employer-name merging and added coverage lines (PR #10, <a href="https://github.com/bekri/bekri.github.io/commit/d426e63"><code>d426e63</code></a>); Indeed status panel (<a href="https://github.com/bekri/bekri.github.io/commit/3b6cdb1"><code>3b6cdb1</code></a>). Evaluated Scrapling, Playwright and Crawlee and recommended none (memory and disk cost on a 1 GB server).
+- <strong class="hman">Manual (student):</strong> gave the "merge" approvals.</p>
+<p><strong>22:53 to 23:05: Requests outside scope</strong>
+- <strong>Request (student):</strong> asked for research into free CAPTCHA-solving tools; the AI declined that specific part and continued with other work (browser session handling, feeds, retries, more sources). Student also asked about SearchAPI.io (paid after a trial; not adopted).</p>
+<p><strong>23:10 to 23:57: Project review</strong>
+- <strong>Request (student):</strong> a deep review of the project for data science: visuals, data quality, code and API.
+- <strong>AI:</strong> produced a review ("Morocco Jobs Review"); verified its own findings against live data, then prepared four fixes: wrong skill counts ("Statistics" matched degree names), employer-name merging, de-duplication, and a daily database backup.
+- <strong class="hman">Manual (student):</strong> asked for verification before approving; said "go" and "go live". The automatic deployment was blocked by a safety check on the PC session, so the student ran the deployment script themselves (see 1 December).</p>
+<h3>1 December 2026</h3>
+<p><strong>00:00 to 00:36: Go-live and Rekrute</strong>
+- <strong class="hman">Manual (student):</strong> ran <code>golive.sh</code> against the server (00:13): backup made, skill counts corrected, daily backup timer enabled. Confirmed that a server login from another address was their own.
+- <strong>Request (student):</strong> reported having Rekrute's written permission by email and asked that Rekrute ads be published; asked that the page not mention permission.
+- <strong>AI:</strong> prepared a preview (123 → 148 postings, 27 from Rekrute) and published it after the student ran <code>golive-rekrute.sh</code> at about 00:21 (<a href="https://github.com/bekri/bekri.github.io/commit/38637b5"><code>38637b5</code></a>).
+- <strong>Request (student):</strong> asked whether <code>.env</code> in the portfolio was important; AI found it came from an older commit of the repository (May 2025) and was unused. Student approved deletion: <a href="https://github.com/bekri/bekri.github.io/commit/242ad49"><code>242ad49</code></a>.
+- <strong>Request (student):</strong> the "How it's built" section was not detailed or student-friendly enough, and the Terms section was visually too prominent.
+- <strong>AI:</strong> rewrote "How it's built" (six-step overview, word list, 12 sections) and moved the terms into a pop-up opened from a footer link (<a href="https://github.com/bekri/bekri.github.io/commit/2ef0f5f"><code>2ef0f5f</code></a>).</p>
+<p><strong>00:57 to 01:20: Visitor-focused redesign</strong>
+- <strong>Request (student):</strong> review the page as a visitor who wants to read data.
+- <strong>AI:</strong> ranked ten improvements; implemented headline facts first, removable filter chips, clickable bars, level instead of experience, ad cards on phones (<a href="https://github.com/bekri/bekri.github.io/commit/2c4c34a"><code>2c4c34a</code></a>). Restored the architecture diagram after the student noticed it was gone (<a href="https://github.com/bekri/bekri.github.io/commit/f29f571"><code>f29f571</code></a>).</p>
+<p><strong>01:42 to 01:55: Data quality</strong>
+- <strong>Request (student):</strong> fix duplicates, employer-in-title cases and add the BI / data-engineer category and Capgemini ("we need clean reliable data").
+- <strong>AI:</strong> duplicate and title clean-up published (145 ads). BI/engineer category and Capgemini prepared (145 → 172), pending a role filter in PR #12.</p>
+<p><strong>22:58 to 23:52: Multi-country comparison</strong>
+- <strong class="hman">Manual (student):</strong> added France, UAE and Saudi Arabia to the server's fetch.
+- <strong>Request (student):</strong> review that code and logic, add the countries to GitHub, and build a comparison of two or three countries covering numbers, skills required and years of experience.
+- <strong>AI:</strong> reviewed and improved parsers (years: 26 → 32 of 32 test phrases; skills: 7 → 11 of 11), removed cross-provider repeats, wrote a country-comparison export. Built a comparison page where the visitor picks countries and presses Compare, with charts.
+- <strong>Request (student):</strong> said the professor requires the comparison on a single page (Morocco, France, Middle East; UAE and Saudi as finer options); the main page must not be redesigned.
+- <strong>Request (student):</strong> relayed the professor's Practice 1 (give the code to a second AI for review and a slice-and-dice dashboard) and Practice 2 (rerun for France, compare skills with a bar graph, later Morocco / France / Middle East).
+- <strong>AI:</strong> a second assistant session reviewed the code and built an offline dashboard (filters by market, role, source, city, skill, period). Pages pushed through the GitHub connector: <a href="https://github.com/bekri/bekri.github.io/commit/8cc6199"><code>8cc6199</code></a>. Country tabs added to the main page, compare page changed into a redirect (<a href="https://github.com/bekri/bekri.github.io/commit/4d8ac52"><code>4d8ac52</code></a>); dashboard changed to a pop-up in the portfolio style (<a href="https://github.com/bekri/bekri.github.io/commit/610941c"><code>610941c</code></a>); France and Middle East tabs rebuilt to reuse the Morocco view (<a href="https://github.com/bekri/bekri.github.io/commit/2ed3262"><code>2ed3262</code></a>).
+- <strong class="hman">Manual (student):</strong> tested the pages live and reported problems (comparison buttons did nothing, tabs different from Morocco, separate pages instead of tabs). The AI had also asked the student to run PowerShell commands, which they rejected in favour of using the GitHub connector.</p>
+<h3>2 December 2026</h3>
+<p><strong>00:03 to 00:13: Same cleanup for new countries; 90-day window</strong>
+- <strong>Request (student):</strong> the new countries should go through every Morocco fix (links, de-duplication, employer clean-up, categories).
+- <strong>AI:</strong> applied the Morocco cleanup code to the new countries (France 58, UAE 47, Saudi Arabia 21 postings after cleanup). Comparison now leaves out ads dated more than 90 days ago (<a href="https://github.com/bekri/bekri.github.io/commit/6fbe802"><code>6fbe802</code></a>).</p>
+<p><strong>12:09 to 12:49: Visual checks, maps, new sources, archive</strong>
+- <strong>Request (student):</strong> check that the pages match; add different sources for France and the Middle East; clean or archive old data; add maps with city counts.
+- <strong>AI:</strong> added a map to each tab's "Where" section (Morocco shown whole, including the Sahara), aligned Compare and Dashboard with the tabs (<a href="https://github.com/bekri/bekri.github.io/commit/f6d0b46"><code>f6d0b46</code></a>). Added APEC, HelloWork and France Travail for France and GulfTalent and Naukrigulf for UAE and Saudi Arabia on the server; ads older than 90 days are moved to an archive (50 ads archived). Added the "Check for new ads" button to every tab (<a href="https://github.com/bekri/bekri.github.io/commit/2630cb8"><code>2630cb8</code></a>).
+- <strong class="hman">Manual (student):</strong> approved "push all live". Deployment from the PC session was blocked by its safety check and a first script failed because of line endings; the assistant supplied <code>deploy.cmd</code> in the server folder and the deploy was then reported successful at 12:45.</p>
+<p><strong>16:04 to 16:12: Fair period comparison</strong>
+- <strong>Request (student):</strong> the period filter must stay when switching countries, and the comparison must use the same time span for all countries (30 or 90 days); asked whether the dashboard has the filter.
+- <strong>AI:</strong> one shared period across tabs, Compare and Dashboard (<a href="https://github.com/bekri/bekri.github.io/commit/f84cf56"><code>f84cf56</code></a>, <a href="https://github.com/bekri/bekri.github.io/commit/04a861d"><code>04a861d</code></a>). At 30 days: Morocco 29, France 92, Middle East 51 postings (172 total).</p>
+<p><strong>16:14: Project history</strong>
+- <strong>Request (student):</strong> a git-style history of requests, AI work and manual work, for the professors (this document).</p>
+<h2>Automated data commits</h2>
+<p>Server commits titled "Update jobs data" / "Update Morocco jobs data" (author <code>bekri</code>, made by the server with the deploy key) occur every 6 hours, from <a href="https://github.com/bekri/bekri.github.io/commit/b909656"><code>b909656</code></a> on 30 November onward.</p>
+<h2>Decisions and limits worth knowing</h2>
+<ul>
+<li>No port is open on the server; data is pushed to GitHub, and the page fetches nothing from the server directly except through the Cloudflare tunnel used by the refresh button.</li>
+<li>The assistant did not build CAPTCHA solving, fingerprint disguise or proxy rotation. A 403 or bot check is logged and other legitimate routes are used (search index, official API, third-party provider).</li>
+<li>Skills and years of experience are found in few postings because only titles and short extracts are read; pages state coverage rather than showing zeros.</li>
+<li>Rekrute listings are published with the permission reported by the student; Indeed listings come through HasData, a paid third-party API; Jooble through its official API.</li>
+<li>Data begins on 30 November 2026, so the page is a snapshot, not a trend.</li>
+</ul>
+<h2>Sources for this history</h2>
+<p>Project chat and thread logs (30 Nov to 2 Dec 2026) and the commit history of <code>bekri/bekri.github.io</code>. Items the history does not record (for example the outcome of the Power BI test, or whether the teacher message was sent) are marked as such.</p>
   </div>
 </dialog>
 
@@ -788,6 +970,11 @@ $("termsBtn").addEventListener("click", () => terms.showModal());
 $("termsClose").addEventListener("click", () => terms.close());
 terms.addEventListener("click", (e) => { if (e.target === terms) terms.close(); });
 if (location.hash === "#terms") terms.showModal();
+const hist = $("histDlg");
+$("histBtn").addEventListener("click", () => hist.showModal());
+$("histClose").addEventListener("click", () => hist.close());
+hist.addEventListener("click", (e) => { if (e.target === hist) hist.close(); });
+if (location.hash === "#history") hist.showModal();
 
 // The server publishes its current Cloudflare quick-tunnel address in the feed; it changes when the tunnel restarts.
 function refreshUrl() {

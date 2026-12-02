@@ -142,16 +142,23 @@ function single(c) {
 }
 
 function compare(cs) {
-  const skills = Object.keys(data.countries[0].skills).filter(s => cs.some(c => c.skills[s]))
-    .sort((a, b) => cs.reduce((t, c) => t + pct(c.skills[b], c.postings) - pct(c.skills[a], c.postings), 0)).slice(0, 8);
-  const topSkills = c => top(c, x => x.skills).map(([s, n]) => `${s} ${pct(n, c.postings)}%`).join(", ") || "none found";
+  const topSkills = c => top(c, x => x.skills).map(([s, n]) => `${s} ${pct(n, c.with_skills)}%`).join(", ") || "none found";
   const yearsText = c => c.experience_stated ? `${c.experience_stated} of ${c.postings}, most often ${BANDS[top(c, x => x.experience)[0][0]]}` : "none stated";
   const table = el("div", {class: "tablewrap"}, el("table", {},
-    el("thead", {}, el("tr", {}, ...["Country", "Postings", "Most named skills", "Years of experience stated"].map(h => el("th", {scope: "col"}, h)))),
+    el("thead", {}, el("tr", {}, ...["Country", "Postings", "Most named skills (share of ads with skills)", "Years of experience stated"].map(h => el("th", {scope: "col"}, h)))),
     el("tbody", {}, ...cs.map(c => el("tr", {}, el("td", {}, Object.assign(el("i", {class: "dot"}), {style: `background:${colorOf(c)}`}), short(c.name)),
       el("td", {class: "n"}, String(c.postings)), el("td", {}, topSkills(c)), el("td", {}, yearsText(c)))))));
   const big = (c) => el("div", {}, el("b", {style: `color:${colorOf(c)}`}, String(c.postings)), el("span", {}, `job ads · ${short(c.name)}`),
     el("small", {}, `${c.roles["Data Analyst"] || 0} data analyst · ${c.roles["Data Scientist"] || 0} data scientist`));
+  const share = (c, k) => pct(c.skills[k], c.with_skills);
+  const core = ["Excel", "Power BI", "SQL", "Python"];
+  const skills = [...new Set([...core, ...Object.keys(data.countries[0].skills).filter(k => cs.some(c => c.skills[k])).sort((x, y) => cs.reduce((t, c) => t + share(c, y) - share(c, x), 0))])].slice(0, 8);
+  // Skills whose share differs by 20 points or more between two selected countries, with the method reasons that may explain it.
+  const gaps = skills.map(k => { const v = cs.map(c => [c, share(c, k)]).sort((x, y) => y[1] - x[1]); return {k, hi: v[0], lo: v[v.length - 1]}; }).filter(g => g.hi[1] - g.lo[1] >= 20);
+  const few = c => c.with_skills < 10 ? ` ${short(c.name)} has only ${c.with_skills} ads with a readable skill, so one ad moves its share by ${Math.round(100 / Math.max(1, c.with_skills))} points.` : "";
+  const skillNotes = el("div", {class: "note"}, el("p", {}, gaps.length ? "Skills that differ by 20 points or more between countries:" : "No skill in this chart differs by 20 points or more between the selected countries."),
+    ...(gaps.length ? [list(gaps.map(g => `${g.k}: ${short(g.hi[0].name)} ${g.hi[1]}% against ${short(g.lo[0].name)} ${g.lo[1]}%.${few(g.hi[0])}${g.lo[0] === g.hi[0] ? "" : few(g.lo[0])}`)),
+      el("p", {}, "Possible method reasons, besides real differences between the job markets: the countries are collected from different sources, skills are read only from the ad title and a short text so most ads list none, ads may name tools in French or not at all, and the samples are small.")] : []));
   const lead = c => top(c, x => x.skills).map(([s]) => s);
   const shared = lead(cs[0]).filter(s => cs.every(c => lead(c).includes(s)));
   const thin = cs.filter(c => c.with_skills < 10).map(c => `${short(c.name)} (${c.with_skills} of ${c.postings})`);
@@ -170,7 +177,9 @@ function compare(cs) {
     panel("Are the markets similar or different?", "", list(verdict)),
     panel("Postings", `Data analyst and data scientist postings dated within the last ${dayText()}, after removing repeats`, postingsChart(cs),
       el("p", {class: "note"}, "Collection started on: " + cs.map(c => `${short(c.name)} ${c.start ? when(c.start) : "unknown"}`).join(", ") + ". All countries use the same period of posting dates, but ads posted before a country's collection started appear only if they were still listed then, so a longer period favours the country collected for longer. Ads with no posting date are not counted: " + cs.map(c => `${short(c.name)} ${c.undated}`).join(", ") + ".")),
-    panel("Skills asked", "Share of postings naming the skill (top 8)", key(cs), columns(cs, skills, (c, s) => pct(c.skills[s], c.postings), "Skills asked by country")),
+    panel("Skills asked", `Share of each country's postings with a readable skill that name the skill, posted in the last ${dayText()} (top 8)`,
+      el("div", {class: "key"}, ...cs.map(c => el("span", {}, Object.assign(el("i"), {style: `background:${colorOf(c)}`}), `${short(c.name)} (${c.with_skills} ads with skills)`))),
+      columns(cs, skills, (c, k) => share(c, k), "Skills asked by country"), skillNotes),
     panel("Years of experience", "Share of postings stating that minimum number of years", key(cs),
       columns(cs, Object.values(BANDS), (c, label) => pct(c.experience[Object.keys(BANDS).find(b => BANDS[b] === label)], c.postings), "Years of experience by country"),
       el("p", {class: "note"}, "Years were stated in " + cs.map(c => `${c.experience_stated} of ${c.postings} ${short(c.name)} postings`).join(", ") + ". Small numbers: read the bands as examples, not as a typical requirement.")));
@@ -211,7 +220,13 @@ function show(choice) {
 
 // The same files the market tabs use, so the comparison always agrees with them. Only ads with a posting date inside the selected period are counted.
 const FILES = {Morocco: "postings.json", France: "postings-france.json", "United Arab Emirates": "postings-uae.json", "Saudi Arabia": "postings-saudi-arabia.json"};
-const SKILLS = ["SQL", "Power BI", "Python", "Excel", "DAX", "Tableau", "R", "Spark", "Machine Learning", "Statistics", "Pandas", "Azure", "AWS", "ETL", "Looker", "SAS"];
+const SKILLS = ["SQL", "Power BI", "Python", "Excel", "DAX", "Tableau", "R", "Spark", "Machine Learning", "Statistics", "Pandas", "Azure", "AWS", "ETL", "Looker", "SAS", "Snowflake", "dbt", "Qlik Sense", "BigQuery"];
+// Skill names are matched without case or accents, so English and French spellings count as the same skill.
+const ALIAS = {"powerbi": "Power BI", "power-bi": "Power BI", "microsoft power bi": "Power BI", "ml": "Machine Learning", "apprentissage automatique": "Machine Learning", "apprentissage machine": "Machine Learning",
+  "statistiques": "Statistics", "statistique": "Statistics", "stats": "Statistics", "ms excel": "Excel", "microsoft excel": "Excel", "pyspark": "Spark", "apache spark": "Spark", "microsoft azure": "Azure", "amazon web services": "AWS", "looker studio": "Looker", "qlik": "Qlik Sense", "qlikview": "Qlik Sense"};
+const norm = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+const canon = t => ALIAS[norm(t)] || SKILLS.find(k => norm(k) === norm(t)) || t;
+const skillsOf = p => [...new Set((p.skills || []).map(canon))];
 const band = e => { const y = /^\d+/.exec(e || ""); return y ? (+y[0] < 2 ? "0-1" : +y[0] < 4 ? "2-3" : +y[0] < 6 ? "4-5" : "6+") : null; };
 const tally = (rows, f) => { const m = {}; rows.forEach(r => [].concat(f(r)).forEach(k => { if (k) m[k] = (m[k] || 0) + 1; })); return m; };
 // Rebuild every summary for the selected period; the Middle East entry is the UAE and Saudi Arabia together.
@@ -222,9 +237,9 @@ function build() {
 }
 function summary(name, all) {
   const rows = all.filter(p => { const t = Date.parse(p.posted_at); return !isNaN(t) && Math.floor((Date.now() - t) / 864e5) <= days; });  // same day count as the market tabs
-  const sk = tally(rows, p => p.skills || []), ex = tally(rows, p => band(p.experience));
+  const sk = tally(rows, skillsOf), ex = tally(rows, p => band(p.experience));
   return {name, undated: all.filter(p => isNaN(Date.parse(p.posted_at))).length, start: all.map(p => (p.fetched_at || "").slice(0, 10)).filter(Boolean).sort()[0], postings: rows.length, held_for_review: 0, roles: tally(rows, p => p.role_family), sources: tally(rows, p => p.source),
-    cities: Object.entries(tally(rows, p => p.city)).sort((x, y) => y[1] - x[1]).slice(0, 8), with_skills: rows.filter(p => (p.skills || []).length).length,
+    cities: Object.entries(tally(rows, p => p.city)).sort((x, y) => y[1] - x[1]).slice(0, 8), with_skills: rows.filter(p => skillsOf(p).length).length,
     skills: Object.fromEntries(SKILLS.map(s => [s, sk[s] || 0])), experience_stated: Object.values(ex).reduce((t, v) => t + v, 0),
     experience: Object.fromEntries(Object.keys(BANDS).map(b => [b, ex[b] || 0])), updated: all.updated};
 }

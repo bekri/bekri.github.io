@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T00:09:59Z",
- "count": 162,
+ "updated_at": "2026-12-02T06:12:33Z",
+ "count": 164,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1868,6 +1868,27 @@
    "origin_site": null
   },
   {
+   "id": 1557,
+   "source": "emploi.ma",
+   "url": "https://www.emploi.ma/offre-emploi-maroc/data-scientist-7828371",
+   "role": "Data Scientist - International",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2023-06-17",
+   "fetched_at": "2026-12-02T06:07:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
    "id": 35,
    "source": "emploi.ma",
    "url": "https://www.emploi.ma/offre-emploi-maroc/data-analyst-7635786",
@@ -2029,6 +2050,30 @@
    ],
    "posted_at": "2016-03-14",
    "fetched_at": "2026-11-30T20:57:56+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 1532,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4435679999",
+   "role": "QA IA / Data Scientist - منطقة كازابلانكا الحضرية",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Python",
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-02T06:04:46+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

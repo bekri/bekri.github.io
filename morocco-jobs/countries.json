@@ -3,13 +3,13 @@
  "countries": [
   {
    "name": "Morocco",
-   "postings": 162,
-   "records": 199,
+   "postings": 164,
+   "records": 202,
    "held_for_review": 0,
-   "with_url": 162,
+   "with_url": 164,
    "roles": {
     "Data Analyst": 100,
-    "Data Scientist": 62
+    "Data Scientist": 64
    },
    "cities": [
     [
@@ -46,23 +46,23 @@
     ]
    ],
    "sources": {
-    "emploi.ma": 39,
+    "emploi.ma": 40,
     "rekrute": 33,
-    "linkedin": 31,
-    "indeed": 50,
-    "jooble": 9
+    "linkedin": 32,
+    "indeed": 49,
+    "jooble": 10
    },
-   "with_skills": 28,
+   "with_skills": 30,
    "skills": {
     "SQL": 9,
-    "Power BI": 8,
-    "Python": 8,
+    "Power BI": 9,
+    "Python": 9,
     "Excel": 1,
     "DAX": 0,
     "Tableau": 0,
     "R": 2,
     "Spark": 3,
-    "Machine Learning": 8,
+    "Machine Learning": 10,
     "Statistics": 3,
     "Pandas": 0,
     "Azure": 2,

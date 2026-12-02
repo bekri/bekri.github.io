@@ -1,16 +1,16 @@
 ﻿country,measure,item,postings
-Morocco,total,all,162
+Morocco,total,all,164
 Morocco,roles,Data Analyst,100
-Morocco,roles,Data Scientist,62
+Morocco,roles,Data Scientist,64
 Morocco,skills,SQL,9
-Morocco,skills,Power BI,8
-Morocco,skills,Python,8
+Morocco,skills,Power BI,9
+Morocco,skills,Python,9
 Morocco,skills,Excel,1
 Morocco,skills,DAX,0
 Morocco,skills,Tableau,0
 Morocco,skills,R,2
 Morocco,skills,Spark,3
-Morocco,skills,Machine Learning,8
+Morocco,skills,Machine Learning,10
 Morocco,skills,Statistics,3
 Morocco,skills,Pandas,0
 Morocco,skills,Azure,2
@@ -22,11 +22,11 @@ Morocco,experience,0-1,2
 Morocco,experience,2-3,5
 Morocco,experience,4-5,2
 Morocco,experience,6+,4
-Morocco,sources,emploi.ma,39
+Morocco,sources,emploi.ma,40
 Morocco,sources,rekrute,33
-Morocco,sources,linkedin,31
-Morocco,sources,indeed,50
-Morocco,sources,jooble,9
+Morocco,sources,linkedin,32
+Morocco,sources,indeed,49
+Morocco,sources,jooble,10
 Morocco,city,Casablanca,96
 Morocco,city,Rabat,21
 Morocco,city,Fès,6

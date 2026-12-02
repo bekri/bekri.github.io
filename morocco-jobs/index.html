@@ -55,6 +55,10 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:400}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 22px;min-width:0}
 .panel h2{font-size:22px;font-weight:500;margin-bottom:4px}
 .panel .sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.citymap{display:grid;gap:12px;margin:18px 0 4px}.citymap.two{grid-template-columns:1fr 1fr;align-items:end}.citymap svg{width:100%;height:auto;max-height:420px}
+.cm-shape{fill:rgba(213,234,146,.07);stroke:var(--accent);stroke-width:1.4;stroke-linejoin:round}.cm-bub{cursor:pointer}.cm-bub circle{fill:var(--accent);fill-opacity:.8;stroke:var(--bg);stroke-width:1.5}.cm-bub:hover circle,.cm-bub[aria-pressed="true"] circle{fill-opacity:1;stroke:var(--text)}.cm-bub:focus-visible{outline:none}.cm-bub:focus-visible circle{stroke:var(--text);stroke-width:3}
+.cm-ring{fill:none;stroke:var(--accent);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:cmring 2.4s ease-out infinite;pointer-events:none}@keyframes cmring{from{transform:scale(1);opacity:.8}to{transform:scale(2.2);opacity:0}}
+.cm-lab{fill:var(--text);font-size:12px;font-weight:600;paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
 .bars{list-style:none;padding:0;display:grid;gap:10px}
 .bars li{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:12px;align-items:center;font-size:14px}
 .bars .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -147,7 +151,7 @@ h1{font-size:clamp(34px,5vw,64px)}
 .hint{font-size:13px;color:var(--muted);margin:10px 0 24px}
 #list{margin-top:4px}
 .tags{display:flex;flex-wrap:wrap;gap:0 4px;margin-top:4px}
-.posted small{display:block;color:var(--muted);font-size:12px}
+td.posted{white-space:nowrap}.posted small{display:block;color:var(--muted);font-size:12px}
 .none{color:var(--muted)}
 tr.old td{opacity:.6}
 .moreRows{margin-top:16px}
@@ -177,7 +181,7 @@ tr.old td{opacity:.6}
 .diagram .ahd{fill:var(--accent)}
 .swipe{display:none}
 @media (max-width:660px){.swipe{display:block}}
-dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:none}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .hero .lede{display:none}body.mk-other .meta>:not(#dashBtn){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
+dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:none}#mkWrap{padding:4px 0 20px}#mkSeg button{font-size:13px;min-height:32px;padding:5px 12px;background:transparent}#mkSeg button[aria-pressed="true"]{background:var(--accent)}body.mk-other .meta>:not(#dashBtn){display:none!important}#mkOut{margin-top:20px}body.mk-other main>:not(.hero):not(#mkWrap){display:none!important}
 </style>
 </head>
 <body>
@@ -261,6 +265,7 @@ dialog.dash{width:min(1180px,calc(100vw - 32px))}#refreshBtn[hidden]{display:non
       <h2>Where</h2>
       <p class="sub">Ads per city</p>
       <ol class="bars" id="cities"></ol>
+      <div id="cityMap" hidden></div>
       <p class="note" id="cityNote"></p>
     </section>
     <section class="panel">
@@ -498,6 +503,7 @@ def skills(text):
 
 <script src="countries.js" defer></script>
 <script src="dashboard.js" defer></script>
+<script src="citymap.js" defer></script>
 <script>
 // The jobs server pushes postings.json/csv next to this page after each collection.
 const BASE = new URL("./", location.href).href;
@@ -581,6 +587,7 @@ function bars(el, items, key) {
 function topWithNote(list, key, k, one, many, unknown) {
   const all = countBy(list, GET[k] || key);
   bars($(k === "emp" ? "emps" : "cities"), all.slice(0, 8), k);
+  if (k === "city" && window.drawCityMap) drawCityMap($("cityMap"), all.slice(0, 8), state.market, state.city, (c) => setFilter("city", c));
   const rest = all.slice(8), restN = rest.reduce((t, i) => t + i.n, 0);
   const unk = list.filter((p) => !(GET[k] || key)(p)).length;
   const parts = [];
@@ -627,7 +634,8 @@ function renderTable(list) {
   $("rows").innerHTML = shown.map((p) => {
     const age = ageDays(p), level = levelOf(p);
     const url = /^https?:\/\//i.test(p.url || "") ? p.url : "";
-    const role = url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(p.role)}</a>` : esc(p.role);
+    const title = String(p.role || "").replace(/\s*\(\s*\)/g, "").trim();  // some source titles end in empty brackets
+    const role = url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>` : esc(title);
     const posted = age === null ? '<span class="none">No date</span>' : `${fmtDate(p.posted_at)}<small>${ageText(age)}</small>`;
     return `<tr class="${age !== null && age > 365 ? "old" : ""}"><td class="role">${role}<div class="tags"><span class="tag">${esc(p.role_family || "")}</span>${level ? `<span class="tag">${level}</span>` : ""}</div></td>`
       + `<td data-l="Employer">${p.company_name ? esc(p.company_name) : '<span class="none">Not named</span>'}</td>`

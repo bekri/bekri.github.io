@@ -3,11 +3,11 @@
 const host = document.getElementById("mkOut");
 if (!host) return;
 const root = host.attachShadow({mode: "open"});
-root.innerHTML = `<style>:host{--c0:#3987e5;--c1:#d95926;--c2:#199e70;--c3:#c98500;--c4:#a678d9;display:block}
+root.innerHTML = `<style>:host{--c0:#e6c36a;--c1:#e89a8a;--c2:#7fd1b0;--c3:#b99ae8;--c4:#9fc7e8;display:block}
 .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:16px 0;margin:20px 0 24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .controls span{font-size:13px;color:var(--muted);margin-right:4px}
 .controls button{font:600 14px Manrope,sans-serif;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
-.controls button[aria-pressed="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.controls button[aria-pressed="true"]{background:var(--accent,#d5ea92);color:var(--bg);border-color:var(--accent,#d5ea92)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px 22px;min-width:0}
 .wide{grid-column:1/-1}
@@ -27,7 +27,7 @@ h2{font-size:22px;font-weight:500;margin-bottom:4px}
 .big b{display:block;font-size:30px;font-weight:600;line-height:1.1}
 .big span{font-size:13px;color:var(--muted)}
 .note{font-size:13px;color:var(--muted);margin-top:14px;max-width:80ch}
-.tablewrap{overflow-x:auto}
+.tablewrap{overflow-x:auto}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:16px}.stats b{display:block;font-size:34px;font-weight:600;line-height:1.1}.stats>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}.stats small{display:block;font-size:12px;color:var(--muted);margin-top:6px}.foot{margin-top:16px}.foot .note{margin-top:8px;max-width:90ch}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
 th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -37,14 +37,17 @@ details.panel>summary{cursor:pointer;font-size:18px;font-weight:500}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 .big{margin-bottom:0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:16px}[hidden],:host([hidden]){display:none!important}</style>
-<div class="controls" id="picker" role="group" aria-label="Countries to compare" hidden><span>Countries (2 or more)</span><button type="button" class="go" id="go" disabled>Compare</button></div>
+<div class="controls" id="picker" role="group" aria-label="Countries to compare" hidden><span>Countries (2 or more)</span></div>
 <div id="out" aria-live="polite"></div>
-<p class="note">How the numbers are made: the same ad listed by several sources counts once. Ads dated more than 90 days ago are left out. Ads whose location points to another country, and remote ads with no clear local location, are left out and counted as held for review. Skills and years come from the ad title and the short text the source returns, not from full descriptions, so a missing skill or missing years means the text did not say, not that none is required. Morocco is searched in more sources and collected more often than the other markets, so the number of postings reflects the collection and not the size of the job market: compare shares of postings rather than raw counts. <span id="updated"></span></p>`;
+<section class="panel foot"><h2>How the numbers are made</h2><p class="note">The same ad listed by several sources counts once. Ads dated more than 90 days ago are left out. Ads whose location points to another country, and remote ads with no clear local location, are left out and counted as held for review. Skills and years come from the ad title and the short text the source returns, not from full descriptions, so a missing skill or missing years means the text did not say, not that none is required. Morocco is searched in more sources and collected more often than the other markets, so the number of postings reflects the collection and not the size of the job market: compare shares of postings rather than raw counts. <span id="updated"></span></p></section>`;
 const $ = id => root.getElementById(id);
-const COLORS = ["var(--c0)", "var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)"];
+// One colour per country, the same wherever the country appears.
+const COLOR_OF = {Morocco: "var(--c0)", France: "var(--c1)", "Middle East (UAE + Saudi Arabia)": "var(--c2)", "United Arab Emirates": "var(--c4)", "Saudi Arabia": "var(--c3)"};
+const colorOf = c => COLOR_OF[c.name];
+const short = n => n.startsWith("Middle East") ? "Middle East" : n;
 const BANDS = {"0-1": "0–1 years", "2-3": "2–3 years", "4-5": "4–5 years", "6+": "6+ years"};
 const pct = (n, d) => d ? Math.round(100 * n / d) : 0;
-const TITLES = {Morocco: "Who hires <em>data people</em> in Morocco?", compare: "Morocco, France and the Middle East <em>compared</em>",
+const TITLES = {Morocco: "Who hires <em>data people</em> in Morocco?", compare: "Who hires <em>data people</em> in each country?",
   "Middle East (UAE + Saudi Arabia)": "Who hires <em>data people</em> in the Middle East?"};
 const MIDDLE = "Middle East (UAE + Saudi Arabia)";
 let data, picked = [];
@@ -62,7 +65,7 @@ const sv = (tag, attrs = {}, ...kids) => {
   e.append(...kids);
   return e;
 };
-const key = cs => el("div", {class: "key"}, ...cs.map((c, i) => el("span", {}, Object.assign(el("i"), {style: `background:${COLORS[i]}`}), c.name)));
+const key = cs => el("div", {class: "key"}, ...cs.map((c, i) => el("span", {}, Object.assign(el("i"), {style: `background:${colorOf(c)}`}), short(c.name))));
 const panel = (title, sub, ...kids) => el("section", {class: "panel", style: "margin-bottom:16px"}, el("h2", {}, title), el("p", {class: "sub"}, sub), ...kids);
 const list = lines => el("ul", {style: "padding-left:18px;color:var(--muted)"}, ...lines.map(l => el("li", {}, l)));
 const top = (c, f, n = 3) => Object.entries(f(c)).filter(([, v]) => v).sort((a, b) => b[1] - a[1]).slice(0, n);
@@ -90,8 +93,8 @@ function columns(cs, cats, value, label) {
     const x0 = L + ci * gw + (gw - bw * cs.length) / 2;
     cs.forEach((c, i) => {
       const v = value(c, k);
-      svg.append(sv("rect", {x: x0 + i * bw, y: y(v), width: bw - 3, height: H - B - y(v), rx: 3, fill: COLORS[i]}, sv("title", {}, `${c.name}: ${v}%`)));
-      if (v) svg.append(sv("text", {x: x0 + i * bw + (bw - 3) / 2, y: y(v) - 4, "text-anchor": "middle", fill: "#f0f0e7", "font-size": 10}, String(v)));
+      svg.append(sv("rect", {x: x0 + i * bw, y: y(v), width: bw - 3, height: H - B - y(v), rx: 3, fill: colorOf(c)}, sv("title", {}, `${short(c.name)}: ${v}%`)));
+      if (v) svg.append(sv("text", {x: x0 + i * bw + (bw - 3) / 2, y: y(v) - 4, "text-anchor": "middle", fill: "#f0f0e7", "font-size": 10}, `${v}%`));
     });
     svg.append(sv("text", {x: L + ci * gw + gw / 2, y: H - B + 20, "text-anchor": "middle", fill: "#f0f0e7", "font-size": 12}, k));
   });
@@ -103,8 +106,8 @@ function postingsChart(cs) {
   const svg = sv("svg", {viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Postings per country", style: "width:100%;height:auto"});
   cs.forEach((c, i) => {
     const a = c.roles["Data Analyst"] || 0, s = c.roles["Data Scientist"] || 0, yy = 8 + i * row;
-    svg.append(sv("text", {x: 0, y: yy + 20, fill: "#f0f0e7", "font-size": 13}, c.name.length > 20 ? c.name.slice(0, 11) + "…" : c.name),
-      sv("rect", {x: L, y: yy, width: x(c.postings), height: 28, rx: 3, fill: COLORS[i]}, sv("title", {}, `${c.name}: ${a} Data Analyst, ${s} Data Scientist`)),
+    svg.append(sv("text", {x: 0, y: yy + 20, fill: "#f0f0e7", "font-size": 13}, short(c.name)),
+      sv("rect", {x: L, y: yy, width: x(c.postings), height: 28, rx: 3, fill: colorOf(c)}, sv("title", {}, `${short(c.name)}: ${a} Data Analyst, ${s} Data Scientist`)),
       sv("text", {x: L + x(c.postings) + 8, y: yy + 20, fill: "#f0f0e7", "font-size": 14}, `${c.postings}  (${a} analyst, ${s} scientist)`));
   });
   return svg;
@@ -135,17 +138,20 @@ function single(c) {
 function compare(cs) {
   const skills = Object.keys(data.countries[0].skills).filter(s => cs.some(c => c.skills[s]))
     .sort((a, b) => cs.reduce((t, c) => t + pct(c.skills[b], c.postings) - pct(c.skills[a], c.postings), 0)).slice(0, 8);
-  const lines = [
-    "Numbers: " + cs.map(c => `${c.name} ${c.postings}`).join(", ") + ".",
-    ...cs.map(c => `${c.name}: ${top(c, x => x.skills).map(([s, n]) => `${s} ${pct(n, c.postings)}%`).join(", ") || "no skills found"}; ` +
-      (c.experience_stated ? `years stated in ${c.experience_stated} ${c.experience_stated === 1 ? "posting" : "postings"}, most often ${BANDS[top(c, x => x.experience)[0][0]]}.` : "no years stated.")),
-  ];
+  const topSkills = c => top(c, x => x.skills).map(([s, n]) => `${s} ${pct(n, c.postings)}%`).join(", ") || "none found";
+  const yearsText = c => c.experience_stated ? `${c.experience_stated} of ${c.postings}, most often ${BANDS[top(c, x => x.experience)[0][0]]}` : "none stated";
+  const table = el("div", {class: "tablewrap"}, el("table", {},
+    el("thead", {}, el("tr", {}, ...["Country", "Postings", "Most named skills", "Years of experience stated"].map(h => el("th", {scope: "col"}, h)))),
+    el("tbody", {}, ...cs.map(c => el("tr", {}, el("td", {}, Object.assign(el("i", {class: "dot"}), {style: `background:${colorOf(c)}`}), short(c.name)),
+      el("td", {class: "n"}, String(c.postings)), el("td", {}, topSkills(c)), el("td", {}, yearsText(c)))))));
+  const big = (c) => el("div", {}, el("b", {style: `color:${colorOf(c)}`}, String(c.postings)), el("span", {}, `job ads · ${short(c.name)}`),
+    el("small", {}, `${c.roles["Data Analyst"] || 0} data analyst · ${c.roles["Data Scientist"] || 0} data scientist`));
   const lead = c => top(c, x => x.skills).map(([s]) => s);
   const shared = lead(cs[0]).filter(s => cs.every(c => lead(c).includes(s)));
-  const thin = cs.filter(c => c.with_skills < 10).map(c => `${c.name} (${c.with_skills} of ${c.postings})`);
-  const sizes = cs.map(c => c.postings), big = Math.max(...sizes), small = Math.min(...sizes);
+  const thin = cs.filter(c => c.with_skills < 10).map(c => `${short(c.name)} (${c.with_skills} of ${c.postings})`);
+  const sizes = cs.map(c => c.postings), most = Math.max(...sizes), small = Math.min(...sizes);
   const verdict = [
-    `Size: the markets differ. ${cs.find(c => c.postings === big).name} has ${big} postings and ${cs.find(c => c.postings === small).name} has ${small}, about ${(big / Math.max(1, small)).toFixed(1)} times as many.`,
+    `Size: the markets differ. ${short(cs.find(c => c.postings === most).name)} has ${most} postings and ${short(cs.find(c => c.postings === small).name)} has ${small}, about ${(most / Math.max(1, small)).toFixed(1)} times as many.`,
     shared.length ? `Skills: the most named skills overlap (${shared.join(", ")} ${shared.length > 1 ? "are" : "is"} in every selected top three), so the markets look similar in what they ask for.`
       : "Skills: the three most named skills are different in each selected country, so the markets look different in what they ask for.",
     thin.length ? `Reliability: few postings carry a skill (${thin.join(", ")}), so skill differences are indicative only.` : "Reliability: every selected country has at least 10 postings with a skill found.",
@@ -153,13 +159,14 @@ function compare(cs) {
       : "Years of experience: stated in too few postings (under 5) to compare more than one country.",
   ];
   $("out").replaceChildren(
-    panel("Differences", "", list(lines)),
+    el("div", {class: "stats"}, ...cs.map(big)),
+    panel("Differences", "Postings, most named skills and years of experience stated, per country", table),
     panel("Are the markets similar or different?", "", list(verdict)),
     panel("Postings", "Data analyst and data scientist postings from the last 90 days, after removing repeats", postingsChart(cs)),
     panel("Skills asked", "Share of postings naming the skill (top 8)", key(cs), columns(cs, skills, (c, s) => pct(c.skills[s], c.postings), "Skills asked by country")),
     panel("Years of experience", "Share of postings stating that minimum number of years", key(cs),
       columns(cs, Object.values(BANDS), (c, label) => pct(c.experience[Object.keys(BANDS).find(b => BANDS[b] === label)], c.postings), "Years of experience by country"),
-      el("p", {class: "note"}, "Years were stated in " + cs.map(c => `${c.experience_stated} of ${c.postings} ${c.name} postings`).join(", ") + ". Small numbers: read the bands as examples, not as a typical requirement.")));
+      el("p", {class: "note"}, "Years were stated in " + cs.map(c => `${c.experience_stated} of ${c.postings} ${short(c.name)} postings`).join(", ") + ". Small numbers: read the bands as examples, not as a typical requirement.")));
 }
 
 const named = n => n === MIDDLE ? data.middle : data.countries.find(c => c.name === n);
@@ -168,7 +175,6 @@ function pick(name) {
   const i = picked.indexOf(name);
   if (i >= 0) picked.splice(i, 1); else picked.push(name);
   for (const b of $("picker").querySelectorAll("button[data-name]")) b.setAttribute("aria-pressed", picked.includes(b.dataset.name));
-  $("go").disabled = picked.length < 2;
   if (picked.length < 2) $("out").replaceChildren(el("p", {class: "note"}, "Select two or more countries to compare."));
   else run();
 }
@@ -182,6 +188,8 @@ function show(choice) {
   const h1 = document.querySelector(".hero h1");
   if (!cmp) return window.setMarket && window.setMarket(KEYS[choice]);
   if (h1) h1.innerHTML = TITLES.compare;
+  const lede = document.querySelector(".hero .lede");
+  if (lede) lede.textContent = "Data analyst and data scientist job ads from the last 90 days in the countries below, counted the same way as on each country tab.";
   if (!data) return;
   $("picker").hidden = false;
   for (const b of $("picker").querySelectorAll("button[data-name]")) b.setAttribute("aria-pressed", picked.includes(b.dataset.name));
@@ -206,11 +214,9 @@ Promise.all(Object.entries(FILES).map(([n, f]) => fetch(f + "?t=" + Date.now(), 
   data = d;
   d.middle = merge(d.countries.filter(c => c.name !== "Morocco" && c.name !== "France"));
   $("updated").textContent = "Counted from the market pages, with ads older than 90 days left out.";
-  for (const n of [...d.countries.map(c => c.name), MIDDLE]) $("picker").insertBefore(el("button", {type: "button", "data-name": n, "aria-pressed": "false"}, n), $("go"));
+  for (const n of [...d.countries.map(c => c.name), MIDDLE]) $("picker").append(el("button", {type: "button", "data-name": n, "aria-pressed": "false"}, short(n)));
   $("picker").addEventListener("click", e => e.target.dataset.name && pick(e.target.dataset.name));
-  $("go").addEventListener("click", run);
   picked = ["Morocco", "France", MIDDLE];
-  $("go").disabled = false;
   show(document.querySelector("#mkSeg [aria-pressed=true]").dataset.mk);
   fromHash();
 }).catch(() => { $("out").replaceChildren(el("p", {class: "lede"}, "The country data could not be loaded.")); });

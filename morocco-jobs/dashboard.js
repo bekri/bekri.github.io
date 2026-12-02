@@ -1,9 +1,9 @@
-/* Data jobs explorer, shown in a pop-up on the main page. Loads explorer.json the first time it opens. */
+/* Data jobs explorer, shown in a pop-up on the main page. Loads the market posting files the first time it opens. */
 (() => {
 const dlg = document.getElementById("dashDlg"), host = document.getElementById("dashHost");
 if (!dlg) return;
 const root = host.attachShadow({mode: "open"});
-root.innerHTML = `<style>:host{display:block;font:400 15px/1.5 Manrope,system-ui,sans-serif;color:var(--ink);--bg:#111512;--card:#1f2721;--ink:#f0f0e7;--mute:#a0a89e;--line:rgba(217,229,205,.16);--acc:#d5ea92;--sci:#9fc7e8;--ma:#3987e5;--fr:#d95926;--ae:#199e70;--sa:#c98500}
+root.innerHTML = `<style>:host{display:block;font:400 15px/1.5 Manrope,system-ui,sans-serif;color:var(--ink);--bg:#111512;--card:#1f2721;--ink:#f0f0e7;--mute:#a0a89e;--line:rgba(217,229,205,.16);--acc:#d5ea92;--sci:#9fc7e8;--ma:#e6c36a;--fr:#e89a8a;--ae:#9fc7e8;--sa:#b99ae8}
 [hidden]{display:none!important}
 .intro{color:var(--mute);max-width:70ch;margin-bottom:14px}
 
@@ -15,7 +15,9 @@ h2{font-weight:500}
 .chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:4px 12px;cursor:pointer;font:600 14px Manrope,sans-serif}
 .chip[aria-pressed=true]{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c);font-weight:600}
 .chip i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px}
-select,input[type=search]{font:600 14px Manrope,sans-serif;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+select,input[type=search]{font:600 14px Manrope,sans-serif;padding:6px 12px;min-height:36px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23a0a89e' stroke-width='1.6'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+input[type=checkbox]{accent-color:var(--acc);width:16px;height:16px;vertical-align:-3px;margin-right:6px}
 label{font-size:13px;color:var(--mute)}
 .chip:focus-visible,select:focus-visible,input:focus-visible,th button:focus-visible{outline:2px solid var(--sci);outline-offset:2px}
 .g{display:grid;gap:14px;grid-template-columns:repeat(12,1fr)}
@@ -78,7 +80,12 @@ async function open() {
   if (started) return;
   started = true;
   try {
-    const all = await (await fetch("explorer.json", {cache: "no-cache"})).json();
+    // The same posting files the market tabs use, so the totals agree with them.
+    const FILES = {"Morocco": "postings.json", "France": "postings-france.json", "United Arab Emirates": "postings-uae.json", "Saudi Arabia": "postings-saudi-arabia.json"};
+    const LABEL = {linkedin: "LinkedIn", "emploi.ma": "Emploi.ma", jooble: "Jooble", indeed: "Indeed", rekrute: "Rekrute", hasdata: "Indeed", tinyfish: "Web search"};
+    const all = (await Promise.all(Object.entries(FILES).map(async ([m, f]) =>
+      ((await (await fetch(f, {cache: "no-cache"})).json()).postings || []).map(p => ({m, co: p.company_name, city: p.city, role: p.role, fam: p.role_family, dt: p.posted_at || null,
+        sk: Array.isArray(p.skills) ? p.skills : [], y: /^\d+/.test(p.experience || "") ? +/^\d+/.exec(p.experience)[0] : null, src: LABEL[p.source] || p.source}))))).flat();
     // Same rule as the rest of the page: ads dated more than 90 days ago are left out; undated ads stay.
     const rows = all.filter(r => !r.dt || (Date.now() - Date.parse(r.dt)) / 864e5 <= 90);
     start(rows);
@@ -124,7 +131,7 @@ function draw(){const R=filt(),N=R.length,cols=Object.fromEntries(Object.entries
  // market bars split by family
  const mk=[...S.mk].map(m=>{const rr=R.filter(r=>r.m===m);return[m,rr.length,["Data Analyst","Data Scientist"].map((f,i)=>[f,rr.filter(r=>r.fam===f).length,i?css("--ink"):cols[m]])]}).sort((a,b)=>b[1]-a[1]);
  bars("c_mk",mk.map(([m,v,sg])=>[m,v,sg.map((s,i)=>[s[0],s[1],i?cols[m]+"88":cols[m]])]),{fmt:sh,k:"x"});
- $("c_mk").insertAdjacentHTML("afterbegin",`<div class="legend"><span>Solid = Data Analyst, light = Data Scientist</span></div>`);
+ $("c_mk").insertAdjacentHTML("afterbegin",`<div class="legend"><span>Darker part of each bar = Data Analyst, lighter part = Data Scientist</span></div>`);
  $("c_mk").querySelectorAll(".row").forEach(r=>{r.onclick=null;r.classList.remove("k")});
  // months
  const mo={};R.filter(r=>r.dt).forEach(r=>{const k=r.dt.slice(0,7);(mo[k]??={})[r.m]=(mo[k][r.m]||0)+1});
@@ -134,12 +141,12 @@ function draw(){const R=filt(),N=R.length,cols=Object.fromEntries(Object.entries
  // skills: share among ads that state skills
  const sc=count(sk,r=>r.sk).slice(0,12);
  $("n_sk").textContent=`Share of the ${sk.length} ads that list skills. Click a skill to filter.`;
- bars("c_sk",sc,{k:"skill",col:css("--sci"),val:v=>pct(v,sk.length)+" · "+v});
+ bars("c_sk",sc,{k:"skill",col:css("--acc"),val:v=>pct(v,sk.length)+" · "+v});
  // years
  const bk=y=>y<=1?"0–1 years":y<=3?"2–3 years":y<=5?"4–5 years":"6+ years";
  $("n_y").textContent=`${yr.length} of ${N} ads state a number (lower bound of any range).`;
  bars("c_y",["0–1 years","2–3 years","4–5 years","6+ years"].map(b=>[b,yr.filter(r=>bk(r.y)===b).length]),{col:css("--acc"),val:(v)=>v+" · "+pct(v,yr.length)});
- bars("c_ci",count(R,r=>r.city).slice(0,10),{k:"city",col:css("--sci")});
+ bars("c_ci",count(R,r=>r.city).slice(0,10),{k:"city",col:css("--acc")});
  bars("c_sr",count(R,r=>r.src),{k:"src",col:css("--acc")});
  bars("c_co",count(R,r=>r.co).slice(0,10),{col:css("--ink")});
  // co-occurrence

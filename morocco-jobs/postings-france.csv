@@ -1,49 +1,59 @@
-﻿role,company_name,city,country,role_family,posted_at,skills,source,employment_type
-Data Scientist & Analytics Engineer,Ledger,Paris,France,Data Scientist,2026-11-25,Tableau,jooble,Temps plein
-Data Analyst Finance - SQL / Snowflake / Qlik Sense (H/F),CITECH,Marseille,France,Data Analyst,2026-11-25,SQL,jooble,
-Data Scientist (H/F),Visian,,France,Data Scientist,2026-11-30,Machine Learning,tinyfish,
-Chargé d'études actuarielles/Data Analyst (F/H) - stage,AXA,,France,Data Analyst,2026-10-29,,jooble,Stage
-Apprenti Ingénieur Data Analyst - h/f,Aerospace,Toulouse,France,Data Analyst,2026-11-09,,jooble,Temps plein
-Data Scientist / Engineer IA (H/F),Holenek Ingénierie,Nantes,France,Data Scientist,2026-11-27,,jooble,Temps plein
-Stage Data Analyst / Support Applicatifs Finance & Innovation (H/F/X) - Lyon,Handicap International,Lyon,France,Data Analyst,2026-11-14,,jooble,
-STAGE 2027 - Finance Data Analyst (m/f),Airbus Helicopters SAS,Marseille,France,Data Analyst,2026-10-19,,jooble,Temps plein
-Stage - Data Scientist / Data Analyst (H/F),Sézane,Paris,France,Data Scientist,2026-10-06,,jooble,
-Operations & Data analyst - stage H/F,Pretto,Paris,France,Data Analyst,2026-11-30,,jooble,Stage
-Senior Data Analyst/Scientist,ManoMano,Paris,France,Data Analyst,2026-11-24,,jooble,
-Data Scientist/Analyst - Bac +5 - Stage (H/F),DIAC SA,Boulogne-Billancourt,France,Data Scientist,2026-11-26,,jooble,Temps plein
-"Data Analyst / Data Engineer, qualité des données (SQL, Python) H/F",Cabinet EKINOX,Paris,France,Data Analyst,2026-10-16,,jooble,Temps plein
-Business Data Analyst H/F 75,Michael Page,Paris,France,Data Analyst,2026-11-02,,jooble,
-Data analyst / Data scientist GCP H/F,NEXTON,Paris,France,Data Scientist,2026-11-26,,jooble,
-Data Scientist / AI Engineer (Banque) H/F,NEXTON,Paris,France,Data Scientist,2026-11-04,,jooble,
-Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d),Decathlon Digital FR,Nantes,France,Data Scientist,2026-11-28,,jooble,
-Data Analyst / Scientist - Startup à impact,Holis,Paris,France,Data Analyst,2026-11-10,,jooble,Stage
-Ingénieur·e ia data scientist - h/f,Ecole Normale Supérieure de Lyon,Lyon,France,Data Scientist,2026-11-12,,jooble,Intérimaire
-Supply Chain Data Analyst H/F,Nexteam,Toulouse,France,Data Analyst,2026-11-21,,jooble,Temps plein
-Business Data Analyst Senior - F/H/X,Amaris Consulting,,France,Data Analyst,2026-11-06,,jooble,Temps plein
-Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d),Decathlon Digital FR,Paris,France,Data Scientist,2026-11-28,,jooble,Stage
-Internship - Investment Strategy and Financial Data Analyst,,Paris,France,Data Analyst,2026-12-01,,jooble,
-Lead Data Scientist - Senior Manager,BIP,Paris,France,Data Scientist,2026-06-10,,jooble,Temps plein
-Consultant(e) Senior Data Analyst / Engineer - Expertise GCP & DBT (H/F),ALTEN,Boulogne-Billancourt,France,Data Analyst,2026-11-06,,jooble,
-Data Engineer / Data Analyst Expérimenté·e (H/F),VALEURIAD,,France,Data Analyst,2026-12-01,,jooble,Temps plein
-Consultant(e) AI Engineer & Data Scientist - Paris (Top écoles),TEAM.IS,Paris,France,Data Scientist,2026-11-20,,jooble,Temps plein
-Data Analyst Finance F/H,ARC Europe France,Lyon,France,Data Analyst,2026-09-10,,jooble,
-Data Analyst Media / Data Scientist - Client Luxe (H/F),M13h,Paris,France,Data Scientist,2026-11-19,,jooble,
-Senior Product Analyst / Data Scientist,Nebius,,France,Data Scientist,2026-11-07,,jooble,Temps plein
-Online Data Analyst - French speakers,,,France,Data Analyst,,,tinyfish,
-Data Analyst,TaskVerse,,France,Data Analyst,,,tinyfish,
-Data Analyst Facturation - H/F - BRED Banque Populaire - CDI,,Paris,France,Data Analyst,2026-11-16,,tinyfish,
-Data Scientist Confirmé(e) F/H - CGI - CDI,,Paris,France,Data Scientist,2026-11-16,,tinyfish,
-Data Scientist (F/H) - Analyse de données pour le contrôle et la LCB-FT - STAGE - Crédit Mutuel Alliance Fédérale - Stage,,Strasbourg,France,Data Scientist,2026-11-06,,tinyfish,
-Data Analyst (H/F) - Datatorii - CDI,,Paris,France,Data Analyst,2026-11-09,,tinyfish,
-Data Scientist - Digitalforge - CDI,,Montpellier,France,Data Scientist,2026-11-12,,tinyfish,
-Senior Data Analyst GEO - Elevate - CDI,,Paris,France,Data Analyst,2026-11-03,,tinyfish,
-Senior Data Scientist - Implicity - CDI,,Paris,France,Data Scientist,2026-11-09,,tinyfish,
-Data analyst F/H - La Banque Postale - CDI,,Paris,France,Data Analyst,2026-11-09,,tinyfish,
-Data Scientist - Mistral Ai - CDI,,Paris,France,Data Scientist,2026-11-11,,tinyfish,
-Data Analyst H/F - NEXTON - CDI,,Lille,France,Data Analyst,2026-11-10,,tinyfish,
-Data Scientist Sénior H/F - NEXTON - Permanent,,Paris,France,Data Scientist,2026-11-10,,tinyfish,
-Aviation Data Scientist (F/H) - OpenAirlines - CDI,,Toulouse,France,Data Scientist,2026-11-02,,tinyfish,
-Data Scientist - Société Générale - CDI,,Courbevoie,France,Data Scientist,2026-11-05,,tinyfish,
-Data Analyst expérimenté (H/F) - Thales - CDI,,Lyon,France,Data Analyst,2026-11-10,,tinyfish,
-Data Analyst (H/F) - VIAMEDIS - CDI,,Paris,France,Data Analyst,2026-11-12,,tinyfish,
-"Data Scientist / AI Engineer - Wivoo, a Wavestone company - CDI",,Paris,France,Data Scientist,2026-11-23,,tinyfish,
+﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
+139,indeed,https://fr.indeed.com/viewjob?jk=6963385260e29c03,"Data Analyst / Data Scientist Senior – Python, SQL, Dataiku, Power BI () (IT) / Freelance",Data Scientist,Octopus Group,Paris,France,5+,"SQL, Power BI, Python",2026-12-01,2026-12-01T23:33:20+00:00,Indépendant / freelance,,,,,,fr.indeed.com
+137,indeed,https://fr.indeed.com/viewjob?jk=993e9af3c9cfbc03,Product Owner & Data Analyst BI,Data Analyst,Air Liquide,Paris,France,,Power BI,2026-12-01,2026-12-01T23:33:20+00:00,,,,,,,fr.indeed.com
+9,jooble,https://fr.jooble.org/desc/4222140881389430983,Data Analyst Finance - SQL / Snowflake / Qlik Sense (),Data Analyst,CITECH,Marseille,France,,SQL,2026-11-25,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
+27,jooble,https://fr.jooble.org/desc/-6233637562206418279,Data Scientist & Analytics Engineer,Data Scientist,Ledger,Paris,France,,Tableau,2026-11-25,2026-12-01T21:25:51+00:00,Temps plein,,,,,,neuralroles.com
+51,linkedin,https://www.linkedin.com/jobs/view/4494556226/,Data Scientist (),Data Scientist,Visian,Île-de-France,France,,Machine Learning,2026-11-30,2026-12-01T21:26:14+00:00,,,,,,,linkedin.com
+132,indeed,https://fr.indeed.com/viewjob?jk=e07fe8561ee08508,Data analyst () - Assurances de biens,Data Analyst,Crédit Mutuel Alliance Fédérale,Strasbourg,France,,,2026-12-01,2026-12-01T23:33:20+00:00,CDI,,,,,,fr.indeed.com
+133,indeed,https://fr.indeed.com/viewjob?jk=9e7138103fea860d,Data analyst (),Data Analyst,Crédit Mutuel Alliance Fédérale,Paris,France,,,2026-12-01,2026-12-01T23:33:20+00:00,CDI,,,,,,fr.indeed.com
+134,indeed,https://fr.indeed.com/viewjob?jk=e0bda2fda1825317,Data Analyst – Expert ELK – N4,Data Analyst,KEONI CONSULTING,Paris,France,,,2026-12-01,2026-12-01T23:33:20+00:00,,,,,,,fr.indeed.com
+135,indeed,https://fr.indeed.com/viewjob?jk=5d42c4d339a73f41,Senior Data Analyst - Seller Engagement,Data Analyst,Back Market,Paris,France,,,2026-12-01,2026-12-01T23:33:20+00:00,Temps plein,,,,,,fr.indeed.com
+136,indeed,https://fr.indeed.com/viewjob?jk=521966791888ef99,Senior Lead Data Analyst - Commercial Strategy & Performance Analytics,Data Analyst,Back Market,Paris,France,,,2026-12-01,2026-12-01T23:33:20+00:00,Temps plein,,,,,,fr.indeed.com
+138,indeed,https://fr.indeed.com/viewjob?jk=fa2a14061b4daa72,[Alternance] Data Analyst,Data Analyst,Pages Jaunes / Solocal,Boulogne-Billancourt,France,,,2026-12-01,2026-12-01T23:33:20+00:00,"Temps plein, Alternance",,,,,,fr.indeed.com
+140,indeed,https://fr.indeed.com/viewjob?jk=8c0c8bb7332c2a76,Data Scientist ()direction des Risques Emergents,Data Scientist,BESSE,Nantes,France,,,2026-12-01,2026-12-01T23:33:20+00:00,CDI,,,,,,fr.indeed.com
+141,indeed,https://fr.indeed.com/viewjob?jk=6996765f12c45fc4,Stage - Data Analyst eCommerce & Distribution -,Data Analyst,Schneider Electric,Nanterre,France,,,2026-12-01,2026-12-01T23:33:20+00:00,Stage,,,,,,fr.indeed.com
+1,jooble,https://fr.jooble.org/desc/-6456910359568807716,Operations & Data analyst - stage,Data Analyst,Pretto,Paris,France,,,2026-11-30,2026-12-01T21:25:51+00:00,Stage,,,,,,jobs.lever.co
+2,jooble,https://fr.jooble.org/desc/-7110710583760731929,"Data Analyst / Data Engineer, qualité des données (SQL, Python)",Data Analyst,Cabinet EKINOX,Paris,France,,,2026-10-16,2026-12-01T21:25:51+00:00,Temps plein,,,,,,jobposting.pro
+3,jooble,https://fr.jooble.org/desc/-2981046975787807023,Apprenti Ingénieur Data Analyst -,Data Analyst,Aerospace,Toulouse,France,,,2026-11-09,2026-12-01T21:25:51+00:00,Temps plein,,,,,,oracle.com
+4,jooble,https://fr.jooble.org/desc/3819406111627871266,Consultant(e) Senior Data Analyst / Engineer - Expertise GCP & DBT (),Data Analyst,ALTEN,Boulogne-Billancourt,France,,,2026-11-06,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
+5,jooble,https://fr.jooble.org/desc/2870732151969696106,Supply Chain Data Analyst,Data Analyst,Nexteam,Toulouse,France,,,2026-11-21,2026-12-01T21:25:51+00:00,Temps plein,,,,,,talentdetection.com
+6,jooble,https://fr.jooble.org/desc/3916536695746253973,Data Engineer / Data Analyst Expérimenté·e (),Data Analyst,VALEURIAD,,France,,,2026-12-01,2026-12-01T21:25:51+00:00,Temps plein,,,,,,remote1stjobs.com
+7,jooble,https://fr.jooble.org/desc/-8434203192119701249,Data analyst / Data scientist GCP,Data Scientist,NEXTON,Paris,France,,,2026-11-26,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
+8,jooble,https://fr.jooble.org/desc/-4102744403173837204,Stage Data Analyst / Support Applicatifs Finance & Innovation () - Lyon,Data Analyst,Handicap International,Lyon,France,,,2026-11-14,2026-12-01T21:25:51+00:00,,,,,,,workable.com
+10,jooble,https://fr.jooble.org/desc/2344349148548924770,Data Analyst / Scientist - Startup à impact,Data Analyst,Holis,Paris,France,,,2026-11-10,2026-12-01T21:25:51+00:00,Stage,,,,,,makesense.org
+11,jooble,https://fr.jooble.org/desc/5045165787074816343,Data Analyst Finance,Data Analyst,ARC Europe France,Lyon,France,,,2026-09-10,2026-12-01T21:25:51+00:00,,,,,,,werecruit.io
+12,jooble,https://fr.jooble.org/desc/-4212409396535757169,STAGE 2027 - Finance Data Analyst (m/f),Data Analyst,Airbus Helicopters SAS,Marseille,France,,,2026-10-19,2026-12-01T21:25:51+00:00,Temps plein,,,,,,myworkdayjobs.com
+13,jooble,https://fr.jooble.org/desc/2168926129670769128,Stage - Data Scientist / Data Analyst (),Data Scientist,Sézane,Paris,France,,,2026-11-28,2026-12-01T21:25:51+00:00,,,,,,,neuralroles.com
+15,jooble,https://fr.jooble.org/desc/-7103443586540728260,Data Scientist/Analyst - Bac +5 - Stage (),Data Scientist,DIAC SA,Boulogne-Billancourt,France,,,2026-11-26,2026-12-01T21:25:51+00:00,Temps plein,,,,,,myworkdayjobs.com
+16,jooble,https://fr.jooble.org/desc/-6939020151575849171,Senior Data Analyst/Scientist,Data Analyst,ManoMano,Paris,France,,,2026-11-24,2026-12-01T21:25:51+00:00,,,,,,,teamtailor.com
+17,jooble,https://fr.jooble.org/desc/3592659016409164184,Internship - Investment Strategy and Financial Data Analyst,Data Analyst,,Paris,France,,,2026-12-01,2026-12-01T21:25:51+00:00,,,,,,,studentjob.fr
+18,jooble,https://fr.jooble.org/desc/-1036038391822680593,Chargé d'études actuarielles/Data Analyst () - stage,Data Analyst,AXA,,France,,,2026-10-29,2026-12-01T21:25:51+00:00,Stage,,,,,,dogfinance.com
+19,jooble,https://fr.jooble.org/desc/3135833683414856560,Business Data Analyst Senior -,Data Analyst,Amaris Consulting,Île-de-France,France,,,2026-11-06,2026-12-01T21:25:51+00:00,Temps plein,,,,,,talentdetection.com
+20,jooble,https://fr.jooble.org/desc/-7117584328479651006,Business Data Analyst  75,Data Analyst,Michael Page,Paris,France,,,2026-11-02,2026-12-01T21:25:51+00:00,,,,,,,michaelpage.fr
+21,jooble,https://fr.jooble.org/desc/7095984621831923821,Senior Product Analyst / Data Scientist,Data Scientist,Nebius,,France,,,2026-11-07,2026-12-01T21:25:51+00:00,Temps plein,,,,,,borderlessdevs.com
+22,jooble,https://fr.jooble.org/desc/5145550563932629593,Data Analyst Media / Data Scientist - Client Luxe (),Data Scientist,M13h,Paris,France,,,2026-11-19,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
+23,jooble,https://fr.jooble.org/desc/3981817600359149639,Consultant(e) AI Engineer & Data Scientist - Paris (Top écoles),Data Scientist,TEAM.IS,Paris,France,,,2026-11-20,2026-12-01T21:25:51+00:00,Temps plein,,,,,,jobs.nicoka.com
+25,jooble,https://fr.jooble.org/desc/2456534274745626703,Ingénieur·e ia data scientist -,Data Scientist,Ecole Normale Supérieure de Lyon,Lyon,France,,,2026-11-12,2026-12-01T21:25:51+00:00,Intérimaire,,,,,,softy.pro
+26,jooble,https://fr.jooble.org/desc/-920917233711186756,Data Scientist / AI Engineer (Banque),Data Scientist,NEXTON,Paris,France,,,2026-11-04,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
+28,jooble,https://fr.jooble.org/desc/3182653435391626986,Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d),Data Scientist,Decathlon Digital FR,Paris,France,,,2026-11-28,2026-12-01T21:25:51+00:00,Stage,,,,,,boards.greenhouse.io
+29,jooble,https://fr.jooble.org/desc/-4000302791131315216,Data Scientist / Engineer IA (),Data Scientist,Holenek Ingénierie,Nantes,France,,,2026-11-27,2026-12-01T21:25:51+00:00,Temps plein,,,,,,taleez.com
+30,jooble,https://fr.jooble.org/desc/161689465714893042,Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d),Data Scientist,Decathlon Digital FR,Nantes,France,,,2026-11-28,2026-12-01T21:25:51+00:00,,,,,,,neuralroles.com
+31,jooble,https://fr.jooble.org/desc/3806835156427420363,Lead Data Scientist - Senior Manager,Data Scientist,BIP,Paris,France,,,2026-06-10,2026-12-01T21:25:51+00:00,Temps plein,,,,,,oracle.com
+35,linkedin,https://www.linkedin.com/jobs/view/4489957398/,Online Data Analyst - French speakers,Data Analyst,,,France,,,,2026-12-01T21:26:14+00:00,,,,,,,linkedin.com
+36,welcometothejungle,https://www.welcometothejungle.com/fr/companies/datatorii/jobs/data-analyst-h-f_paris,Data Analyst () - Datatorii - CDI,Data Analyst,,Paris,France,,,2026-11-09,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+37,welcometothejungle,https://www.welcometothejungle.com/fr/companies/bred-banque-populaire/jobs/data-analyst-facturation-h-f_paris-12e-arrondissement,Data Analyst Facturation -  - BRED Banque Populaire - CDI,Data Analyst,,Paris,France,,,2026-11-16,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+38,welcometothejungle,https://www.welcometothejungle.com/fr/companies/thales/jobs/data-analyst-experimente-h-f_lyon,Data Analyst expérimenté () - Thales - CDI,Data Analyst,,Lyon,France,,,2026-11-10,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+39,welcometothejungle,https://www.welcometothejungle.com/fr/companies/viamedis/jobs/data-analyst-h-f_paris_VIAME_KxmDkN3,Data Analyst () - VIAMEDIS - CDI,Data Analyst,,Paris,France,,,2026-11-12,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+40,welcometothejungle,https://www.welcometothejungle.com/fr/companies/nexton-consulting/jobs/data-analyst-h-f_lille_NEXTO_eWJLPqK,Data Analyst  - NEXTON - CDI,Data Analyst,,Lille,France,,,2026-11-10,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+41,linkedin,https://www.linkedin.com/jobs/view/4490418615/,Data Analyst,Data Analyst,TaskVerse,,France,,,,2026-12-01T21:26:14+00:00,,,,,,,linkedin.com
+42,welcometothejungle,https://www.welcometothejungle.com/fr/companies/mistral-ai/jobs/data-scientist_paris_MA_wZLPoxR,Data Scientist - Mistral Ai - CDI,Data Scientist,,Paris,France,,,2026-11-11,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+43,welcometothejungle,https://www.welcometothejungle.com/fr/companies/implicity/jobs/senior-data-scientist_paris_IMPLI_NX2w3w3,Senior Data Scientist - Implicity - CDI,Data Scientist,,Paris,France,,,2026-11-09,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+44,welcometothejungle,https://www.welcometothejungle.com/en/companies/nexton-consulting/jobs/data-scientist-senior-h-f_paris_NEXTO_R2Wk9JD,Data Scientist Sénior  - NEXTON - Permanent,Data Scientist,,Paris,France,,,2026-11-10,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+45,welcometothejungle,https://www.welcometothejungle.com/fr/companies/cgi/jobs/data-scientist-confirme-f-h_paris_CGI_e4P8Z0V,Data Scientist Confirmé(e)  - CGI - CDI,Data Scientist,,Paris,France,,,2026-11-16,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+46,welcometothejungle,https://www.welcometothejungle.com/fr/companies/digitalforge/jobs/cf6be280-0587-429b-a67f-b38728364efc,Data Scientist - Digitalforge - CDI,Data Scientist,,Montpellier,France,,,2026-11-12,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+47,welcometothejungle,https://www.welcometothejungle.com/fr/companies/wigroup/jobs/data-scientist-ai-engineer_paris,"Data Scientist / AI Engineer - Wivoo, a Wavestone company - CDI",Data Scientist,,Paris,France,,,2026-11-23,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+48,welcometothejungle,https://www.welcometothejungle.com/fr/companies/societe-generale/jobs/data-scientist_la-defense_SG_7WMPmGL,Data Scientist - Société Générale - CDI,Data Scientist,,Courbevoie,France,,,2026-11-05,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+49,welcometothejungle,https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/data-analyst-f-h_paris_LBP_aQX4D56,Data analyst  - La Banque Postale - CDI,Data Analyst,,Paris,France,,,2026-11-09,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+50,welcometothejungle,https://www.welcometothejungle.com/fr/companies/elevate/jobs/senior-data-analyst-geo_paris,Senior Data Analyst GEO - Elevate - CDI,Data Analyst,,Paris,France,,,2026-11-03,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+52,welcometothejungle,https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/data-scientist-f-h-analyse-de-donnees-pour-le-controle-et-la-lcb-ft-stage_strasbourg,Data Scientist () - Analyse de données pour le contrôle et la LCB-FT - STAGE - Crédit Mutuel Alliance Fédérale - Stage,Data Scientist,,Strasbourg,France,,,2026-11-06,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
+53,welcometothejungle,https://www.welcometothejungle.com/fr/companies/openairlines/jobs/aviation-data-scientist-f-h_toulouse_OPENA_a2k2p7O,Aviation Data Scientist () - OpenAirlines - CDI,Data Scientist,,Toulouse,France,,,2026-11-02,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com

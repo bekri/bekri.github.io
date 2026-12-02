@@ -1,22 +1,22 @@
-﻿role,company_name,city,country,role_family,posted_at,skills,source,employment_type
-Senior Data Scientist,Devoteam,Riyadh,Saudi Arabia,Data Scientist,2026-11-02,,jooble,
-Data Analyst,Devoteam,Riyadh,Saudi Arabia,Data Analyst,2026-11-14,,jooble,
-Senior Data Scientist / Generative AI Specialist,Devoteam,Riyadh,Saudi Arabia,Data Scientist,2026-11-05,,jooble,
-Business Data Analyst,Devoteam,Riyadh,Saudi Arabia,Data Analyst,2026-11-04,,jooble,
-Senior Data Scientist,TAWANTECH,Riyadh,Saudi Arabia,Data Scientist,2026-11-28,"Machine Learning, Statistics",jooble,
-Data Scientist III,Mozn,Riyadh,Saudi Arabia,Data Scientist,2026-11-26,"SQL, Python, Spark, Machine Learning, Statistics",jooble,
-Senior Data Scientist,Devsinc,Riyadh,Saudi Arabia,Data Scientist,2026-11-26,"SQL, Python",jooble,
-Associate Data Scientist (Saudi Arabia),Eram Talent,,Saudi Arabia,Data Scientist,2026-11-25,Python,jooble,
-Senior O&G Data Analyst – AI Solutions,INTELIE,Dammam,Saudi Arabia,Data Analyst,2026-11-27,,hasdata,"Full-time, Contract"
-Data Scientist - 6 months contract,Müller`s Solutions,Riyadh,Saudi Arabia,Data Scientist,2025-12-16,,hasdata,Contract
-Data Scientist,Müller`s Solutions,Riyadh,Saudi Arabia,Data Scientist,2025-12-16,,hasdata,
-Downstream Data Scientist,Aramco,,Saudi Arabia,Data Scientist,2026-09-26,,hasdata,
-Sales Data Analyst,,Riyadh,Saudi Arabia,Data Analyst,2026-11-13,,jooble,
-Data Analyst,,Riyadh,Saudi Arabia,Data Analyst,2026-11-05,,jooble,
-Senior Data Scientist - Salla Platforms Metrics & Analytics,Salla,Medina,Saudi Arabia,Data Scientist,2026-11-09,,jooble,
-Data Analyst - Graduate Development Program (GDP),Saipem,,Saudi Arabia,Data Analyst,2026-11-03,,jooble,
-Downstream Data Scientist,Saudi Aramco (ASC),,Saudi Arabia,Data Scientist,2026-09-15,,jooble,
-Data Analyst,ark47.ai,Riyadh,Saudi Arabia,Data Analyst,2026-10-24,,jooble,
-Senior Data Scientist,Lean Technologies,Riyadh,Saudi Arabia,Data Scientist,2026-11-20,,jooble,
-محلل بيانات- المملكة العربية السعودية - بيت.كوم,,,Saudi Arabia,Data Analyst,,,tinyfish,
-محلل بيانات جودة تجربة العميل CX Quality Data Analyst,شركة إدراك للاستشارات الإدارية,Riyadh,Saudi Arabia,Data Analyst,2026-11-14,,tinyfish,
+﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
+107,jooble,https://sa.jooble.org/desc/-2328497520578757352,Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-14,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
+110,jooble,https://sa.jooble.org/desc/5506423967716483302,Business Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,30,,2026-11-04,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
+119,jooble,https://sa.jooble.org/desc/-2083159671074432558,Senior Data Scientist,Data Scientist,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-02,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
+121,jooble,https://sa.jooble.org/desc/-300459090287784435,Senior Data Scientist / Generative AI Specialist,Data Scientist,Devoteam,Riyadh,Saudi Arabia,5,,2026-11-05,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
+113,jooble,https://sa.jooble.org/desc/-5961582738553504157,Data Scientist III,Data Scientist,Mozn,Riyadh,Saudi Arabia,,"SQL, Python, Spark, Machine Learning, Statistics",2026-11-26,2026-12-01T21:45:46+00:00,,,,,,,neuralroles.com
+115,jooble,https://sa.jooble.org/desc/-4451771241365483757,Senior Data Scientist,Data Scientist,TAWANTECH,Riyadh,Saudi Arabia,,"Machine Learning, Statistics",2026-11-28,2026-12-01T21:45:46+00:00,,,,,,,neuralroles.com
+116,jooble,https://sa.jooble.org/desc/6597047907944144296,Senior Data Scientist,Data Scientist,Devsinc,Riyadh,Saudi Arabia,,"SQL, Python",2026-11-26,2026-12-01T21:45:46+00:00,,,,,,,neuralroles.com
+120,jooble,https://sa.jooble.org/desc/7838010466521836878,Associate Data Scientist (Saudi Arabia),Data Scientist,Eram Talent,,Saudi Arabia,,Python,2026-11-25,2026-12-01T21:45:46+00:00,,,,,,,neuralroles.com
+126,indeed,https://sa.indeed.com/viewjob?jk=3f9c974cf58c179d,Senior O&G Data Analyst – AI Solutions,Data Analyst,INTELIE,Dammam,Saudi Arabia,,,2026-11-27,2026-12-01T21:46:28+00:00,"Full-time, Contract",,,,,,sa.indeed.com
+129,indeed,https://sa.indeed.com/viewjob?jk=ad02690cdf92ce8c,Downstream Data Scientist,Data Scientist,Aramco,,Saudi Arabia,,,2026-09-26,2026-12-01T21:46:28+00:00,,,,,,,sa.indeed.com
+130,indeed,https://sa.indeed.com/viewjob?jk=9989a48113eccb75,Data Scientist,Data Scientist,Müller`s Solutions,Riyadh,Saudi Arabia,,,2025-12-16,2026-12-01T21:46:28+00:00,,,,,,,sa.indeed.com
+131,indeed,https://sa.indeed.com/viewjob?jk=7d0bfa4c3b82639e,Data Scientist - 6 months contract,Data Scientist,Müller`s Solutions,Riyadh,Saudi Arabia,,,2025-12-16,2026-12-01T21:46:28+00:00,Contract,,,,,,sa.indeed.com
+108,jooble,https://sa.jooble.org/desc/-7316048726642476441,Data Analyst,Data Analyst,,Riyadh,Saudi Arabia,,,2026-11-05,2026-12-01T21:45:46+00:00,,,,,,,gulfhirepoint.com
+109,jooble,https://sa.jooble.org/desc/-4352161034999557118,Sales Data Analyst,Data Analyst,,Riyadh,Saudi Arabia,,,2026-11-13,2026-12-01T21:45:46+00:00,,,,,,,gulfhirepoint.com
+111,jooble,https://sa.jooble.org/desc/8533622244994347937,Data Analyst,Data Analyst,ark47.ai,Riyadh,Saudi Arabia,,,2026-10-24,2026-12-01T21:45:46+00:00,,,,,,,teamtailor.com
+112,jooble,https://sa.jooble.org/desc/5776909712232592023,Data Analyst - Graduate Development Program (GDP),Data Analyst,Saipem,,Saudi Arabia,,,2026-11-03,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
+114,jooble,https://sa.jooble.org/desc/7777814625345986714,Downstream Data Scientist,Data Scientist,Saudi Aramco (ASC),,Saudi Arabia,,,2026-09-15,2026-12-01T21:45:46+00:00,,,,,,,rigzone.com
+117,jooble,https://sa.jooble.org/desc/8586490806537619864,Senior Data Scientist,Data Scientist,Lean Technologies,Riyadh,Saudi Arabia,,,2026-11-20,2026-12-01T21:45:46+00:00,,,,,,,jobsbylevel.com
+122,jooble,https://sa.jooble.org/desc/504898901283696359,Senior Data Scientist - Salla Platforms Metrics & Analytics,Data Scientist,Salla,Medina,Saudi Arabia,,,2026-11-09,2026-12-01T21:45:46+00:00,,,,,,,jobsbylevel.com
+123,linkedin,https://www.linkedin.com/jobs/view/4402867869/,محلل بيانات جودة تجربة العميل CX Quality Data Analyst,Data Analyst,شركة إدراك للاستشارات الإدارية,Riyadh,Saudi Arabia,,,2026-11-14,2026-12-01T21:46:08+00:00,,,,,,,linkedin.com
+125,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/,محلل بيانات- المملكة العربية السعودية - بيت.كوم,Data Analyst,,,Saudi Arabia,,,,2026-12-01T21:46:08+00:00,,,,,,,bayt.com

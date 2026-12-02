@@ -1,48 +1,48 @@
-﻿role,company_name,city,country,role_family,posted_at,skills,source,employment_type
-[Hiring] Data Analyst Riyadh Saudi Arabia,,Dubai,United Arab Emirates,Data Analyst,2026-11-16,,jooble,
-"Commercial Graduate Scheme, Junior Data Scientist - Dubai, UAE",Cobblestone Energy`,Dubai,United Arab Emirates,Data Scientist,2026-11-26,"SQL, Python, R, Pandas",jooble,
-Whiteshield Data Scientist - AI Economics Unit,Whiteshield,Dubai,United Arab Emirates,Data Scientist,2026-11-25,Machine Learning,jooble,
-Forward Deployed Data Scientist Expert,SAP,Dubai,United Arab Emirates,Data Scientist,2026-10-28,"Machine Learning, Statistics",jooble,
-Associate Data Scientist - Builders Program - (Emirati National),Tamara,Dubai,United Arab Emirates,Data Scientist,2026-11-16,Statistics,jooble,
-Sr. Data Scientist (AI & ML),Delivery Hero,Dubai,United Arab Emirates,Data Scientist,2026-11-05,Machine Learning,jooble,
-Data Analyst,ManpowerGroup Middle East,Dubai,United Arab Emirates,Data Analyst,2026-12-01,Excel,jooble,
-Data Scientist,second-talent-4,Dubai,United Arab Emirates,Data Scientist,2026-11-25,"Python, R, Azure, AWS",jooble,
-Data Scientist (m/f/d),"Halian | Managed Services, Recruitment Agency & Contract Sta...",Dubai,United Arab Emirates,Data Scientist,2026-11-26,"SQL, Python, AWS",jooble,
-Senior Data Scientist - Abu Dhabi,Cognite - AI for Industry,Abu Dhabi,United Arab Emirates,Data Scientist,2026-11-28,Machine Learning,jooble,
-AI Data Scientist,caliberly,Dubai,United Arab Emirates,Data Scientist,2026-11-25,"Python, Machine Learning",jooble,
-Data Scientist - Telecom Industry - Dubai,Gentis Recruitment,,United Arab Emirates,Data Scientist,2026-04-14,Statistics,jooble,
-Senior Data Scientist,mexdigital,Dubai,United Arab Emirates,Data Scientist,2026-11-14,Machine Learning,jooble,
-Senior Data Scientist (m/f/d),"Halian | Managed Services, Recruitment Agency & Contract Sta...",Abu Dhabi,United Arab Emirates,Data Scientist,2026-11-26,"Python, Machine Learning, Azure",jooble,
-Data Scientist,BBI,Dubai,United Arab Emirates,Data Scientist,2026-10-06,,hasdata,Contract
-Master Data Analyst,Victaulic,Dubai,United Arab Emirates,Data Analyst,2026-12-01,,hasdata,Full-time
-Lead Data Scientist,"EPAM Systems, Inc.",Abu Dhabi,United Arab Emirates,Data Scientist,2026-10-12,,hasdata,
-Senior Data Scientist,"EPAM Systems, Inc.",Abu Dhabi,United Arab Emirates,Data Scientist,2026-10-12,,hasdata,
-Associate AI-Powered Data Analyst (Temporary),Medtronic,Dubai,United Arab Emirates,Data Analyst,2026-11-27,,hasdata,Full-time
-Data Scientist - Database Marketing,Wynn Al Marjan Island,,United Arab Emirates,Data Scientist,2026-11-23,,hasdata,Full-time
-Data Scientist,Bespoke Diaries,Dubai,United Arab Emirates,Data Scientist,2026-10-07,,hasdata,
-Data Analyst Intern,Omterra,Dubai,United Arab Emirates,Data Analyst,2026-12-01,,hasdata,Full-time
-"AI/ML Engineer / Data Scientist (Contract, Kigali or Remote)",Stellar Technologies,Dubai,United Arab Emirates,Data Scientist,2026-11-26,,hasdata,Contract
-Data Scientist,washmen,Dubai,United Arab Emirates,Data Scientist,2026-10-19,,hasdata,Permanent
-Data Analyst (Arabic fluency is required),Virtua Advanced Solution,Abu Dhabi,United Arab Emirates,Data Analyst,2026-11-10,,hasdata,Full-time
-Senior Data Analyst,Bybit,Abu Dhabi,United Arab Emirates,Data Analyst,2026-11-16,,jooble,
-Senior Data Scientist - Abu Dhabi,Cognite,Abu Dhabi,United Arab Emirates,Data Scientist,2026-11-14,,jooble,
-Data Analyst Cum Executive Assistant,TASC Outsourcing,Ajman,United Arab Emirates,Data Analyst,2026-11-24,,jooble,
-Lead Data Scientist,EPAM Systems,Abu Dhabi,United Arab Emirates,Data Scientist,2026-10-29,,jooble,
-[Hiring] Data Analyst & Document Controller Dubai UAE,,Dubai,United Arab Emirates,Data Analyst,2026-11-07,,jooble,
-Data Analyst - Intern,Bayut | dubizzle,Dubai,United Arab Emirates,Data Analyst,2026-11-11,,jooble,
-Data Scientist,NI,,United Arab Emirates,Data Scientist,2026-11-16,,jooble,
-Data Scientist,Masdar,Abu Dhabi,United Arab Emirates,Data Scientist,2026-11-09,,jooble,
-Associate AI-Powered Data Analyst (Temporary),TEC Medtronic META FZ-LLC,Dubai,United Arab Emirates,Data Analyst,2026-11-27,,jooble,
-Data Analyst,Vertiv,,United Arab Emirates,Data Analyst,2026-08-11,,jooble,
-[Hiring] Entry-Level Data Analyst Dubai UAE,,Dubai,United Arab Emirates,Data Analyst,2026-11-15,,jooble,
-Data Analyst,EDGE Group,Abu Dhabi,United Arab Emirates,Data Analyst,2026-11-27,,jooble,
-Data Scientist,DeepLight,Dubai,United Arab Emirates,Data Scientist,2026-12-01,,jooble,
-Data Analyst,caliberly,Dubai,United Arab Emirates,Data Analyst,2026-11-13,,jooble,
-"Senior Data Scientist, Product",RevenueCat,,United Arab Emirates,Data Scientist,2026-11-19,,jooble,
-Senior Data Analyst - Growth/Marketing,Bybit,Abu Dhabi,United Arab Emirates,Data Analyst,2026-11-16,,jooble,
-Product Data Analyst,Murphy AI,Dubai,United Arab Emirates,Data Analyst,2026-10-12,,jooble,
-[Hiring] Data Analyst Riyadh Saudi Arabia,,Dubai,United Arab Emirates,Data Analyst,2026-11-29,,jooble,
-Safety & Security Data Analyst ( UAE National ),,Dubai,United Arab Emirates,Data Analyst,2026-11-10,,jooble,
-عالم بيانات- الإمارات العربية المتحدة - بيت.كوم,,,United Arab Emirates,Data Scientist,,,tinyfish,
-Data Analyst - Intern في شركة Bayut | dubizzle,,,United Arab Emirates,Data Analyst,,,tinyfish,
-Data Analyst,Construction Job Vacancy,,United Arab Emirates,Data Analyst,2026-11-10,,tinyfish,
+﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
+65,jooble,https://ae.jooble.org/desc/8152689157353169618,[Hiring] Data Analyst Riyadh Saudi Arabia,Data Analyst,,Dubai,United Arab Emirates,5,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
+54,jooble,https://ae.jooble.org/desc/-8530916858694455413,Data Analyst,Data Analyst,ManpowerGroup Middle East,Dubai,United Arab Emirates,,Excel,2026-12-01,2026-12-01T21:32:05+00:00,,,,,,,edarabia.com
+71,jooble,https://ae.jooble.org/desc/-8840044377816228592,Data Scientist,Data Scientist,second-talent-4,Dubai,United Arab Emirates,,"Python, R, Azure, AWS",2026-11-25,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+72,jooble,https://ae.jooble.org/desc/-9221560259937093144,Data Scientist (m/f/d),Data Scientist,"Halian | Managed Services, Recruitment Agency & Contract Sta...",Dubai,United Arab Emirates,,"SQL, Python, AWS",2026-11-26,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+74,jooble,https://ae.jooble.org/desc/86100261821523393,Senior Data Scientist (m/f/d),Data Scientist,"Halian | Managed Services, Recruitment Agency & Contract Sta...",Abu Dhabi,United Arab Emirates,,"Python, Machine Learning, Azure",2026-11-26,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+75,jooble,https://ae.jooble.org/desc/3904141170036807337,AI Data Scientist,Data Scientist,caliberly,Dubai,United Arab Emirates,,"Python, Machine Learning",2026-11-25,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+78,jooble,https://ae.jooble.org/desc/7280183212784849798,Senior Data Scientist,Data Scientist,mexdigital,Dubai,United Arab Emirates,,Machine Learning,2026-11-14,2026-12-01T21:32:05+00:00,,,,,,,ashbyhq.com
+80,jooble,https://ae.jooble.org/desc/3756966577702160277,Senior Data Scientist - Abu Dhabi,Data Scientist,Cognite - AI for Industry,Abu Dhabi,United Arab Emirates,,Machine Learning,2026-11-28,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+83,jooble,https://ae.jooble.org/desc/-7099278523784404663,Sr. Data Scientist (AI & ML),Data Scientist,Delivery Hero,Dubai,United Arab Emirates,,Machine Learning,2026-11-05,2026-12-01T21:32:05+00:00,,,,,,,joinrs.com
+84,jooble,https://ae.jooble.org/desc/-2131539739194696289,Whiteshield Data Scientist - AI Economics Unit,Data Scientist,Whiteshield,Dubai,United Arab Emirates,,Machine Learning,2026-11-25,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+85,jooble,https://ae.jooble.org/desc/-2362247646999350208,Forward Deployed Data Scientist Expert,Data Scientist,SAP,Dubai,United Arab Emirates,,"Machine Learning, Statistics",2026-10-28,2026-12-01T21:32:05+00:00,,,,,,,getgulfjob.com
+86,jooble,https://ae.jooble.org/desc/6862703085204188105,Data Scientist - Telecom Industry - Dubai,Data Scientist,Gentis Recruitment,Dubai,United Arab Emirates,,Statistics,2026-04-14,2026-12-01T21:32:05+00:00,,,,,,,gentis.com
+87,jooble,https://ae.jooble.org/desc/-4147540332300608694,Associate Data Scientist - Builders Program - (Emirati National),Data Scientist,Tamara,Dubai,United Arab Emirates,,Statistics,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,boards.greenhouse.io
+89,jooble,https://ae.jooble.org/desc/-123665116239274779,"Commercial Graduate Scheme, Junior Data Scientist - Dubai, UAE",Data Scientist,Cobblestone Energy`,Dubai,United Arab Emirates,,"SQL, Python, R, Pandas",2026-11-26,2026-12-01T21:32:05+00:00,,,,,,,neuralroles.com
+96,indeed,https://ae.indeed.com/viewjob?jk=c410bd42055f5671,Data Analyst Intern,Data Analyst,Omterra,Dubai,United Arab Emirates,,,2026-12-01,2026-12-01T21:42:50+00:00,Full-time,,,,,,ae.indeed.com
+97,indeed,https://ae.indeed.com/viewjob?jk=4ba15b7bbf5434f5,Master Data Analyst,Data Analyst,Victaulic,Dubai,United Arab Emirates,,,2026-12-01,2026-12-01T21:42:50+00:00,Full-time,,,,,,ae.indeed.com
+98,indeed,https://ae.indeed.com/viewjob?jk=ae78a2887f982c92,Associate AI-Powered Data Analyst (Temporary),Data Analyst,Medtronic,Dubai,United Arab Emirates,,,2026-11-27,2026-12-01T21:42:50+00:00,Full-time,,,,,,ae.indeed.com
+99,indeed,https://ae.indeed.com/viewjob?jk=e923de183c6223ac,"AI/ML Engineer / Data Scientist (Contract, Kigali or Remote)",Data Scientist,Stellar Technologies,Dubai,United Arab Emirates,,,2026-11-26,2026-12-01T21:42:50+00:00,Contract,Remote,,,,,ae.indeed.com
+100,indeed,https://ae.indeed.com/viewjob?jk=bd067765c9dae9bf,Data Scientist - Database Marketing,Data Scientist,Wynn Al Marjan Island,,United Arab Emirates,,,2026-11-23,2026-12-01T21:42:50+00:00,Full-time,,,,,,ae.indeed.com
+101,indeed,https://ae.indeed.com/viewjob?jk=f37f13ac374348d3,Data Analyst (Arabic fluency is required),Data Analyst,Virtua Advanced Solution,Abu Dhabi,United Arab Emirates,,,2026-11-10,2026-12-01T21:42:50+00:00,Full-time,,,,,,ae.indeed.com
+102,indeed,https://ae.indeed.com/viewjob?jk=eba33136ee692fb5,Data Scientist,Data Scientist,washmen,Dubai,United Arab Emirates,,,2026-10-19,2026-12-01T21:42:50+00:00,Permanent,,,,,,ae.indeed.com
+103,indeed,https://ae.indeed.com/viewjob?jk=c1ff41ef70f754e9,Data Scientist,Data Scientist,Bespoke Diaries,Dubai,United Arab Emirates,,,2026-10-07,2026-12-01T21:42:50+00:00,,,,,,,ae.indeed.com
+104,indeed,https://ae.indeed.com/viewjob?jk=7903de56c815b362,Senior Data Scientist,Data Scientist,"EPAM Systems, Inc.",Abu Dhabi,United Arab Emirates,,,2026-10-12,2026-12-01T21:42:50+00:00,,,,,,,ae.indeed.com
+105,indeed,https://ae.indeed.com/viewjob?jk=61ade5830da8162b,Lead Data Scientist,Data Scientist,"EPAM Systems, Inc.",Abu Dhabi,United Arab Emirates,,,2026-10-12,2026-12-01T21:42:50+00:00,,,,,,,ae.indeed.com
+106,indeed,https://ae.indeed.com/viewjob?jk=1eff12c1c9c1a42d,Data Scientist,Data Scientist,BBI,Dubai,United Arab Emirates,,,2026-10-06,2026-12-01T21:42:50+00:00,Contract,,,,,,ae.indeed.com
+55,jooble,https://ae.jooble.org/desc/5070138080631326704,Data Analyst,Data Analyst,caliberly,Dubai,United Arab Emirates,,,2026-11-13,2026-12-01T21:32:05+00:00,,,,,,,manatal.com
+56,jooble,https://ae.jooble.org/desc/-1277355873495983477,Senior Data Analyst,Data Analyst,Bybit,Abu Dhabi,United Arab Emirates,,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,boards.greenhouse.io
+57,jooble,https://ae.jooble.org/desc/-8675481964698101260,Data Analyst - Intern,Data Analyst,Bayut | dubizzle,Dubai,United Arab Emirates,,,2026-11-11,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
+58,jooble,https://ae.jooble.org/desc/3792787345530448367,Data Analyst,Data Analyst,EDGE Group,Abu Dhabi,United Arab Emirates,,,2026-11-27,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
+59,jooble,https://ae.jooble.org/desc/-3131641547378917139,Data Analyst Cum Executive Assistant,Data Analyst,TASC Outsourcing,Ajman,United Arab Emirates,,,2026-11-24,2026-12-01T21:32:05+00:00,,,,,,,getgulfjob.com
+60,jooble,https://ae.jooble.org/desc/7372053304653880407,Senior Data Analyst - Growth/Marketing,Data Analyst,Bybit,Abu Dhabi,United Arab Emirates,,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,boards.greenhouse.io
+61,jooble,https://ae.jooble.org/desc/862255423458951835,[Hiring] Data Analyst Riyadh Saudi Arabia,Data Analyst,,Dubai,United Arab Emirates,,,2026-11-29,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
+63,jooble,https://ae.jooble.org/desc/2823090991918396791,Data Analyst,Data Analyst,Vertiv,,United Arab Emirates,,,2026-08-11,2026-12-01T21:32:05+00:00,,,,,,,oracle.com
+64,jooble,https://ae.jooble.org/desc/2016194431109007876,Associate AI-Powered Data Analyst (Temporary),Data Analyst,TEC Medtronic META FZ-LLC,Dubai,United Arab Emirates,,,2026-11-27,2026-12-01T21:32:05+00:00,,,,,,,myworkdayjobs.com
+66,jooble,https://ae.jooble.org/desc/7523608618735675128,Product Data Analyst,Data Analyst,Murphy AI,Dubai,United Arab Emirates,,,2026-10-12,2026-12-01T21:32:05+00:00,,,,,,,teamtailor.com
+67,jooble,https://ae.jooble.org/desc/8890536122789975098,Safety & Security Data Analyst ( UAE National ),Data Analyst,,Dubai,United Arab Emirates,,,2026-11-10,2026-12-01T21:32:05+00:00,,,,,,,myworkdayjobs.com
+68,jooble,https://ae.jooble.org/desc/314349570419167646,[Hiring] Entry-Level Data Analyst Dubai UAE,Data Analyst,,Dubai,United Arab Emirates,,,2026-11-15,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
+69,jooble,https://ae.jooble.org/desc/-791502205114887014,[Hiring] Data Analyst & Document Controller Dubai UAE,Data Analyst,,Dubai,United Arab Emirates,,,2026-11-07,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
+70,jooble,https://ae.jooble.org/desc/4412239242889098807,Data Scientist,Data Scientist,DeepLight,Dubai,United Arab Emirates,,,2026-12-01,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
+73,jooble,https://ae.jooble.org/desc/1017315042173049185,Data Scientist,Data Scientist,NI,,United Arab Emirates,,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,oracle.com
+76,jooble,https://ae.jooble.org/desc/1040950242595153703,Data Scientist,Data Scientist,Masdar,Abu Dhabi,United Arab Emirates,,,2026-11-09,2026-12-01T21:32:05+00:00,,,,,,,jobsbylevel.com
+77,jooble,https://ae.jooble.org/desc/6486701634491409266,"Senior Data Scientist, Product",Data Scientist,RevenueCat,,United Arab Emirates,,,2026-11-19,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
+81,jooble,https://ae.jooble.org/desc/-2251310538201209042,Senior Data Scientist - Abu Dhabi,Data Scientist,Cognite,Abu Dhabi,United Arab Emirates,,,2026-11-14,2026-12-01T21:32:05+00:00,,,,,,,borderlessdevs.com
+82,jooble,https://ae.jooble.org/desc/-6881931670640792680,Lead Data Scientist,Data Scientist,EPAM Systems,Abu Dhabi,United Arab Emirates,,,2026-10-29,2026-12-01T21:32:05+00:00,,,,,,,epam.com
+92,linkedin,https://www.linkedin.com/jobs/view/4387922644/,Data Analyst,Data Analyst,Construction Job Vacancy,,United Arab Emirates,,,2026-11-10,2026-12-01T21:32:27+00:00,,,,,,,linkedin.com
+94,bayt,https://www.bayt.com/ar/uae/jobs/data-analyst-intern-75426509/,Data Analyst - Intern في شركة Bayut | dubizzle,Data Analyst,,,United Arab Emirates,,,,2026-12-01T21:32:27+00:00,,,,,,,bayt.com
+95,bayt,https://www.bayt.com/ar/uae/jobs/data-scientist-5511765/,عالم بيانات- الإمارات العربية المتحدة - بيت.كوم,Data Scientist,,,United Arab Emirates,,,,2026-12-01T21:32:27+00:00,,,,,,,bayt.com

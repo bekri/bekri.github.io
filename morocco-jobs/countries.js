@@ -39,7 +39,7 @@ details.panel>summary{cursor:pointer;font-size:18px;font-weight:500}
 .big{margin-bottom:0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-bottom:16px}[hidden],:host([hidden]){display:none!important}</style>
 <div class="controls" id="picker" role="group" aria-label="Countries to compare" hidden><span>Countries (2 or more)</span><button type="button" class="go" id="go" disabled>Compare</button></div>
 <div id="out" aria-live="polite"></div>
-<p class="note">How the numbers are made: the same ad listed by several sources counts once. Ads whose location points to another country, and remote ads with no clear local location, are left out and counted as held for review. Skills and years come from the ad title and the short text the source returns, not from full descriptions, so a missing skill or missing years means the text did not say, not that none is required. Compare shares of postings rather than raw counts when the numbers of postings differ a lot. <span id="updated"></span></p>`;
+<p class="note">How the numbers are made: the same ad listed by several sources counts once. Ads dated more than 90 days ago are left out. Ads whose location points to another country, and remote ads with no clear local location, are left out and counted as held for review. Skills and years come from the ad title and the short text the source returns, not from full descriptions, so a missing skill or missing years means the text did not say, not that none is required. Morocco is searched in more sources and collected more often than the other markets, so the number of postings reflects the collection and not the size of the job market: compare shares of postings rather than raw counts. <span id="updated"></span></p>`;
 const $ = id => root.getElementById(id);
 const COLORS = ["var(--c0)", "var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)"];
 const BANDS = {"0-1": "0–1 years", "2-3": "2–3 years", "4-5": "4–5 years", "6+": "6+ years"};
@@ -122,7 +122,7 @@ function single(c) {
   const a = c.roles["Data Analyst"] || 0, s = c.roles["Data Scientist"] || 0;
   const big = (n, l) => el("div", {}, el("b", {}, String(n)), el("span", {}, l));
   $("out").replaceChildren(
-    panel(c.name, "Data analyst and data scientist postings after removing repeats and held-for-review ads",
+    panel(c.name, "Data analyst and data scientist postings from the last 90 days, after removing repeats and held-for-review ads",
       el("div", {class: "big"}, big(c.postings, "postings"), big(a, "Data Analyst"), big(s, "Data Scientist"), big(c.with_skills, "postings with a skill found"), big(c.experience_stated, "postings stating years"))),
     el("div", {class: "two"},
       panel("Skills asked", `Share of all ${c.postings} postings naming the skill`, sk.length ? bars(sk, "var(--c0)", c.postings) : el("p", {class: "note"}, "No skills were found in the ad text for this selection.")),
@@ -155,7 +155,7 @@ function compare(cs) {
   $("out").replaceChildren(
     panel("Differences", "", list(lines)),
     panel("Are the markets similar or different?", "", list(verdict)),
-    panel("Postings", "Data analyst and data scientist postings after removing repeats", postingsChart(cs)),
+    panel("Postings", "Data analyst and data scientist postings from the last 90 days, after removing repeats", postingsChart(cs)),
     panel("Skills asked", "Share of postings naming the skill (top 8)", key(cs), columns(cs, skills, (c, s) => pct(c.skills[s], c.postings), "Skills asked by country")),
     panel("Years of experience", "Share of postings stating that minimum number of years", key(cs),
       columns(cs, Object.values(BANDS), (c, label) => pct(c.experience[Object.keys(BANDS).find(b => BANDS[b] === label)], c.postings), "Years of experience by country"),
@@ -188,10 +188,24 @@ function show(choice) {
   run();
 }
 
-fetch("countries.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+// The same files the market tabs use, so the comparison always agrees with them. Ads dated over 90 days ago are left out; undated ads stay.
+const FILES = {Morocco: "postings.json", France: "postings-france.json", "United Arab Emirates": "postings-uae.json", "Saudi Arabia": "postings-saudi-arabia.json"};
+const SKILLS = ["SQL", "Power BI", "Python", "Excel", "DAX", "Tableau", "R", "Spark", "Machine Learning", "Statistics", "Pandas", "Azure", "AWS", "ETL", "Looker", "SAS"];
+const band = e => { const y = /^\d+/.exec(e || ""); return y ? (+y[0] < 2 ? "0-1" : +y[0] < 4 ? "2-3" : +y[0] < 6 ? "4-5" : "6+") : null; };
+const tally = (rows, f) => { const m = {}; rows.forEach(r => [].concat(f(r)).forEach(k => { if (k) m[k] = (m[k] || 0) + 1; })); return m; };
+function summary(name, all) {
+  const rows = all.filter(p => { const t = Date.parse(p.posted_at); return isNaN(t) || (Date.now() - t) / 864e5 <= 90; });
+  const sk = tally(rows, p => p.skills || []), ex = tally(rows, p => band(p.experience));
+  return {name, postings: rows.length, held_for_review: 0, roles: tally(rows, p => p.role_family), sources: tally(rows, p => p.source),
+    cities: Object.entries(tally(rows, p => p.city)).sort((x, y) => y[1] - x[1]).slice(0, 8), with_skills: rows.filter(p => (p.skills || []).length).length,
+    skills: Object.fromEntries(SKILLS.map(s => [s, sk[s] || 0])), experience_stated: Object.values(ex).reduce((t, v) => t + v, 0),
+    experience: Object.fromEntries(Object.keys(BANDS).map(b => [b, ex[b] || 0])), updated: all.updated};
+}
+Promise.all(Object.entries(FILES).map(([n, f]) => fetch(f + "?t=" + Date.now(), {cache: "no-store"}).then(r => r.json()).then(j => summary(n, j.postings)))).then(countries => {
+  const d = {countries, updated_at: new Date().toISOString()};
   data = d;
   d.middle = merge(d.countries.filter(c => c.name !== "Morocco" && c.name !== "France"));
-  $("updated").textContent = "Updated " + d.updated_at.slice(0, 10) + ".";
+  $("updated").textContent = "Counted from the market pages, with ads older than 90 days left out.";
   for (const n of [...d.countries.map(c => c.name), MIDDLE]) $("picker").insertBefore(el("button", {type: "button", "data-name": n, "aria-pressed": "false"}, n), $("go"));
   $("picker").addEventListener("click", e => e.target.dataset.name && pick(e.target.dataset.name));
   $("go").addEventListener("click", run);

@@ -70,7 +70,7 @@ th button{all:unset;cursor:pointer;font-weight:600}
 <section class="p w"><h2>Postings</h2><p class="n"><input type="search" id="q" placeholder="Search title or employer" aria-label="Search"> <span id="tn"></span></p>
 <div class="tw"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div></section>
 </div>
-<p class="foot">Sources: public Morocco export (postings.json) and the private France, UAE and Saudi Arabia collections, with ads held for location review left out. Skills and years come from ad titles and text snippets, so most ads show none: percentages for skills and years use only the ads that state them, and the count behind each is shown. Totals can differ by one from the published comparison page because this file removes repeats with a simplified rule. Snapshot of 1 December 2026, not live.</p>
+<p class="foot">Sources: public Morocco export (postings.json) and the private France, UAE and Saudi Arabia collections, with ads held for location review left out. Skills and years come from ad titles and text snippets, so most ads show none: percentages for skills and years use only the ads that state them, and the count behind each is shown. Totals can differ by one from the published comparison page because this file removes repeats with a simplified rule. Ads dated more than 90 days ago are left out. Snapshot of 1 December 2026, not live.</p>
 `;
 let started = false;
 async function open() {
@@ -78,7 +78,9 @@ async function open() {
   if (started) return;
   started = true;
   try {
-    const rows = await (await fetch("explorer.json", {cache: "no-cache"})).json();
+    const all = await (await fetch("explorer.json", {cache: "no-cache"})).json();
+    // Same rule as the rest of the page: ads dated more than 90 days ago are left out; undated ads stay.
+    const rows = all.filter(r => !r.dt || (Date.now() - Date.parse(r.dt)) / 864e5 <= 90);
     start(rows);
   } catch {
     started = false;

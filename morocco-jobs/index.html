@@ -622,7 +622,7 @@ function renderTable(list) {
   const shown = sorted.slice(0, state.shown);
   const undated = list.filter((p) => ageDays(p) === null).length;
   $("tableSub").textContent = list.length
-    ? `Newest first. Showing ${shown.length} of ${list.length}.${undated ? ` ${plural(undated, "ad has", "ads have")} no date and ${undated === 1 ? "is" : "are"} listed last.` : ""} Faded rows are over a year old.`
+    ? `Newest first. Showing ${shown.length} of ${list.length}.${undated ? ` ${plural(undated, "ad has", "ads have")} no date and ${undated === 1 ? "is" : "are"} listed last.` : ""}`
     : "";
   $("rows").innerHTML = shown.map((p) => {
     const age = ageDays(p), level = levelOf(p);
@@ -729,13 +729,18 @@ async function load() {
     if (!d || !Array.isArray(d.postings)) throw new Error("Unexpected data format");
     await mergeEmployers(d.postings);
     if (market !== state.market) return;  // the visitor switched market while this was loading
+    // Ads dated more than 90 days ago are old news; undated ads stay.
+    const all = d.postings.length;
+    d.postings = d.postings.filter((p) => { const a = ageDays(p); return a === null || a <= 90; });
+    state.old = all - d.postings.length;
     state.data = d;
     fillPicks();
     syncControls();
     $("status").hidden = true;
     const t = Date.parse(d.updated_at);
-    $("updated").lastElementChild.textContent = isNaN(t) ? `${d.postings.length} ads` :
-      `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} ads`;
+    $("updated").lastElementChild.textContent = (isNaN(t) ? `${d.postings.length} ads` :
+      `Updated ${new Date(t).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })} · ${d.postings.length} ads`)
+      + (state.old ? ` · ${state.old} older than 90 days left out` : "");
     render();
     $("refreshBtn").hidden = !refreshUrl() || state.market !== "morocco";
   } catch (err) {

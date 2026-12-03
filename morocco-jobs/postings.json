@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T12:18:43Z",
- "count": 130,
+ "updated_at": "2026-12-03T18:21:31Z",
+ "count": 131,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -434,6 +434,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "careers.arrow.com"
+  },
+  {
+   "id": 2458,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-analyst-recrutement-alten-maroc-fes-148319.html",
+   "role": "DATA Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "ALTEN",
+   "city": "Fès",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Python"
+   ],
+   "posted_at": "2026-11-09",
+   "fetched_at": "2026-12-03T18:07:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 448,
@@ -1122,6 +1145,27 @@
    "origin_site": null
   },
   {
+   "id": 2521,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-analyst-bi-big-data-recrutement-sofrecom-maroc-casablanca-118390.html",
+   "role": "Data Analyst BI & Big DATA",
+   "role_family": "Data Analyst",
+   "company_name": "Sofrecom",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:09:28+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
    "id": 2299,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4268568182",
@@ -1524,27 +1568,6 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-01T06:10:04+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": null
-  },
-  {
-   "id": 1018,
-   "source": "rekrute",
-   "url": "https://www.rekrute.com/offre-emploi-data-analyst-recrutement-alten-maroc-fes-186282.html",
-   "role": "Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "ALTEN",
-   "city": "Fès",
-   "country": "Morocco",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-01T06:09:21+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

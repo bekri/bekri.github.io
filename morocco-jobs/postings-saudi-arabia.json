@@ -1,31 +1,31 @@
 {
- "updated_at": "2026-12-03T12:18:43Z",
- "count": 30,
+ "updated_at": "2026-12-03T18:21:31Z",
+ "count": 32,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
-   "id": 253,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-yanbu-saudi-arabia-in-databorn-fz-llc-3-to-8-years-n-cd-275728-jid-061126000133",
-   "role": "Senior Data Scientist Databorn FZ-LLC - Jobs in Yanbu",
+   "id": 315,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
+   "role": "Data Scientist | Job",
    "role_family": "Data Scientist",
    "company_name": null,
-   "city": null,
+   "city": "Dhahran",
    "country": "Saudi Arabia",
-   "experience": "3-8",
+   "experience": "5+",
    "skills": [
-    "SQL",
-    "Python"
+    "Python",
+    "Statistics"
    ],
    "posted_at": null,
-   "fetched_at": "2026-12-03T00:20:58+00:00",
+   "fetched_at": "2026-12-03T18:18:42+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "naukrigulf.com"
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 107,
@@ -279,6 +279,30 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "neuralroles.com"
+  },
+  {
+   "id": 253,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-yanbu-saudi-arabia-in-databorn-fz-llc-3-to-8-years-n-cd-275728-jid-061126000133",
+   "role": "Senior Data Scientist Databorn FZ-LLC - Jobs in Yanbu",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T00:20:58+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 126,
@@ -650,6 +674,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-03T12:16:04+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 313,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4495469493/",
+   "role": "Data Analyst في Confidentiel",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:18:42+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

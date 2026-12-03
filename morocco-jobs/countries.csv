@@ -1,7 +1,7 @@
 ﻿country,measure,item,postings
-Morocco,total,all,128
-Morocco,roles,Data Scientist,52
-Morocco,roles,Data Analyst,76
+Morocco,total,all,130
+Morocco,roles,Data Scientist,53
+Morocco,roles,Data Analyst,77
 Morocco,skills,SQL,7
 Morocco,skills,Power BI,8
 Morocco,skills,Python,7
@@ -24,10 +24,10 @@ Morocco,experience,4-5,1
 Morocco,experience,6+,3
 Morocco,sources,rekrute,31
 Morocco,sources,emploi.ma,26
-Morocco,sources,linkedin,35
+Morocco,sources,linkedin,37
 Morocco,sources,indeed,26
 Morocco,sources,jooble,10
-Morocco,city,Casablanca,68
+Morocco,city,Casablanca,69
 Morocco,city,Rabat,21
 Morocco,city,Fès,6
 Morocco,city,Marrakech,3
@@ -35,12 +35,12 @@ Morocco,city,Agadir,3
 Morocco,city,Tanger,2
 Morocco,city,El Jadida,1
 Morocco,city,Mohammedia,1
-France,total,all,133
-France,roles,Data Scientist,64
-France,roles,Data Analyst,69
-France,skills,SQL,7
+France,total,all,140
+France,roles,Data Scientist,66
+France,roles,Data Analyst,74
+France,skills,SQL,9
 France,skills,Power BI,7
-France,skills,Python,7
+France,skills,Python,9
 France,skills,Excel,0
 France,skills,DAX,0
 France,skills,Tableau,1
@@ -59,23 +59,23 @@ France,experience,2-3,6
 France,experience,4-5,7
 France,experience,6+,0
 France,sources,indeed,10
-France,sources,welcometothejungle,30
-France,sources,apec,14
+France,sources,welcometothejungle,31
+France,sources,apec,16
 France,sources,linkedin,42
-France,sources,hellowork,5
-France,sources,jooble,30
-France,sources,francetravail,2
+France,sources,hellowork,7
+France,sources,jooble,31
+France,sources,francetravail,3
 France,city,Paris,57
 France,city,Île-de-France,8
 France,city,Lyon,8
 France,city,Lille,5
 France,city,Nantes,5
-France,city,Nanterre,4
+France,city,Nanterre,5
+France,city,Toulouse,4
 France,city,Boulogne-Billancourt,3
-France,city,Marseille,3
-United Arab Emirates,total,all,53
-United Arab Emirates,roles,Data Scientist,27
-United Arab Emirates,roles,Data Analyst,26
+United Arab Emirates,total,all,57
+United Arab Emirates,roles,Data Scientist,28
+United Arab Emirates,roles,Data Analyst,29
 United Arab Emirates,skills,SQL,3
 United Arab Emirates,skills,Power BI,0
 United Arab Emirates,skills,Python,6
@@ -96,18 +96,19 @@ United Arab Emirates,experience,0-1,1
 United Arab Emirates,experience,2-3,1
 United Arab Emirates,experience,4-5,2
 United Arab Emirates,experience,6+,1
-United Arab Emirates,sources,linkedin,2
+United Arab Emirates,sources,linkedin,3
 United Arab Emirates,sources,jooble,32
-United Arab Emirates,sources,naukrigulf,3
+United Arab Emirates,sources,naukrigulf,4
+United Arab Emirates,sources,gulftalent,2
 United Arab Emirates,sources,indeed,11
 United Arab Emirates,sources,bayt,5
-United Arab Emirates,city,Dubai,29
-United Arab Emirates,city,Abu Dhabi,13
+United Arab Emirates,city,Dubai,30
+United Arab Emirates,city,Abu Dhabi,14
 United Arab Emirates,city,Ajman,1
-Saudi Arabia,total,all,29
+Saudi Arabia,total,all,30
 Saudi Arabia,roles,Data Scientist,15
-Saudi Arabia,roles,Data Analyst,14
-Saudi Arabia,skills,SQL,5
+Saudi Arabia,roles,Data Analyst,15
+Saudi Arabia,skills,SQL,4
 Saudi Arabia,skills,Power BI,1
 Saudi Arabia,skills,Python,5
 Saudi Arabia,skills,Excel,0
@@ -129,10 +130,10 @@ Saudi Arabia,experience,4-5,1
 Saudi Arabia,experience,6+,3
 Saudi Arabia,sources,naukrigulf,4
 Saudi Arabia,sources,jooble,16
-Saudi Arabia,sources,bayt,3
 Saudi Arabia,sources,indeed,2
-Saudi Arabia,sources,linkedin,4
-Saudi Arabia,city,Riyadh,12
+Saudi Arabia,sources,linkedin,5
+Saudi Arabia,sources,bayt,3
+Saudi Arabia,city,Riyadh,13
 Saudi Arabia,city,Medina,2
 Saudi Arabia,city,Dammam,1
 Saudi Arabia,city,Jeddah,1

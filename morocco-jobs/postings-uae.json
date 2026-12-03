@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T06:23:56Z",
- "count": 53,
+ "updated_at": "2026-12-03T12:18:43Z",
+ "count": 57,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -398,6 +398,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "neuralroles.com"
+  },
+  {
+   "id": 290,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/databricks-data-analyst-ai-bi-finops-654712",
+   "role": "Databricks Data Analyst – AI/BI & FinOps | Job",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Databricks"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T12:13:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 96,
@@ -893,7 +916,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-02",
+   "posted_at": "2026-12-03",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1154,6 +1177,69 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 289,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4487994437/",
+   "role": "Data Scientist في ALTÉRRA",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T12:13:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 291,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-analyst-657731",
+   "role": "Data Analyst | Jobs",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T12:13:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 292,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/safety-security-data-analyst-jobs-in-uae-in-chanel-1-to-6-years-n-cd-10006234-jid-111126501334",
+   "role": "Safety & Security Data Analyst jobs in Chanel in United ...",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T12:13:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   }
  ]
 }

@@ -1,7 +1,7 @@
 ﻿country,measure,item,postings
-Morocco,total,all,135
-Morocco,roles,Data Scientist,53
-Morocco,roles,Data Analyst,82
+Morocco,total,all,137
+Morocco,roles,Data Scientist,54
+Morocco,roles,Data Analyst,83
 Morocco,skills,SQL,7
 Morocco,skills,Power BI,8
 Morocco,skills,Python,8
@@ -10,7 +10,7 @@ Morocco,skills,DAX,0
 Morocco,skills,Tableau,0
 Morocco,skills,R,1
 Morocco,skills,Spark,3
-Morocco,skills,Machine Learning,10
+Morocco,skills,Machine Learning,11
 Morocco,skills,Statistics,3
 Morocco,skills,Pandas,0
 Morocco,skills,Azure,1
@@ -22,59 +22,59 @@ Morocco,experience,0-1,2
 Morocco,experience,2-3,4
 Morocco,experience,4-5,1
 Morocco,experience,6+,3
-Morocco,sources,rekrute,32
+Morocco,sources,rekrute,33
 Morocco,sources,emploi.ma,26
 Morocco,sources,linkedin,41
 Morocco,sources,indeed,26
-Morocco,sources,jooble,10
-Morocco,city,Casablanca,72
+Morocco,sources,jooble,11
+Morocco,city,Casablanca,73
 Morocco,city,Rabat,21
 Morocco,city,Fès,6
 Morocco,city,Marrakech,3
 Morocco,city,Agadir,3
 Morocco,city,Tanger,2
+Morocco,city,Salé,1
 Morocco,city,El Jadida,1
-Morocco,city,Mohammedia,1
-France,total,all,162
-France,roles,Data Scientist,76
-France,roles,Data Analyst,86
-France,skills,SQL,12
-France,skills,Power BI,8
-France,skills,Python,11
-France,skills,Excel,0
+France,total,all,180
+France,roles,Data Scientist,86
+France,roles,Data Analyst,94
+France,skills,SQL,16
+France,skills,Power BI,10
+France,skills,Python,13
+France,skills,Excel,1
 France,skills,DAX,0
 France,skills,Tableau,1
 France,skills,R,1
 France,skills,Spark,1
-France,skills,Machine Learning,13
-France,skills,Statistics,3
+France,skills,Machine Learning,12
+France,skills,Statistics,4
 France,skills,Pandas,1
 France,skills,Azure,2
 France,skills,AWS,1
 France,skills,ETL,0
 France,skills,Looker,0
-France,skills,SAS,0
+France,skills,SAS,1
 France,experience,0-1,1
-France,experience,2-3,5
-France,experience,4-5,7
+France,experience,2-3,7
+France,experience,4-5,8
 France,experience,6+,0
 France,sources,indeed,10
-France,sources,welcometothejungle,36
-France,sources,apec,21
-France,sources,linkedin,47
-France,sources,hellowork,12
-France,sources,jooble,33
+France,sources,apec,22
+France,sources,welcometothejungle,45
+France,sources,linkedin,50
+France,sources,hellowork,16
+France,sources,jooble,34
 France,sources,francetravail,3
-France,city,Paris,67
+France,city,Paris,73
 France,city,Île-de-France,8
 France,city,Lyon,8
 France,city,Lille,6
-France,city,Nantes,5
-France,city,Nanterre,5
-France,city,Marseille,4
+France,city,Nantes,6
+France,city,Nanterre,6
+France,city,Marseille,5
 France,city,Toulouse,4
-United Arab Emirates,total,all,59
-United Arab Emirates,roles,Data Analyst,30
+United Arab Emirates,total,all,60
+United Arab Emirates,roles,Data Analyst,31
 United Arab Emirates,roles,Data Scientist,29
 United Arab Emirates,skills,SQL,2
 United Arab Emirates,skills,Power BI,0
@@ -97,12 +97,12 @@ United Arab Emirates,experience,2-3,1
 United Arab Emirates,experience,4-5,1
 United Arab Emirates,experience,6+,1
 United Arab Emirates,sources,jooble,32
-United Arab Emirates,sources,naukrigulf,4
+United Arab Emirates,sources,naukrigulf,5
 United Arab Emirates,sources,gulftalent,2
 United Arab Emirates,sources,indeed,11
 United Arab Emirates,sources,linkedin,5
 United Arab Emirates,sources,bayt,5
-United Arab Emirates,city,Dubai,32
+United Arab Emirates,city,Dubai,33
 United Arab Emirates,city,Abu Dhabi,14
 United Arab Emirates,city,Ajman,1
 Saudi Arabia,total,all,34

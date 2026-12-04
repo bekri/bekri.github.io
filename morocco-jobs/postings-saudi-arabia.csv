@@ -1,5 +1,7 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
-315,gulftalent,https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330,Data Scientist | Job,Data Scientist,,Dhahran,Saudi Arabia,5+,"Python, Statistics",,2026-12-03T18:18:42+00:00,,,,,,,gulftalent.com
+315,gulftalent,https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330,Data Scientist | Job,Data Scientist,,Dhahran,Saudi Arabia,5+,Statistics,,2026-12-03T18:18:42+00:00,,,,,,,gulftalent.com
+327,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/,Data Scientist (Saudi Arabia),Data Scientist,Eram Engineering,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,bayt.com
+330,naukrigulf,https://www.naukrigulf.com/data-scientist-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-eram-talent-5-to-10-years-n-cd-50000294-jid-031226500020,Data Scientist Client of Eram Talent - Jobs,Data Scientist,,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,naukrigulf.com
 107,jooble,https://sa.jooble.org/desc/-2328497520578757352,Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-14,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
 110,jooble,https://sa.jooble.org/desc/5506423967716483302,Business Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,30,,2026-11-04,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
 119,jooble,https://sa.jooble.org/desc/-2083159671074432558,Senior Data Scientist,Data Scientist,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-02,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com

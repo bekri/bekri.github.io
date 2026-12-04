@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T18:21:31Z",
- "count": 89,
+ "updated_at": "2026-12-04T00:20:17Z",
+ "count": 92,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -38,7 +38,6 @@
    "country": "Saudi Arabia",
    "experience": "5+",
    "skills": [
-    "Python",
     "Statistics"
    ],
    "posted_at": null,
@@ -50,6 +49,56 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 327,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
+   "role": "Data Scientist (Saudi Arabia)",
+   "role_family": "Data Scientist",
+   "company_name": "Eram Engineering",
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "5+",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T00:17:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 330,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-eram-talent-5-to-10-years-n-cd-50000294-jid-031226500020",
+   "role": "Data Scientist Client of Eram Talent - Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "5+",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T00:17:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 65,
@@ -1730,6 +1779,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 326,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497634840/",
+   "role": "Data Scientist ($100/hr) في Begun",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T00:14:01+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 123,

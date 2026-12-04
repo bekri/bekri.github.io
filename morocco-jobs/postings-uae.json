@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T12:20:46Z",
- "count": 60,
+ "updated_at": "2026-12-04T18:24:05Z",
+ "count": 61,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1293,6 +1293,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-04T12:14:39+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 374,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-analyst-platform-migration-jobs-in-dubai-uae-in-client-of-veremark-3-to-8-years-n-cd-50000655-jid-261126500729",
+   "role": "Data Analyst - Platform Migration Client of Veremark",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T18:17:35+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

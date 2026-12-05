@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T00:22:07Z",
+ "updated_at": "2026-12-05T06:22:04Z",
  "count": 95,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
@@ -62,6 +62,7 @@
    "country": "Saudi Arabia",
    "experience": "5+",
    "skills": [
+    "Python",
     "Statistics"
    ],
    "posted_at": null,
@@ -73,6 +74,31 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 327,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
+   "role": "Data Scientist (Saudi Arabia)",
+   "role_family": "Data Scientist",
+   "company_name": "Eram Engineering",
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "5+",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T00:17:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 330,
@@ -1409,7 +1435,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-04",
+   "posted_at": "2026-12-05",
    "fetched_at": "2026-12-03T06:17:26+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -2048,27 +2074,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 327,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
-   "role": "Data Scientist (Saudi Arabia)",
-   "role_family": "Data Scientist",
-   "company_name": "Eram Engineering",
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-04T00:17:16+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   }
  ]
 }

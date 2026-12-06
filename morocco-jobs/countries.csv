@@ -1,6 +1,6 @@
 ﻿country,measure,item,postings
-Morocco,total,all,144
-Morocco,roles,Data Scientist,57
+Morocco,total,all,145
+Morocco,roles,Data Scientist,58
 Morocco,roles,Data Analyst,87
 Morocco,skills,SQL,7
 Morocco,skills,Power BI,8
@@ -24,7 +24,7 @@ Morocco,experience,4-5,1
 Morocco,experience,6+,3
 Morocco,sources,rekrute,36
 Morocco,sources,emploi.ma,28
-Morocco,sources,linkedin,43
+Morocco,sources,linkedin,44
 Morocco,sources,indeed,26
 Morocco,sources,jooble,11
 Morocco,city,Casablanca,80
@@ -35,19 +35,19 @@ Morocco,city,Agadir,3
 Morocco,city,Tanger,3
 Morocco,city,Salé,1
 Morocco,city,El Jadida,1
-France,total,all,212
-France,roles,Data Scientist,100
-France,roles,Data Analyst,112
+France,total,all,217
+France,roles,Data Scientist,102
+France,roles,Data Analyst,115
 France,skills,SQL,18
-France,skills,Power BI,11
+France,skills,Power BI,12
 France,skills,Python,15
 France,skills,Excel,1
 France,skills,DAX,0
 France,skills,Tableau,1
 France,skills,R,1
 France,skills,Spark,2
-France,skills,Machine Learning,14
-France,skills,Statistics,5
+France,skills,Machine Learning,15
+France,skills,Statistics,6
 France,skills,Pandas,2
 France,skills,Azure,2
 France,skills,AWS,1
@@ -59,20 +59,20 @@ France,experience,2-3,6
 France,experience,4-5,9
 France,experience,6+,0
 France,sources,indeed,10
-France,sources,apec,29
-France,sources,welcometothejungle,53
-France,sources,linkedin,55
+France,sources,apec,31
+France,sources,welcometothejungle,54
+France,sources,linkedin,57
 France,sources,hellowork,25
 France,sources,jooble,35
 France,sources,francetravail,5
-France,city,Paris,84
+France,city,Paris,85
 France,city,Île-de-France,9
 France,city,Lyon,9
+France,city,Nanterre,7
 France,city,Lille,6
 France,city,Nantes,6
-France,city,Nanterre,6
 France,city,Marseille,5
-France,city,Toulouse,4
+France,city,Toulouse,5
 United Arab Emirates,total,all,66
 United Arab Emirates,roles,Data Scientist,31
 United Arab Emirates,roles,Data Analyst,35

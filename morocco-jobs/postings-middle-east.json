@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T18:23:27Z",
- "count": 98,
+ "updated_at": "2026-12-06T00:21:06Z",
+ "count": 100,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -75,30 +75,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 315,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dhahran",
-   "country": "Saudi Arabia",
-   "experience": "5+",
-   "skills": [
-    "Python",
-    "Statistics"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T18:18:42+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 327,
@@ -1933,6 +1909,48 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 423,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4489793986/",
+   "role": "Data Scientist في صندوق النقد العربي",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-06T00:14:24+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 425,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/mis-data-analyst-jobs-in-dubai-uae-in-ejadah-asset-management-group-1-to-6-years-n-cd-20010005-jid-231126500610",
+   "role": "MIS & Data Analyst Ejadah Asset Management Group",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-06T00:14:24+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
    "id": 123,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4402867869/",
@@ -2141,6 +2159,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 315,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dhahran",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:18:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   }
  ]
 }

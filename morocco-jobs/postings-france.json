@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T06:22:21Z",
- "count": 217,
+ "updated_at": "2026-12-06T12:20:23Z",
+ "count": 218,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1119,8 +1119,8 @@
   {
    "id": 344,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
-   "role": "Data Analyst Senior – Power BI / SQL - () - Open - CDI",
+   "url": "https://www.welcometothejungle.com/en/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
+   "role": "Data Analyst Senior – Power BI / SQL - () - Open - Permanent",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Villeurbanne",
@@ -2960,7 +2960,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-01",
+   "posted_at": "2026-11-30",
    "fetched_at": "2026-12-02T12:56:09+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -4691,6 +4691,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 432,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/81011123.html",
+   "role": "Offre Emploi CDI Data Analyst Lille (59)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-06T12:09:30+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
   }
  ]
 }

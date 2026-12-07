@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T06:22:08Z",
- "count": 69,
+ "updated_at": "2026-12-07T12:21:39Z",
+ "count": 72,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -51,6 +51,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 486,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/",
+   "role": "UAE National | Data Analyst | Al-Futtaim Automotive | Abu ...",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "3+",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T12:14:56+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 65,
@@ -1008,7 +1031,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-06",
+   "posted_at": "2026-12-07",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1122,6 +1145,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "epam.com"
+  },
+  {
+   "id": 480,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-8836194158801745304",
+   "role": "AI Data Analyst (Predictive Intelligence & Agentic Systems)",
+   "role_family": "Data Analyst",
+   "company_name": "The Greater Change",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-07",
+   "fetched_at": "2026-12-07T12:14:34+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
+   "id": 483,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-7925660865661581979",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Sharjah",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-07T12:14:34+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "recruitingcrmflow.online"
   },
   {
    "id": 92,

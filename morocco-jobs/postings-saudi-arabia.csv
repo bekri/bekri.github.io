@@ -1,6 +1,5 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
 253,naukrigulf,https://www.naukrigulf.com/senior-data-scientist-jobs-in-yanbu-saudi-arabia-in-databorn-fz-llc-3-to-8-years-n-cd-275728-jid-061126000133,Senior Data Scientist Databorn FZ-LLC - Jobs in Yanbu,Data Scientist,,,Saudi Arabia,3-8,"SQL, Python",,2026-12-03T00:20:58+00:00,,,,,,,naukrigulf.com
-327,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/,Data Scientist (Saudi Arabia),Data Scientist,Eram Engineering,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,bayt.com
 330,naukrigulf,https://www.naukrigulf.com/data-scientist-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-eram-talent-5-to-10-years-n-cd-50000294-jid-031226500020,Data Scientist Client of Eram Talent - Jobs,Data Scientist,,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,naukrigulf.com
 107,jooble,https://sa.jooble.org/desc/-2328497520578757352,Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-14,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
 110,jooble,https://sa.jooble.org/desc/5506423967716483302,Business Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,30,,2026-11-04,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
@@ -15,6 +14,9 @@
 120,jooble,https://sa.jooble.org/desc/7838010466521836878,Associate Data Scientist (Saudi Arabia),Data Scientist,Eram Talent,,Saudi Arabia,,Python,2026-11-25,2026-12-01T21:45:46+00:00,,,,,,,neuralroles.com
 249,jooble,https://sa.jooble.org/desc/900082618236785790,Data Scientist (Saudi Arabia),Data Scientist,Eram Talent,,Saudi Arabia,,"SQL, Power BI, Python, Tableau, Machine Learning, Statistics, Pandas",2026-12-02,2026-12-03T00:20:36+00:00,,,,,,,neuralroles.com
 446,jooble,https://sa.jooble.org/desc/1295979226999545881,Senior Data Scientist,Data Scientist,Lean Technologies,Riyadh,Saudi Arabia,,"SQL, Python, Machine Learning",2026-12-06,2026-12-06T18:16:23+00:00,,,,,,,neuralroles.com
+490,jooble,https://sa.jooble.org/desc/-3143011291822135961,Data Analyst Intern,Data Analyst,Jobs for Humanity,Riyadh,Saudi Arabia,,Excel,2026-11-21,2026-12-07T12:18:06+00:00,,,,,,,tivrin.com
+494,jooble,https://sa.jooble.org/desc/-1995994083931709058,Data Scientist - Grid Analytics,Data Scientist,INTECH Process Automation,Al Khobar,Saudi Arabia,,ETL,2026-12-07,2026-12-07T12:18:06+00:00,,,,,,,comeet.co
+495,jooble,https://sa.jooble.org/desc/-612495956744182964,Data Scientist (Saudi Arabia),Data Scientist,Eram Talent,Dhahran,Saudi Arabia,,"SQL, Power BI, Python, Tableau, Machine Learning, Statistics, Pandas",2026-12-03,2026-12-07T12:18:06+00:00,,,,,,,tivrin.com
 126,indeed,https://sa.indeed.com/viewjob?jk=3f9c974cf58c179d,Senior O&G Data Analyst – AI Solutions,Data Analyst,INTELIE,Dammam,Saudi Arabia,,,2026-11-27,2026-12-01T21:46:28+00:00,"Full-time, Contract",,,,,,sa.indeed.com
 129,indeed,https://sa.indeed.com/viewjob?jk=ad02690cdf92ce8c,Downstream Data Scientist,Data Scientist,Aramco,,Saudi Arabia,,,2026-09-26,2026-12-01T21:46:28+00:00,,,,,,,sa.indeed.com
 108,jooble,https://sa.jooble.org/desc/-7316048726642476441,Data Analyst,Data Analyst,,Riyadh,Saudi Arabia,,,2026-11-05,2026-12-01T21:45:46+00:00,,,,,,,gulfhirepoint.com
@@ -24,6 +26,9 @@
 114,jooble,https://sa.jooble.org/desc/7777814625345986714,Downstream Data Scientist,Data Scientist,Saudi Aramco (ASC),,Saudi Arabia,,,2026-09-15,2026-12-01T21:45:46+00:00,,,,,,,rigzone.com
 122,jooble,https://sa.jooble.org/desc/504898901283696359,Senior Data Scientist - Salla Platforms Metrics & Analytics,Data Scientist,Salla,Medina,Saudi Arabia,,,2026-11-09,2026-12-01T21:45:46+00:00,,,,,,,jobsbylevel.com
 471,jooble,https://sa.jooble.org/desc/8915351891502903717,Data Analyst level III,Data Analyst,Pipecare Group,Dammam,Saudi Arabia,,,2026-12-06,2026-12-07T06:18:39+00:00,,,,,,,jazzhr.com
+487,jooble,https://sa.jooble.org/desc/-1238581649509413874,Data Analyst,Data Analyst,Assystem,Riyadh,Saudi Arabia,,,2026-11-22,2026-12-07T12:18:06+00:00,,,,,,,tivrin.com
+488,jooble,https://sa.jooble.org/desc/-8181772054945590414,Business Data Analyst,Data Analyst,Jobs for Humanity,Riyadh,Saudi Arabia,,,2026-11-21,2026-12-07T12:18:06+00:00,,,,,,,tivrin.com
+493,jooble,https://sa.jooble.org/desc/3638419421514640792,Data Scientist,Data Scientist,Jobs for Humanity,Riyadh,Saudi Arabia,,,2026-11-21,2026-12-07T12:18:06+00:00,,,,,,,tivrin.com
 123,linkedin,https://www.linkedin.com/jobs/view/4402867869/,محلل بيانات جودة تجربة العميل CX Quality Data Analyst,Data Analyst,شركة إدراك للاستشارات الإدارية,Riyadh,Saudi Arabia,,,2026-11-14,2026-12-01T21:46:08+00:00,,,,,,,linkedin.com
 125,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/,محلل بيانات- المملكة العربية السعودية - بيت.كوم,Data Analyst,,,Saudi Arabia,,,,2026-12-01T21:46:08+00:00,,,,,,,bayt.com
 221,linkedin,https://www.linkedin.com/jobs/view/4491313441/,Data Analyst,Data Analyst,ماهر الأهليه,Medina,Saudi Arabia,,,2026-11-23,2026-12-02T13:02:37+00:00,,,,,,,linkedin.com
@@ -35,6 +40,7 @@
 293,linkedin,https://www.linkedin.com/jobs/view/4497608966/,Data Analyst في Adecco,Data Analyst,,Riyadh,Saudi Arabia,,,,2026-12-03T12:16:04+00:00,,,,,,,linkedin.com
 313,linkedin,https://www.linkedin.com/jobs/view/4495469493/,Data Analyst في Confidentiel,Data Analyst,,Riyadh,Saudi Arabia,,,,2026-12-03T18:18:42+00:00,,,,,,,linkedin.com
 315,gulftalent,https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330,Data Scientist | Job,Data Scientist,,Dhahran,Saudi Arabia,,,,2026-12-03T18:18:42+00:00,,,,,,,gulftalent.com
+327,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/,Data Scientist (Saudi Arabia),Data Scientist,Eram Engineering,,Saudi Arabia,,,,2026-12-04T00:17:16+00:00,,,,,,,bayt.com
 448,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/,Data Scientist في شركة Squadio,Data Scientist,,,Saudi Arabia,,,,2026-12-06T18:16:45+00:00,,,,,,,bayt.com
 449,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/specialist-data-analyst-75403413/,"SPECIALIST, DATA ANALYST في شركة alfanar Group",Data Analyst,,,Saudi Arabia,,,,2026-12-06T18:16:45+00:00,,,,,,,bayt.com
 461,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-75561980/,Data Analyst في شركة Almarai,Data Analyst,,,Saudi Arabia,,,,2026-12-07T00:19:27+00:00,,,,,,,bayt.com

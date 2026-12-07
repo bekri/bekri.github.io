@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T00:22:44Z",
- "count": 227,
+ "updated_at": "2026-12-07T06:22:08Z",
+ "count": 229,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -351,6 +351,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 462,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/en/companies/apiday/jobs/esg-data-analyst-intern_paris_APIDA_4yV88Nl",
+   "role": "ESG Data Analyst Intern - APIDAY - Internship",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": "1+",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T06:11:00+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 137,
@@ -815,7 +836,6 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "Python",
     "Machine Learning",
     "Statistics"
    ],
@@ -1317,6 +1337,29 @@
    ],
    "posted_at": "2026-11-09",
    "fetched_at": "2026-12-06T18:09:12+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
+  },
+  {
+   "id": 464,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/78754193.html",
+   "role": "Data Scientist IA - Développeur Machine Learning  LCL",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T06:11:00+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -2399,8 +2442,8 @@
   {
    "id": 47,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/wigroup/jobs/data-scientist-ai-engineer_paris",
-   "role": "Data Scientist / AI Engineer - Wivoo, a Wavestone company - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/wigroup/jobs/data-scientist-ai-engineer_paris",
+   "role": "Data Scientist / AI Engineer - Wivoo, a Wavestone company - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -4143,7 +4186,7 @@
    "id": 357,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/81612572.html",
-   "role": "Consultant Data Analyst  Niji",
+   "role": "Offre Emploi CDI Consultant Data Analyst Niji Issy ...",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": null,
@@ -4822,7 +4865,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": null,
+   "posted_at": "2026-12-01",
    "fetched_at": "2026-12-07T00:11:23+00:00",
    "employment_type": null,
    "work_mode": null,

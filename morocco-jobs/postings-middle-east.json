@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T00:22:44Z",
- "count": 106,
+ "updated_at": "2026-12-07T06:22:08Z",
+ "count": 109,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -75,6 +75,31 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 327,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
+   "role": "Data Scientist (Saudi Arabia)",
+   "role_family": "Data Scientist",
+   "company_name": "Eram Engineering",
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "5+",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T00:17:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 330,
@@ -640,6 +665,52 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "neuralroles.com"
+  },
+  {
+   "id": 467,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-3950986576911566139",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Deeplight",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-07T06:15:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "neuralroles.com"
+  },
+  {
+   "id": 468,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/3563934807979207420",
+   "role": "Sr. Data Scientist (AI & ML)",
+   "role_family": "Data Scientist",
+   "company_name": "Delivery Hero (talabat)",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-11-06",
+   "fetched_at": "2026-12-07T06:15:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "jobsbylevel.com"
   },
   {
    "id": 113,
@@ -1347,7 +1418,7 @@
    "url": "https://ae.jooble.org/desc/4412239242889098807",
    "role": "Data Scientist",
    "role_family": "Data Scientist",
-   "company_name": "DeepLight",
+   "company_name": "Deeplight",
    "city": "Dubai",
    "country": "United Arab Emirates",
    "experience": null,
@@ -1466,27 +1537,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "epam.com"
-  },
-  {
-   "id": 266,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/4071926405912995768",
-   "role": "Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": "DeepLight",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-06",
-   "fetched_at": "2026-12-03T06:17:26+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "borderlessdevs.com"
   },
   {
    "id": 108,
@@ -1613,6 +1663,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "jobsbylevel.com"
+  },
+  {
+   "id": 471,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/8915351891502903717",
+   "role": "Data Analyst level III",
+   "role_family": "Data Analyst",
+   "company_name": "Pipecare Group",
+   "city": "Dammam",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-06",
+   "fetched_at": "2026-12-07T06:18:39+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "jazzhr.com"
   },
   {
    "id": 92,
@@ -1891,7 +1962,7 @@
    "id": 400,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-jobs-in-abu-dhabi-uae-in-al-futtaim-private-company-3-to-5-years-n-cd-120015-jid-031226000017",
-   "role": "Data Analyst | Al-Futtaim Automotive | Abu Dhabi jobs in Al ...",
+   "role": "Data Analyst | Al-Futtaim Automotive | Abu Dhabi jobs in ...",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": null,
@@ -2224,27 +2295,6 @@
    "origin_site": "gulftalent.com"
   },
   {
-   "id": 327,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
-   "role": "Data Scientist (Saudi Arabia)",
-   "role_family": "Data Scientist",
-   "company_name": "Eram Engineering",
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-04T00:17:16+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 448,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/",
@@ -2306,6 +2356,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 472,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-664049",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T06:19:01+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   }
  ]
 }

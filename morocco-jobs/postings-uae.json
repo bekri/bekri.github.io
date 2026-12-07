@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T12:20:23Z",
- "count": 67,
+ "updated_at": "2026-12-07T00:22:44Z",
+ "count": 68,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1454,6 +1454,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 460,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/uae/jobs/ai-data-analyst-predictive-intelligence-agentic-systems-75425337/",
+   "role": "AI Data Analyst (Predictive Intelligence & Agentic Systems)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T00:15:55+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   }
  ]
 }

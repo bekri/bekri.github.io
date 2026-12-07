@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T12:21:39Z",
- "count": 46,
+ "updated_at": "2026-12-07T18:20:48Z",
+ "count": 47,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -200,31 +200,25 @@
    "origin_site": "bayt.com"
   },
   {
-   "id": 113,
-   "source": "jooble",
-   "url": "https://sa.jooble.org/desc/-5961582738553504157",
+   "id": 508,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-iii-75573364/",
    "role": "Data Scientist III",
    "role_family": "Data Scientist",
-   "company_name": "Mozn",
+   "company_name": "MOZN",
    "city": "Riyadh",
    "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python",
-    "Spark",
-    "Machine Learning",
-    "Statistics"
-   ],
-   "posted_at": "2026-11-26",
-   "fetched_at": "2026-12-01T21:45:46+00:00",
+   "experience": "3-5",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T18:17:47+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "neuralroles.com"
+   "origin_site": "bayt.com"
   },
   {
    "id": 115,
@@ -425,6 +419,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "tivrin.com"
+  },
+  {
+   "id": 507,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/8298095777549690161",
+   "role": "Data Scientist - Grid Analytics",
+   "role_family": "Data Scientist",
+   "company_name": "INTECH Process Automation",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "ETL"
+   ],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-07T18:17:25+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "comeet.co"
   },
   {
    "id": 126,

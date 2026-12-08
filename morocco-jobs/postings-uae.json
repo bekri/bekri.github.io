@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T18:20:48Z",
- "count": 73,
+ "updated_at": "2026-12-08T00:21:52Z",
+ "count": 74,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1586,6 +1586,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 513,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4499230114/",
+   "role": "Data Scientist في Involved Solutions",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-08T00:15:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

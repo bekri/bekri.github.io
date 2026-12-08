@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T18:20:48Z",
- "count": 235,
+ "updated_at": "2026-12-08T00:21:52Z",
+ "count": 236,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -581,29 +581,6 @@
    "origin_site": "neuralroles.com"
   },
   {
-   "id": 37,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/bred-banque-populaire/jobs/data-analyst-facturation-h-f_paris-12e-arrondissement",
-   "role": "Data Analyst Facturation -  - BRED Banque Populaire - CDI",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL"
-   ],
-   "posted_at": "2026-11-16",
-   "fetched_at": "2026-12-01T21:26:14+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
-  },
-  {
    "id": 51,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4494556226/",
@@ -699,6 +676,29 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 175,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4484631586/",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "INTERPOL",
+   "city": "Lyon",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-11-10",
+   "fetched_at": "2026-12-02T12:56:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
    "id": 179,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4493277446/",
@@ -736,6 +736,29 @@
     "Machine Learning"
    ],
    "posted_at": "2026-11-20",
+   "fetched_at": "2026-12-02T12:56:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 190,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4495520515/",
+   "role": "Stage Data Scientist – Score d'appétence commerciale et outils d'assistant à la vente",
+   "role_family": "Data Scientist",
+   "company_name": "Credit Agricole Leasing & Factoring",
+   "city": "Île-de-France",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-11-16",
    "fetched_at": "2026-12-02T12:56:09+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -899,6 +922,8 @@
    "country": "France",
    "experience": null,
    "skills": [
+    "Python",
+    "Machine Learning",
     "Statistics"
    ],
    "posted_at": "2026-11-16",
@@ -1129,8 +1154,8 @@
   {
    "id": 344,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
-   "role": "Data Analyst Senior – Power BI / SQL - () - Open - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
+   "role": "Data Analyst Senior – Power BI / SQL - () - Open - CDI",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Villeurbanne",
@@ -2288,6 +2313,27 @@
    "origin_site": "welcometothejungle.com"
   },
   {
+   "id": 37,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/bred-banque-populaire/jobs/data-analyst-facturation-h-f_paris-12e-arrondissement",
+   "role": "Data Analyst Facturation -  - BRED Banque Populaire - CDI",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-16",
+   "fetched_at": "2026-12-01T21:26:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
+  },
+  {
    "id": 38,
    "source": "welcometothejungle",
    "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/data-analyst-experimente-h-f_lyon",
@@ -2332,8 +2378,8 @@
   {
    "id": 40,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/nexton-consulting/jobs/data-analyst-h-f_lille_NEXTO_eWJLPqK",
-   "role": "Data Analyst  - NEXTON - CDI",
+   "url": "https://www.welcometothejungle.com/en/companies/nexton-consulting/jobs/data-analyst-h-f_lille_NEXTO_eWJLPqK",
+   "role": "Data Analyst  - NEXTON - Permanent",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Lille",
@@ -2374,8 +2420,8 @@
   {
    "id": 42,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/mistral-ai/jobs/data-scientist_paris_MA_wZLPoxR",
-   "role": "Data Scientist - Mistral Ai - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/mistral-ai/jobs/data-scientist_paris_MA_wZLPoxR",
+   "role": "Data Scientist - Mistral Ai - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -2897,27 +2943,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 175,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4484631586/",
-   "role": "Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": "INTERPOL",
-   "city": "Lyon",
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-10",
-   "fetched_at": "2026-12-02T12:56:09+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
-  },
-  {
    "id": 176,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4460287472/",
@@ -3075,7 +3100,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-11-30",
+   "posted_at": "2026-12-01",
    "fetched_at": "2026-12-02T12:56:09+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3139,27 +3164,6 @@
    "experience": null,
    "skills": [],
    "posted_at": "2026-11-05",
-   "fetched_at": "2026-12-02T12:56:09+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
-  },
-  {
-   "id": 190,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4495520515/",
-   "role": "Stage Data Scientist – Score d'appétence commerciale et outils d'assistant à la vente",
-   "role_family": "Data Scientist",
-   "company_name": "Credit Agricole Leasing & Factoring",
-   "city": "Île-de-France",
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-16",
    "fetched_at": "2026-12-02T12:56:09+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -4096,8 +4100,8 @@
   {
    "id": 348,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/step-consulting/jobs/data-scientist_grenoble",
-   "role": "Data Scientist - Ingénieur IA / Agentic - STEP Consulting - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/step-consulting/jobs/data-scientist_grenoble",
+   "role": "Data Scientist - Ingénieur IA / Agentic - STEP Consulting - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Grenoble",
@@ -5058,6 +5062,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
+  },
+  {
+   "id": 509,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498285174/",
+   "role": "Data Scientist (Masters)",
+   "role_family": "Data Scientist",
+   "company_name": "Alignerr",
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-08T00:11:35+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

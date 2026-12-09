@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T12:20:05Z",
- "count": 162,
+ "updated_at": "2026-12-09T18:20:48Z",
+ "count": 163,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1136,6 +1136,27 @@
    "skills": [],
    "posted_at": "2026-09-11",
    "fetched_at": "2026-11-30T01:43:15+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 5675,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4351264149",
+   "role": "Stagiaire Data Analyst / Reporting E-commerce (x1)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-09T18:02:32+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

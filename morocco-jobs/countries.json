@@ -3,14 +3,14 @@
  "countries": [
   {
    "name": "Morocco",
-   "postings": 162,
-   "records": 212,
+   "postings": 163,
+   "records": 213,
    "held_for_review": 0,
    "too_old": 0,
-   "with_url": 162,
+   "with_url": 163,
    "roles": {
     "Data Scientist": 66,
-    "Data Analyst": 96
+    "Data Analyst": 97
    },
    "cities": [
     [
@@ -49,7 +49,7 @@
    "sources": {
     "rekrute": 44,
     "emploi.ma": 29,
-    "linkedin": 53,
+    "linkedin": 54,
     "indeed": 25,
     "jooble": 11
    },
@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 266,
-   "records": 277,
+   "postings": 270,
+   "records": 281,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 266,
+   "with_url": 270,
    "roles": {
-    "Data Scientist": 122,
-    "Data Analyst": 144
+    "Data Scientist": 125,
+    "Data Analyst": 145
    },
    "cities": [
     [
      "Paris",
-     99
+     102
     ],
     [
      "Lille",
@@ -127,12 +127,12 @@
    ],
    "sources": {
     "indeed": 10,
-    "welcometothejungle": 62,
+    "welcometothejungle": 63,
     "apec": 40,
-    "linkedin": 69,
+    "linkedin": 70,
     "hellowork": 37,
-    "jooble": 43,
-    "francetravail": 5
+    "jooble": 44,
+    "francetravail": 6
    },
    "with_skills": 55,
    "skills": {
@@ -163,14 +163,14 @@
   },
   {
    "name": "United Arab Emirates",
-   "postings": 83,
-   "records": 95,
+   "postings": 85,
+   "records": 97,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 83,
+   "with_url": 85,
    "roles": {
-    "Data Scientist": 38,
-    "Data Analyst": 45
+    "Data Scientist": 39,
+    "Data Analyst": 46
    },
    "cities": [
     [
@@ -193,8 +193,8 @@
    "sources": {
     "linkedin": 9,
     "naukrigulf": 11,
-    "bayt": 9,
-    "jooble": 41,
+    "bayt": 10,
+    "jooble": 42,
     "gulftalent": 2,
     "indeed": 11
    },
@@ -227,19 +227,19 @@
   },
   {
    "name": "Saudi Arabia",
-   "postings": 53,
-   "records": 65,
+   "postings": 55,
+   "records": 67,
    "held_for_review": 1,
    "too_old": 0,
-   "with_url": 53,
+   "with_url": 55,
    "roles": {
-    "Data Scientist": 25,
-    "Data Analyst": 28
+    "Data Scientist": 26,
+    "Data Analyst": 29
    },
    "cities": [
     [
      "Riyadh",
-     25
+     27
     ],
     [
      "Al Khobar",
@@ -263,16 +263,16 @@
     ]
    ],
    "sources": {
-    "naukrigulf": 7,
-    "bayt": 10,
+    "naukrigulf": 8,
     "jooble": 25,
+    "bayt": 11,
     "indeed": 2,
     "linkedin": 7,
     "gulftalent": 2
    },
    "with_skills": 12,
    "skills": {
-    "SQL": 5,
+    "SQL": 6,
     "Power BI": 2,
     "Python": 8,
     "Excel": 1,
@@ -281,8 +281,8 @@
     "R": 0,
     "Spark": 0,
     "Machine Learning": 4,
-    "Statistics": 5,
-    "Pandas": 4,
+    "Statistics": 4,
+    "Pandas": 3,
     "Azure": 0,
     "AWS": 0,
     "ETL": 2,

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T12:20:05Z",
- "count": 53,
+ "updated_at": "2026-12-09T18:20:48Z",
+ "count": 55,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -28,31 +28,6 @@
    "origin_site": "naukrigulf.com"
   },
   {
-   "id": 327,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
-   "role": "Data Scientist (Saudi Arabia)",
-   "role_family": "Data Scientist",
-   "company_name": "Eram Engineering",
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": "5+",
-   "skills": [
-    "Python",
-    "Statistics",
-    "Pandas"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-04T00:17:16+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 330,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/data-scientist-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-eram-talent-5-to-10-years-n-cd-50000294-jid-031226500020",
@@ -69,6 +44,30 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-04T00:17:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 596,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-riyadh-saudi-arabia-in-lean-technologies-5-to-10-years-n-cd-10008942-jid-201126501093",
+   "role": "Senior Data Scientist Lean Technologies - Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": "5-10",
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-09T18:17:53+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -1015,6 +1014,27 @@
    "origin_site": "gulftalent.com"
   },
   {
+   "id": 327,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/",
+   "role": "Data Scientist (Saudi Arabia)",
+   "role_family": "Data Scientist",
+   "company_name": "Eram Engineering",
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-04T00:17:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 448,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/",
@@ -1160,6 +1180,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 595,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-75597042/",
+   "role": "Data Analyst في شركة Delivery Hero SE - الرياض - بيت.كوم",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-09T18:17:53+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   }
  ]
 }

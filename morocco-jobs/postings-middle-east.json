@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T00:21:30Z",
- "count": 132,
+ "updated_at": "2026-12-09T06:20:20Z",
+ "count": 133,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -51,29 +51,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 423,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4489793986/",
-   "role": "Data Scientist في صندوق النقد العربي",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": "5+",
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-06T00:14:24+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
   },
   {
    "id": 486,
@@ -185,6 +162,27 @@
    "skills": [],
    "posted_at": "2026-11-16",
    "fetched_at": "2026-12-01T21:32:05+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulfcareerhunt.com"
+  },
+  {
+   "id": 567,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/6611956962557073218",
+   "role": "[Hiring] AI / ML Engineer, Data Engineer, Data Scientist & Data Analyst Dubai UAE",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": "2-5",
+   "skills": [],
+   "posted_at": "2026-12-08",
+   "fetched_at": "2026-12-09T06:13:23+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -2370,6 +2368,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 423,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4489793986/",
+   "role": "Data Scientist في صندوق النقد العربي",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-06T00:14:24+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
    "id": 425,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/mis-data-analyst-jobs-in-dubai-uae-in-ejadah-asset-management-group-1-to-6-years-n-cd-20010005-jid-231126500610",
@@ -2456,10 +2475,10 @@
   {
    "id": 552,
    "source": "bayt",
-   "url": "https://www.bayt.com/ar/uae/jobs/junior-data-scientist-75593410/",
+   "url": "https://www.bayt.com/en/uae/jobs/junior-data-scientist-75593410/",
    "role": "Junior Data Scientist",
    "role_family": "Data Scientist",
-   "company_name": null,
+   "company_name": "Abu Dhabi Islamic Bank",
    "city": "Abu Dhabi",
    "country": "United Arab Emirates",
    "experience": null,

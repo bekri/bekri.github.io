@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T06:20:20Z",
- "count": 81,
+ "updated_at": "2026-12-09T12:20:05Z",
+ "count": 83,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -557,6 +557,30 @@
    "origin_site": "jobsbylevel.com"
   },
   {
+   "id": 582,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/3956949690845967590",
+   "role": "Databricks Data Analyst - AI/BI & FinOps",
+   "role_family": "Data Analyst",
+   "company_name": "Etihad Airways",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Azure",
+    "Databricks"
+   ],
+   "posted_at": "2026-12-09",
+   "fetched_at": "2026-12-09T12:13:19+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "jobsbylevel.com"
+  },
+  {
    "id": 290,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/databricks-data-analyst-ai-bi-finops-654712",
@@ -1073,7 +1097,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-08",
+   "posted_at": "2026-12-09",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1292,6 +1316,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "oracle.com"
+  },
+  {
+   "id": 580,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/5968283647376865003",
+   "role": "Data Analyst - Intern",
+   "role_family": "Data Analyst",
+   "company_name": "dubizzle Group (Bayut & dubizzle)",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-10",
+   "fetched_at": "2026-12-09T12:13:19+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
   },
   {
    "id": 92,

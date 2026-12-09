@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T00:21:30Z",
- "count": 52,
+ "updated_at": "2026-12-09T12:20:05Z",
+ "count": 53,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -244,6 +244,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 585,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-analyst-jobs-in-riyadh-saudi-arabia-in-hungerstation-2-to-4-years-n-cd-10050787-jid-081226500215",
+   "role": "Data Analyst jobs in HungerStation in Riyadh",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": "2-4",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-09T12:17:12+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 115,

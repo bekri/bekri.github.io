@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T18:22:23Z",
- "count": 79,
+ "updated_at": "2026-12-09T00:21:30Z",
+ "count": 80,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1714,6 +1714,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 561,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497476778/",
+   "role": "Data Analyst في Sukoon Insurance",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-09T00:15:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

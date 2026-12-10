@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T06:24:15Z",
- "count": 276,
+ "updated_at": "2026-12-10T12:19:37Z",
+ "count": 277,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -327,7 +327,7 @@
    "country": "France",
    "experience": "5",
    "skills": [],
-   "posted_at": "2026-12-08",
+   "posted_at": "2026-12-07",
    "fetched_at": "2026-12-03T06:13:40+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -420,27 +420,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 346,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/groupe-clarins/jobs/cdi-data-analyst-crm-h-f-x_paris_GC_d4zNPok",
-   "role": "Data Analyst CRM  - Groupe Clarins - CDI",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": "5",
-   "skills": [],
-   "posted_at": "2026-11-24",
-   "fetched_at": "2026-12-04T12:10:13+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 353,
@@ -1061,31 +1040,6 @@
    "origin_site": "apec.fr"
   },
   {
-   "id": 238,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179816666W",
-   "role": "Data Analyst / Data Scientist  Guyancourt - 78",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "Python",
-    "Machine Learning",
-    "Statistics"
-   ],
-   "posted_at": "2026-11-16",
-   "fetched_at": "2026-12-03T00:13:40+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 264,
    "source": "francetravail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QFRQ",
@@ -1303,8 +1257,8 @@
   {
    "id": 344,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
-   "role": "Data Analyst Senior – Power BI / SQL - () - Open - CDI",
+   "url": "https://www.welcometothejungle.com/en/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
+   "role": "Data Analyst Senior – Power BI / SQL - () - Open - Permanent",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Villeurbanne",
@@ -1315,6 +1269,30 @@
     "Power BI"
    ],
    "posted_at": "2026-11-17",
+   "fetched_at": "2026-12-04T12:10:13+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
+  },
+  {
+   "id": 346,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/en/companies/groupe-clarins/jobs/cdi-data-analyst-crm-h-f-x_paris_GC_d4zNPok",
+   "role": "CDI - Data Analyst CRM  - Groupe Clarins - Permanent",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Statistics"
+   ],
+   "posted_at": "2026-11-24",
    "fetched_at": "2026-12-04T12:10:13+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1592,7 +1570,6 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "Machine Learning",
     "Statistics"
    ],
    "posted_at": "2026-12-01",
@@ -2411,7 +2388,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-09",
+   "posted_at": "2026-12-10",
    "fetched_at": "2026-12-02T12:55:46+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -3955,6 +3932,27 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 238,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179816666W",
+   "role": "Data Analyst / Data Scientist  Guyancourt - 78",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-16",
+   "fetched_at": "2026-12-03T00:13:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 240,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86004879.html",
@@ -4524,8 +4522,8 @@
   {
    "id": 348,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/step-consulting/jobs/data-scientist_grenoble",
-   "role": "Data Scientist - Ingénieur IA / Agentic - STEP Consulting - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/step-consulting/jobs/data-scientist_grenoble",
+   "role": "Data Scientist - Ingénieur IA / Agentic - STEP Consulting - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Grenoble",
@@ -5948,6 +5946,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
+  },
+  {
+   "id": 629,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179960211W",
+   "role": "Data Analyst Business Intelligence CDD  Nantes - 44",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T12:09:13+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   }
  ]
 }

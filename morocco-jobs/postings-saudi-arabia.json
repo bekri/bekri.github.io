@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:24:15Z",
+ "updated_at": "2026-12-10T12:19:37Z",
  "count": 58,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
@@ -69,30 +69,6 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-04T00:17:16+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 596,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-riyadh-saudi-arabia-in-lean-technologies-5-to-10-years-n-cd-10008942-jid-201126501093",
-   "role": "Senior Data Scientist Lean Technologies - Jobs",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": "5-10",
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-09T18:17:53+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -1226,6 +1202,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 596,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-riyadh-saudi-arabia-in-lean-technologies-5-to-10-years-n-cd-10008942-jid-201126501093",
+   "role": "Senior Data Scientist Lean Technologies - Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-09T18:17:53+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 621,

@@ -35,18 +35,18 @@ Morocco,city,Agadir,3
 Morocco,city,Tanger,3
 Morocco,city,Salé,2
 Morocco,city,El Jadida,1
-France,total,all,276
+France,total,all,277
 France,roles,Data Scientist,129
-France,roles,Data Analyst,147
-France,skills,SQL,19
+France,roles,Data Analyst,148
+France,skills,SQL,20
 France,skills,Power BI,15
-France,skills,Python,18
+France,skills,Python,17
 France,skills,Excel,0
 France,skills,DAX,1
 France,skills,Tableau,1
 France,skills,R,1
 France,skills,Spark,1
-France,skills,Machine Learning,18
+France,skills,Machine Learning,16
 France,skills,Statistics,8
 France,skills,Pandas,2
 France,skills,Azure,2
@@ -56,11 +56,11 @@ France,skills,Looker,0
 France,skills,SAS,1
 France,experience,0-1,2
 France,experience,2-3,11
-France,experience,4-5,15
+France,experience,4-5,14
 France,experience,6+,0
 France,sources,indeed,10
 France,sources,welcometothejungle,63
-France,sources,apec,40
+France,sources,apec,41
 France,sources,linkedin,72
 France,sources,hellowork,42
 France,sources,jooble,43
@@ -109,9 +109,9 @@ United Arab Emirates,city,Sharjah,1
 Saudi Arabia,total,all,58
 Saudi Arabia,roles,Data Scientist,27
 Saudi Arabia,roles,Data Analyst,31
-Saudi Arabia,skills,SQL,6
+Saudi Arabia,skills,SQL,5
 Saudi Arabia,skills,Power BI,2
-Saudi Arabia,skills,Python,9
+Saudi Arabia,skills,Python,8
 Saudi Arabia,skills,Excel,1
 Saudi Arabia,skills,DAX,0
 Saudi Arabia,skills,Tableau,2
@@ -127,7 +127,7 @@ Saudi Arabia,skills,Looker,0
 Saudi Arabia,skills,SAS,0
 Saudi Arabia,experience,0-1,1
 Saudi Arabia,experience,2-3,5
-Saudi Arabia,experience,4-5,4
+Saudi Arabia,experience,4-5,3
 Saudi Arabia,experience,6+,3
 Saudi Arabia,sources,naukrigulf,8
 Saudi Arabia,sources,bayt,12

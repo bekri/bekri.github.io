@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T12:19:37Z",
- "count": 277,
+ "updated_at": "2026-12-10T18:23:36Z",
+ "count": 279,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -723,7 +723,7 @@
     "Power BI",
     "Python"
    ],
-   "posted_at": "2026-12-08",
+   "posted_at": "2026-12-09",
    "fetched_at": "2026-12-03T18:10:49+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -1040,6 +1040,31 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 238,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179816666W",
+   "role": "Data Analyst / Data Scientist  Guyancourt - 78",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics"
+   ],
+   "posted_at": "2026-11-16",
+   "fetched_at": "2026-12-03T00:13:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 264,
    "source": "francetravail",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QFRQ",
@@ -1257,8 +1282,8 @@
   {
    "id": 344,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
-   "role": "Data Analyst Senior – Power BI / SQL - () - Open - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/open/jobs/data-analyst-senior-power-bi-sql-h-f_villeurbanne",
+   "role": "Data Analyst Senior – Power BI / SQL - () - Open - CDI",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Villeurbanne",
@@ -1467,29 +1492,6 @@
    "origin_site": "welcometothejungle.com"
   },
   {
-   "id": 426,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4491148375/",
-   "role": "Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "SCC France",
-   "city": "Nanterre",
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "Power BI"
-   ],
-   "posted_at": "2026-11-17",
-   "fetched_at": "2026-12-06T06:11:30+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
-  },
-  {
    "id": 428,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4498873670/",
@@ -1570,6 +1572,7 @@
    "country": "France",
    "experience": null,
    "skills": [
+    "Machine Learning",
     "Statistics"
    ],
    "posted_at": "2026-12-01",
@@ -3932,27 +3935,6 @@
    "origin_site": "apec.fr"
   },
   {
-   "id": 238,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179816666W",
-   "role": "Data Analyst / Data Scientist  Guyancourt - 78",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-16",
-   "fetched_at": "2026-12-03T00:13:40+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 240,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86004879.html",
@@ -4249,8 +4231,8 @@
   {
    "id": 303,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/volta-medical/jobs/lead-data-scientist-h-f_marseille",
-   "role": "Lead Data Scientist  - Volta Medical - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/volta-medical/jobs/lead-data-scientist-h-f_marseille",
+   "role": "Lead Data Scientist  - Volta Medical - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Marseille",
@@ -4606,8 +4588,8 @@
   {
    "id": 352,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/ratp-digital-innovation/jobs/lead-data-scientist-h-f_paris_RDI_RzoPGNe",
-   "role": "Lead Data Scientist () - RATP Digital & Innovation - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/ratp-digital-innovation/jobs/lead-data-scientist-h-f_paris_RDI_RzoPGNe",
+   "role": "Lead Data Scientist () - RATP Digital & Innovation - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -5190,6 +5172,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 426,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4491148375/",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "SCC France",
+   "city": "Nanterre",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-17",
+   "fetched_at": "2026-12-06T06:11:30+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 429,
@@ -5967,6 +5970,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 639,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494491899/",
+   "role": "Business Data Analyst ()",
+   "role_family": "Data Analyst",
+   "company_name": "Lokad",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-27",
+   "fetched_at": "2026-12-10T18:12:53+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 642,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85540860.html",
+   "role": "Offre Emploi CDI Data Analyst Paris 8e (75)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T18:12:53+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T00:20:57Z",
- "count": 57,
+ "updated_at": "2026-12-10T06:24:15Z",
+ "count": 58,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -894,8 +894,8 @@
   {
    "id": 250,
    "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/sap-data-analyst-8-month-cloud-project-75425508/",
-   "role": "SAP Data Analyst - 8-Month Cloud Project",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/sap-data-analyst-8-month-cloud-project-75425508/",
+   "role": "SAP Data Analyst - 8-Month Cloud Project في شركة Müller ...",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": null,
@@ -1247,6 +1247,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 628,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4493613582/",
+   "role": "Data Analyst في شركة المراعي",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T06:21:15+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T00:20:57Z",
- "count": 86,
+ "updated_at": "2026-12-10T06:24:15Z",
+ "count": 87,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -627,6 +627,29 @@
    "origin_site": "naukrigulf.com"
   },
   {
+   "id": 627,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/databricks-data-analyst-ai-bi-finops-664674",
+   "role": "Databricks Data Analyst – AI/BI & FinOps | Job",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Databricks"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T06:17:54+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 96,
    "source": "indeed",
    "url": "https://ae.indeed.com/viewjob?jk=c410bd42055f5671",
@@ -1120,7 +1143,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-09",
+   "posted_at": "2026-12-10",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,

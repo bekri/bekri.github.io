@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T00:20:57Z",
- "count": 143,
+ "updated_at": "2026-12-10T06:24:15Z",
+ "count": 145,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1137,6 +1137,29 @@
    "origin_site": "naukrigulf.com"
   },
   {
+   "id": 627,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/databricks-data-analyst-ai-bi-finops-664674",
+   "role": "Databricks Data Analyst – AI/BI & FinOps | Job",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Databricks"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T06:17:54+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 96,
    "source": "indeed",
    "url": "https://ae.indeed.com/viewjob?jk=c410bd42055f5671",
@@ -1672,7 +1695,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-09",
+   "posted_at": "2026-12-10",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -2756,8 +2779,8 @@
   {
    "id": 250,
    "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/sap-data-analyst-8-month-cloud-project-75425508/",
-   "role": "SAP Data Analyst - 8-Month Cloud Project",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/sap-data-analyst-8-month-cloud-project-75425508/",
+   "role": "SAP Data Analyst - 8-Month Cloud Project في شركة Müller ...",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": null,
@@ -3109,6 +3132,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 628,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4493613582/",
+   "role": "Data Analyst في شركة المراعي",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T06:21:15+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

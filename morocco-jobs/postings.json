@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T06:24:15Z",
- "count": 164,
+ "updated_at": "2026-12-11T00:20:04Z",
+ "count": 163,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1122,27 +1122,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "myworkdayjobs.com"
-  },
-  {
-   "id": 27,
-   "source": "emploi.ma",
-   "url": "https://www.emploi.ma/offre-emploi-maroc/data-analyst-mohammedia-9479128",
-   "role": "Data Analyst - Mohammedia",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Mohammedia",
-   "country": "Morocco",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-09-11",
-   "fetched_at": "2026-11-30T01:43:15+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": null
   },
   {
    "id": 6064,

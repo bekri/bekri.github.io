@@ -1,6 +1,9 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
 253,naukrigulf,https://www.naukrigulf.com/senior-data-scientist-jobs-in-yanbu-saudi-arabia-in-databorn-fz-llc-3-to-8-years-n-cd-275728-jid-061126000133,Senior Data Scientist Databorn FZ-LLC - Jobs in Yanbu,Data Scientist,,,Saudi Arabia,3-8,"SQL, Python",,2026-12-03T00:20:58+00:00,,,,,,,naukrigulf.com
+327,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/,Data Scientist (Saudi Arabia),Data Scientist,Eram Engineering,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,bayt.com
 330,naukrigulf,https://www.naukrigulf.com/data-scientist-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-eram-talent-5-to-10-years-n-cd-50000294-jid-031226500020,Data Scientist Client of Eram Talent - Jobs,Data Scientist,,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,naukrigulf.com
+508,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-iii-75573364/,Data Scientist III,Data Scientist,MOZN,Riyadh,Saudi Arabia,3-5,SQL,,2026-12-07T18:17:47+00:00,,,,,,,bayt.com
+596,naukrigulf,https://www.naukrigulf.com/senior-data-scientist-jobs-in-riyadh-saudi-arabia-in-lean-technologies-5-to-10-years-n-cd-10008942-jid-201126501093,Senior Data Scientist Lean Technologies - Jobs,Data Scientist,,Riyadh,Saudi Arabia,5-10,"SQL, Python",,2026-12-09T18:17:53+00:00,,,,,,,naukrigulf.com
 107,jooble,https://sa.jooble.org/desc/-2328497520578757352,Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-14,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
 110,jooble,https://sa.jooble.org/desc/5506423967716483302,Business Data Analyst,Data Analyst,Devoteam,Riyadh,Saudi Arabia,30,,2026-11-04,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
 119,jooble,https://sa.jooble.org/desc/-2083159671074432558,Senior Data Scientist,Data Scientist,Devoteam,Riyadh,Saudi Arabia,25,,2026-11-02,2026-12-01T21:45:46+00:00,,,,,,,joinrs.com
@@ -8,7 +11,6 @@
 252,naukrigulf,https://www.naukrigulf.com/master-data-analyst-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-confidential-3-to-8-years-n-jid-251126000327,Master Data Analyst Confidential Company,Data Analyst,,,Saudi Arabia,3-8,,,2026-12-03T00:20:58+00:00,,,,,,,naukrigulf.com
 275,naukrigulf,https://www.naukrigulf.com/healthcare-medical-data-analyst-jobs-in-riyadh-saudi-arabia-in-anyworks-in-0-to-5-years-n-cd-20010126-jid-301126500106,Healthcare / Medical Data Analyst Anyworks In,Data Analyst,,,Saudi Arabia,0-5,,,2026-12-03T06:21:08+00:00,,,,,,,naukrigulf.com
 447,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-75556088/,Data Scientist,Data Scientist,Squadio,Riyadh,Saudi Arabia,3+,,,2026-12-06T18:16:45+00:00,,,,,,,bayt.com
-508,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-iii-75573364/,Data Scientist III,Data Scientist,MOZN,Riyadh,Saudi Arabia,3-5,,,2026-12-07T18:17:47+00:00,,,,,,,bayt.com
 585,naukrigulf,https://www.naukrigulf.com/data-analyst-jobs-in-riyadh-saudi-arabia-in-hungerstation-2-to-4-years-n-cd-10050787-jid-081226500215,Data Analyst jobs in HungerStation in Riyadh,Data Analyst,,Riyadh,Saudi Arabia,2-4,,,2026-12-09T12:17:12+00:00,,,,,,,naukrigulf.com
 647,naukrigulf,https://www.naukrigulf.com/data-analyst-jobs-in-riyadh-saudi-arabia-in-hungerstation-2-to-6-years-n-cd-10005727-jid-091226500619,Data Analyst jobs in HungerStation in Riyadh,Data Analyst,,Riyadh,Saudi Arabia,2-6,,,2026-12-10T18:20:40+00:00,,,,,,,naukrigulf.com
 115,jooble,https://sa.jooble.org/desc/-4451771241365483757,Senior Data Scientist,Data Scientist,TAWANTECH,Riyadh,Saudi Arabia,,"Machine Learning, Statistics",2026-11-28,2026-12-01T21:45:46+00:00,,,,,,,neuralroles.com
@@ -20,6 +22,7 @@
 494,jooble,https://sa.jooble.org/desc/-1995994083931709058,Data Scientist - Grid Analytics,Data Scientist,INTECH Process Automation,Al Khobar,Saudi Arabia,,ETL,2026-12-07,2026-12-07T12:18:06+00:00,,,,,,,comeet.co
 495,jooble,https://sa.jooble.org/desc/-612495956744182964,Data Scientist (Saudi Arabia),Data Scientist,Eram Talent,Dhahran,Saudi Arabia,,"SQL, Power BI, Python, Tableau, Machine Learning, Statistics, Pandas",2026-12-03,2026-12-07T12:18:06+00:00,,,,,,,tivrin.com
 507,jooble,https://sa.jooble.org/desc/8298095777549690161,Data Scientist - Grid Analytics,Data Scientist,INTECH Process Automation,Riyadh,Saudi Arabia,,ETL,2026-12-07,2026-12-07T18:17:25+00:00,,,,,,,comeet.co
+653,bayt,https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/,Senior Data Scientist,Data Scientist,Integrated Solutions Tawantech,,Saudi Arabia,,Statistics,,2026-12-11T00:17:17+00:00,,,,,,,bayt.com
 126,indeed,https://sa.indeed.com/viewjob?jk=3f9c974cf58c179d,Senior O&G Data Analyst – AI Solutions,Data Analyst,INTELIE,Dammam,Saudi Arabia,,,2026-11-27,2026-12-01T21:46:28+00:00,"Full-time, Contract",,,,,,sa.indeed.com
 129,indeed,https://sa.indeed.com/viewjob?jk=ad02690cdf92ce8c,Downstream Data Scientist,Data Scientist,Aramco,,Saudi Arabia,,,2026-09-26,2026-12-01T21:46:28+00:00,,,,,,,sa.indeed.com
 108,jooble,https://sa.jooble.org/desc/-7316048726642476441,Data Analyst,Data Analyst,,Riyadh,Saudi Arabia,,,2026-11-05,2026-12-01T21:45:46+00:00,,,,,,,gulfhirepoint.com
@@ -46,7 +49,6 @@
 293,linkedin,https://www.linkedin.com/jobs/view/4497608966/,Data Analyst في Adecco,Data Analyst,,Riyadh,Saudi Arabia,,,,2026-12-03T12:16:04+00:00,,,,,,,linkedin.com
 313,linkedin,https://www.linkedin.com/jobs/view/4495469493/,Data Analyst في Confidentiel,Data Analyst,,Riyadh,Saudi Arabia,,,,2026-12-03T18:18:42+00:00,,,,,,,linkedin.com
 315,gulftalent,https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330,Data Scientist | Job,Data Scientist,,Dhahran,Saudi Arabia,,,,2026-12-03T18:18:42+00:00,,,,,,,gulftalent.com
-327,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/,Data Scientist (Saudi Arabia),Data Scientist,Eram Engineering,,Saudi Arabia,,,,2026-12-04T00:17:16+00:00,,,,,,,bayt.com
 448,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/,Data Scientist في شركة Squadio,Data Scientist,,,Saudi Arabia,,,,2026-12-06T18:16:45+00:00,,,,,,,bayt.com
 449,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/specialist-data-analyst-75403413/,"SPECIALIST, DATA ANALYST في شركة alfanar Group",Data Analyst,,,Saudi Arabia,,,,2026-12-06T18:16:45+00:00,,,,,,,bayt.com
 461,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-75561980/,Data Analyst في شركة Almarai,Data Analyst,,,Saudi Arabia,,,,2026-12-07T00:19:27+00:00,,,,,,,bayt.com
@@ -55,6 +57,5 @@
 562,linkedin,https://www.linkedin.com/jobs/view/4499810472/,DATA ANALYST في AgileGrid Solutions,Data Analyst,,,Saudi Arabia,,,,2026-12-09T00:18:24+00:00,,,,,,,linkedin.com
 563,naukrigulf,https://www.naukrigulf.com/data-analyst-level-iii-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-pipecare-group-5-to-10-years-n-cd-10008123-jid-071226500935,Data Analyst level III PIPECARE Group,Data Analyst,,,Saudi Arabia,,,,2026-12-09T00:18:24+00:00,,,,,,,naukrigulf.com
 595,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-75597042/,Data Analyst في شركة Delivery Hero SE - الرياض - بيت.كوم,Data Analyst,,Riyadh,Saudi Arabia,,,,2026-12-09T18:17:53+00:00,,,,,,,bayt.com
-596,naukrigulf,https://www.naukrigulf.com/senior-data-scientist-jobs-in-riyadh-saudi-arabia-in-lean-technologies-5-to-10-years-n-cd-10008942-jid-201126501093,Senior Data Scientist Lean Technologies - Jobs,Data Scientist,,Riyadh,Saudi Arabia,,,,2026-12-09T18:17:53+00:00,,,,,,,naukrigulf.com
 621,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-no-experience-required-copy-5517371/,محلل بيانات,Data Analyst,,,Saudi Arabia,,,,2026-12-10T00:17:58+00:00,,,,,,,bayt.com
 628,linkedin,https://www.linkedin.com/jobs/view/4493613582/,Data Analyst في شركة المراعي,Data Analyst,,Riyadh,Saudi Arabia,,,,2026-12-10T06:21:15+00:00,,,,,,,linkedin.com

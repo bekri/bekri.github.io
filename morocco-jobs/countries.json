@@ -3,19 +3,19 @@
  "countries": [
   {
    "name": "Morocco",
-   "postings": 163,
-   "records": 216,
+   "postings": 164,
+   "records": 218,
    "held_for_review": 0,
    "too_old": 0,
-   "with_url": 163,
+   "with_url": 164,
    "roles": {
     "Data Scientist": 67,
-    "Data Analyst": 96
+    "Data Analyst": 97
    },
    "cities": [
     [
      "Casablanca",
-     86
+     87
     ],
     [
      "Rabat",
@@ -47,9 +47,9 @@
     ]
    ],
    "sources": {
-    "rekrute": 45,
+    "rekrute": 47,
     "emploi.ma": 28,
-    "linkedin": 54,
+    "linkedin": 53,
     "indeed": 25,
     "jooble": 11
    },
@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 284,
-   "records": 297,
+   "postings": 286,
+   "records": 299,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 284,
+   "with_url": 286,
    "roles": {
-    "Data Scientist": 133,
-    "Data Analyst": 151
+    "Data Scientist": 134,
+    "Data Analyst": 152
    },
    "cities": [
     [
      "Paris",
-     105
+     106
     ],
     [
      "Lille",
@@ -129,8 +129,8 @@
     "indeed": 10,
     "welcometothejungle": 64,
     "apec": 42,
-    "linkedin": 74,
-    "hellowork": 45,
+    "linkedin": 75,
+    "hellowork": 46,
     "jooble": 43,
     "francetravail": 6
    },
@@ -153,12 +153,12 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 29,
+   "experience_stated": 31,
    "experience": {
     "0-1": 2,
-    "2-3": 13,
+    "2-3": 14,
     "4-5": 14,
-    "6+": 0
+    "6+": 1
    }
   },
   {

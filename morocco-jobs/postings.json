@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T00:23:06Z",
- "count": 168,
+ "updated_at": "2026-12-12T12:22:17Z",
+ "count": 169,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1164,6 +1164,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "myworkdayjobs.com"
+  },
+  {
+   "id": 7053,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4345490151",
+   "role": "Data Scientist $60 $100 Hr Requires Us Uk Canada Aus Or Nz Degree",
+   "role_family": "Data Scientist",
+   "company_name": "Atlas Ai Systems",
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-12T12:03:18+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 6886,

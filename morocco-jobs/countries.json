@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 291,
-   "records": 304,
+   "postings": 295,
+   "records": 308,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 291,
+   "with_url": 295,
    "roles": {
-    "Data Scientist": 138,
-    "Data Analyst": 153
+    "Data Scientist": 141,
+    "Data Analyst": 154
    },
    "cities": [
     [
      "Paris",
-     109
+     110
     ],
     [
      "Lille",
@@ -122,30 +122,30 @@
     ],
     [
      "Toulouse",
-     5
+     6
     ]
    ],
    "sources": {
     "indeed": 10,
     "apec": 42,
-    "welcometothejungle": 65,
     "linkedin": 76,
+    "welcometothejungle": 69,
     "hellowork": 49,
     "jooble": 43,
     "francetravail": 6
    },
-   "with_skills": 52,
+   "with_skills": 55,
    "skills": {
-    "SQL": 21,
+    "SQL": 20,
     "Power BI": 15,
     "Python": 18,
     "Excel": 0,
     "DAX": 1,
     "Tableau": 1,
     "R": 2,
-    "Spark": 1,
-    "Machine Learning": 15,
-    "Statistics": 7,
+    "Spark": 2,
+    "Machine Learning": 17,
+    "Statistics": 8,
     "Pandas": 2,
     "Azure": 2,
     "AWS": 1,
@@ -163,23 +163,23 @@
   },
   {
    "name": "United Arab Emirates",
-   "postings": 93,
-   "records": 111,
+   "postings": 95,
+   "records": 113,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 93,
+   "with_url": 95,
    "roles": {
     "Data Scientist": 42,
-    "Data Analyst": 51
+    "Data Analyst": 53
    },
    "cities": [
     [
      "Dubai",
-     45
+     46
     ],
     [
      "Abu Dhabi",
-     19
+     20
     ],
     [
      "Ajman",
@@ -193,8 +193,8 @@
    "sources": {
     "linkedin": 11,
     "naukrigulf": 12,
-    "bayt": 11,
-    "jooble": 45,
+    "bayt": 12,
+    "jooble": 46,
     "gulftalent": 3,
     "indeed": 11
    },
@@ -227,14 +227,14 @@
   },
   {
    "name": "Saudi Arabia",
-   "postings": 62,
-   "records": 83,
+   "postings": 63,
+   "records": 84,
    "held_for_review": 1,
    "too_old": 0,
-   "with_url": 62,
+   "with_url": 63,
    "roles": {
     "Data Scientist": 30,
-    "Data Analyst": 32
+    "Data Analyst": 33
    },
    "cities": [
     [
@@ -264,7 +264,7 @@
    ],
    "sources": {
     "naukrigulf": 9,
-    "bayt": 13,
+    "bayt": 14,
     "jooble": 27,
     "indeed": 2,
     "linkedin": 9,
@@ -280,7 +280,7 @@
     "Tableau": 2,
     "R": 0,
     "Spark": 0,
-    "Machine Learning": 5,
+    "Machine Learning": 4,
     "Statistics": 6,
     "Pandas": 4,
     "Azure": 0,

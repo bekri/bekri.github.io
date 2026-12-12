@@ -35,19 +35,19 @@ Morocco,city,Agadir,3
 Morocco,city,Tanger,3
 Morocco,city,Salé,2
 Morocco,city,El Jadida,1
-France,total,all,291
-France,roles,Data Scientist,138
-France,roles,Data Analyst,153
-France,skills,SQL,21
+France,total,all,295
+France,roles,Data Scientist,141
+France,roles,Data Analyst,154
+France,skills,SQL,20
 France,skills,Power BI,15
 France,skills,Python,18
 France,skills,Excel,0
 France,skills,DAX,1
 France,skills,Tableau,1
 France,skills,R,2
-France,skills,Spark,1
-France,skills,Machine Learning,15
-France,skills,Statistics,7
+France,skills,Spark,2
+France,skills,Machine Learning,17
+France,skills,Statistics,8
 France,skills,Pandas,2
 France,skills,Azure,2
 France,skills,AWS,1
@@ -60,22 +60,22 @@ France,experience,4-5,13
 France,experience,6+,1
 France,sources,indeed,10
 France,sources,apec,42
-France,sources,welcometothejungle,65
 France,sources,linkedin,76
+France,sources,welcometothejungle,69
 France,sources,hellowork,49
 France,sources,jooble,43
 France,sources,francetravail,6
-France,city,Paris,109
+France,city,Paris,110
 France,city,Lille,10
 France,city,Île-de-France,9
 France,city,Lyon,8
 France,city,Nantes,7
 France,city,Marseille,7
 France,city,Nanterre,7
-France,city,Toulouse,5
-United Arab Emirates,total,all,93
+France,city,Toulouse,6
+United Arab Emirates,total,all,95
 United Arab Emirates,roles,Data Scientist,42
-United Arab Emirates,roles,Data Analyst,51
+United Arab Emirates,roles,Data Analyst,53
 United Arab Emirates,skills,SQL,4
 United Arab Emirates,skills,Power BI,0
 United Arab Emirates,skills,Python,7
@@ -98,17 +98,17 @@ United Arab Emirates,experience,4-5,3
 United Arab Emirates,experience,6+,1
 United Arab Emirates,sources,linkedin,11
 United Arab Emirates,sources,naukrigulf,12
-United Arab Emirates,sources,bayt,11
-United Arab Emirates,sources,jooble,45
+United Arab Emirates,sources,bayt,12
+United Arab Emirates,sources,jooble,46
 United Arab Emirates,sources,gulftalent,3
 United Arab Emirates,sources,indeed,11
-United Arab Emirates,city,Dubai,45
-United Arab Emirates,city,Abu Dhabi,19
+United Arab Emirates,city,Dubai,46
+United Arab Emirates,city,Abu Dhabi,20
 United Arab Emirates,city,Ajman,1
 United Arab Emirates,city,Sharjah,1
-Saudi Arabia,total,all,62
+Saudi Arabia,total,all,63
 Saudi Arabia,roles,Data Scientist,30
-Saudi Arabia,roles,Data Analyst,32
+Saudi Arabia,roles,Data Analyst,33
 Saudi Arabia,skills,SQL,7
 Saudi Arabia,skills,Power BI,2
 Saudi Arabia,skills,Python,9
@@ -117,7 +117,7 @@ Saudi Arabia,skills,DAX,0
 Saudi Arabia,skills,Tableau,2
 Saudi Arabia,skills,R,0
 Saudi Arabia,skills,Spark,0
-Saudi Arabia,skills,Machine Learning,5
+Saudi Arabia,skills,Machine Learning,4
 Saudi Arabia,skills,Statistics,6
 Saudi Arabia,skills,Pandas,4
 Saudi Arabia,skills,Azure,0
@@ -130,7 +130,7 @@ Saudi Arabia,experience,2-3,6
 Saudi Arabia,experience,4-5,4
 Saudi Arabia,experience,6+,3
 Saudi Arabia,sources,naukrigulf,9
-Saudi Arabia,sources,bayt,13
+Saudi Arabia,sources,bayt,14
 Saudi Arabia,sources,jooble,27
 Saudi Arabia,sources,indeed,2
 Saudi Arabia,sources,linkedin,9

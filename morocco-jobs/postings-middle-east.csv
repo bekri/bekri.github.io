@@ -1,7 +1,7 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
 246,linkedin,https://www.linkedin.com/jobs/view/4496305669/,Data Scientist في Involved Solutions,Data Scientist,,Dubai,United Arab Emirates,5,"SQL, Python",,2026-12-03T00:17:47+00:00,,,,,,,linkedin.com
 399,naukrigulf,https://www.naukrigulf.com/data-analyst-jobs-in-dubai-uae-in-hindco-recruitment-consultants-4-to-9-years-n-cd-20010126-jid-021226500712,Data Analyst jobs in Hindco Recruitment Consultants ...,Data Analyst,,,United Arab Emirates,4+,"SQL, Python, R",,2026-12-05T12:13:27+00:00,,,,,,,naukrigulf.com
-486,bayt,https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/,UAE National | Data Analyst | Al-Futtaim Automotive | Abu ...,Data Analyst,,,United Arab Emirates,3+,Machine Learning,,2026-12-07T12:14:56+00:00,,,,,,,bayt.com
+486,bayt,https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/,Data Analyst | Al-Futtaim Automotive | Abu Dhabi,Data Analyst,,,United Arab Emirates,3+,Machine Learning,,2026-12-07T12:14:56+00:00,,,,,,,bayt.com
 253,naukrigulf,https://www.naukrigulf.com/senior-data-scientist-jobs-in-yanbu-saudi-arabia-in-databorn-fz-llc-3-to-8-years-n-cd-275728-jid-061126000133,Senior Data Scientist Databorn FZ-LLC - Jobs in Yanbu,Data Scientist,,,Saudi Arabia,3-8,"SQL, Python",,2026-12-03T00:20:58+00:00,,,,,,,naukrigulf.com
 327,bayt,https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-saudi-arabia-75543512/,Data Scientist (Saudi Arabia),Data Scientist,Eram Engineering,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,bayt.com
 330,naukrigulf,https://www.naukrigulf.com/data-scientist-jobs-in-dammam-khobar-eastern-province-saudi-arabia-in-client-of-eram-talent-5-to-10-years-n-cd-50000294-jid-031226500020,Data Scientist Client of Eram Talent - Jobs,Data Scientist,,,Saudi Arabia,5+,"Python, Statistics, Pandas",,2026-12-04T00:17:16+00:00,,,,,,,naukrigulf.com
@@ -92,6 +92,7 @@
 592,jooble,https://ae.jooble.org/desc/9143432940949681032,DATA SCIENTIST,Data Scientist,NMDC,,United Arab Emirates,,,2026-12-08,2026-12-09T18:13:47+00:00,,,,,,,oracle.com
 658,jooble,https://ae.jooble.org/desc/-7017408386802560231,Data Analyst,Data Analyst,AECOM,Dubai,United Arab Emirates,,,2026-12-10,2026-12-11T06:15:49+00:00,,,,,,,smartrecruiters.com
 660,jooble,https://ae.jooble.org/desc/-7821801410552036968,Data Scientist,Data Scientist,DeepLight AI,Abu Dhabi,United Arab Emirates,,,2026-11-09,2026-12-11T06:15:49+00:00,,,,,,,jobsbylevel.com
+674,jooble,https://ae.jooble.org/desc/-3263442499325457432,Senior Data Scientist,Data Scientist,NI,,United Arab Emirates,,,2026-12-11,2026-12-12T00:16:26+00:00,,,,,,,oracle.com
 108,jooble,https://sa.jooble.org/desc/-7316048726642476441,Data Analyst,Data Analyst,,Riyadh,Saudi Arabia,,,2026-11-05,2026-12-01T21:45:46+00:00,,,,,,,gulfhirepoint.com
 109,jooble,https://sa.jooble.org/desc/-4352161034999557118,Sales Data Analyst,Data Analyst,,Riyadh,Saudi Arabia,,,2026-11-13,2026-12-01T21:45:46+00:00,,,,,,,gulfhirepoint.com
 111,jooble,https://sa.jooble.org/desc/8533622244994347937,Data Analyst,Data Analyst,ark47.ai,Riyadh,Saudi Arabia,,,2026-10-24,2026-12-01T21:45:46+00:00,,,,,,,teamtailor.com
@@ -130,6 +131,7 @@
 594,bayt,https://www.bayt.com/ar/uae/jobs/safety-security-data-analyst-uae-national-75602740/,Safety & Security Data Analyst ( UAE National ) - بيت.كوم,Data Analyst,,,United Arab Emirates,,,,2026-12-09T18:14:11+00:00,,,,,,,bayt.com
 645,linkedin,https://www.linkedin.com/jobs/view/4498409543/,Data Scientist في AIQU,Data Scientist,,Abu Dhabi,United Arab Emirates,,,,2026-12-10T18:17:08+00:00,,,,,,,linkedin.com
 646,bayt,https://www.bayt.com/ar/uae/jobs/data-analyst-75614042/,Data Analyst في شركة AECOM - دبي - بيت.كوم,Data Analyst,,Dubai,United Arab Emirates,,,,2026-12-10T18:17:08+00:00,,,,,,,bayt.com
+676,linkedin,https://www.linkedin.com/jobs/view/4499755936/,Data Analyst في AECOM,Data Analyst,,Dubai,United Arab Emirates,,,,2026-12-12T00:16:48+00:00,,,,,,,linkedin.com
 123,linkedin,https://www.linkedin.com/jobs/view/4402867869/,محلل بيانات جودة تجربة العميل CX Quality Data Analyst,Data Analyst,شركة إدراك للاستشارات الإدارية,Riyadh,Saudi Arabia,,,2026-11-14,2026-12-01T21:46:08+00:00,,,,,,,linkedin.com
 125,bayt,https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/,محلل بيانات- المملكة العربية السعودية - بيت.كوم,Data Analyst,,Al Khobar,Saudi Arabia,,,,2026-12-01T21:46:08+00:00,,,,,,,bayt.com
 221,linkedin,https://www.linkedin.com/jobs/view/4491313441/,Data Analyst,Data Analyst,ماهر الأهليه,Medina,Saudi Arabia,,,2026-11-23,2026-12-02T13:02:37+00:00,,,,,,,linkedin.com

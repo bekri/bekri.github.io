@@ -1,25 +1,25 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "countries": [
   {
    "name": "Morocco",
-   "postings": 164,
-   "records": 218,
+   "postings": 168,
+   "records": 224,
    "held_for_review": 0,
    "too_old": 0,
-   "with_url": 164,
+   "with_url": 168,
    "roles": {
-    "Data Scientist": 67,
-    "Data Analyst": 97
+    "Data Scientist": 70,
+    "Data Analyst": 98
    },
    "cities": [
     [
      "Casablanca",
-     87
+     90
     ],
     [
      "Rabat",
-     23
+     24
     ],
     [
      "Fès",
@@ -47,9 +47,9 @@
     ]
    ],
    "sources": {
-    "rekrute": 47,
+    "rekrute": 50,
     "emploi.ma": 28,
-    "linkedin": 53,
+    "linkedin": 54,
     "indeed": 25,
     "jooble": 11
    },
@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 286,
-   "records": 299,
+   "postings": 291,
+   "records": 304,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 286,
+   "with_url": 291,
    "roles": {
-    "Data Scientist": 134,
-    "Data Analyst": 152
+    "Data Scientist": 138,
+    "Data Analyst": 153
    },
    "cities": [
     [
      "Paris",
-     106
+     109
     ],
     [
      "Lille",
@@ -127,14 +127,14 @@
    ],
    "sources": {
     "indeed": 10,
-    "welcometothejungle": 64,
     "apec": 42,
-    "linkedin": 75,
-    "hellowork": 46,
+    "welcometothejungle": 65,
+    "linkedin": 76,
+    "hellowork": 49,
     "jooble": 43,
     "francetravail": 6
    },
-   "with_skills": 53,
+   "with_skills": 52,
    "skills": {
     "SQL": 21,
     "Power BI": 15,
@@ -153,29 +153,29 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 31,
+   "experience_stated": 30,
    "experience": {
     "0-1": 2,
     "2-3": 14,
-    "4-5": 14,
+    "4-5": 13,
     "6+": 1
    }
   },
   {
    "name": "United Arab Emirates",
-   "postings": 91,
-   "records": 109,
+   "postings": 93,
+   "records": 111,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 91,
+   "with_url": 93,
    "roles": {
-    "Data Scientist": 41,
-    "Data Analyst": 50
+    "Data Scientist": 42,
+    "Data Analyst": 51
    },
    "cities": [
     [
      "Dubai",
-     44
+     45
     ],
     [
      "Abu Dhabi",
@@ -191,10 +191,10 @@
     ]
    ],
    "sources": {
-    "linkedin": 10,
+    "linkedin": 11,
     "naukrigulf": 12,
     "bayt": 11,
-    "jooble": 44,
+    "jooble": 45,
     "gulftalent": 3,
     "indeed": 11
    },

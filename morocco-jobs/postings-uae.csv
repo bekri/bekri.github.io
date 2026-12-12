@@ -1,7 +1,7 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
 246,linkedin,https://www.linkedin.com/jobs/view/4496305669/,Data Scientist في Involved Solutions,Data Scientist,,Dubai,United Arab Emirates,5,"SQL, Python",,2026-12-03T00:17:47+00:00,,,,,,,linkedin.com
 399,naukrigulf,https://www.naukrigulf.com/data-analyst-jobs-in-dubai-uae-in-hindco-recruitment-consultants-4-to-9-years-n-cd-20010126-jid-021226500712,Data Analyst jobs in Hindco Recruitment Consultants ...,Data Analyst,,,United Arab Emirates,4+,"SQL, Python, R",,2026-12-05T12:13:27+00:00,,,,,,,naukrigulf.com
-486,bayt,https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/,UAE National | Data Analyst | Al-Futtaim Automotive | Abu ...,Data Analyst,,,United Arab Emirates,3+,Machine Learning,,2026-12-07T12:14:56+00:00,,,,,,,bayt.com
+486,bayt,https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/,Data Analyst | Al-Futtaim Automotive | Abu Dhabi,Data Analyst,,,United Arab Emirates,3+,Machine Learning,,2026-12-07T12:14:56+00:00,,,,,,,bayt.com
 65,jooble,https://ae.jooble.org/desc/8152689157353169618,[Hiring] Data Analyst Riyadh Saudi Arabia,Data Analyst,,Dubai,United Arab Emirates,5+,,2026-11-16,2026-12-01T21:32:05+00:00,,,,,,,gulfcareerhunt.com
 567,jooble,https://ae.jooble.org/desc/6611956962557073218,"[Hiring] AI / ML Engineer, Data Engineer, Data Scientist & Data Analyst Dubai UAE",Data Scientist,,Dubai,United Arab Emirates,2-5,,2026-12-08,2026-12-09T06:13:23+00:00,,,,,,,gulfcareerhunt.com
 247,naukrigulf,https://www.naukrigulf.com/data-analyst-jobs-in-ajman-uae-in-alpha-data-processing-services-llc-2-to-7-years-n-cd-84554-jid-121126000269,Data Analyst Alpha Data PJSC - Jobs,Data Analyst,,,United Arab Emirates,2-7,,,2026-12-03T00:17:47+00:00,,,,,,,naukrigulf.com
@@ -65,6 +65,7 @@
 592,jooble,https://ae.jooble.org/desc/9143432940949681032,DATA SCIENTIST,Data Scientist,NMDC,,United Arab Emirates,,,2026-12-08,2026-12-09T18:13:47+00:00,,,,,,,oracle.com
 658,jooble,https://ae.jooble.org/desc/-7017408386802560231,Data Analyst,Data Analyst,AECOM,Dubai,United Arab Emirates,,,2026-12-10,2026-12-11T06:15:49+00:00,,,,,,,smartrecruiters.com
 660,jooble,https://ae.jooble.org/desc/-7821801410552036968,Data Scientist,Data Scientist,DeepLight AI,Abu Dhabi,United Arab Emirates,,,2026-11-09,2026-12-11T06:15:49+00:00,,,,,,,jobsbylevel.com
+674,jooble,https://ae.jooble.org/desc/-3263442499325457432,Senior Data Scientist,Data Scientist,NI,,United Arab Emirates,,,2026-12-11,2026-12-12T00:16:26+00:00,,,,,,,oracle.com
 92,linkedin,https://www.linkedin.com/jobs/view/4387922644/,Data Analyst,Data Analyst,Construction Job Vacancy,,United Arab Emirates,,,2026-11-10,2026-12-01T21:32:27+00:00,,,,,,,linkedin.com
 94,bayt,https://www.bayt.com/ar/uae/jobs/data-analyst-intern-75426509/,Data Analyst - Intern في شركة Bayut | dubizzle,Data Analyst,,,United Arab Emirates,,,,2026-12-01T21:32:27+00:00,,,,,,,bayt.com
 95,bayt,https://www.bayt.com/ar/uae/jobs/data-scientist-5511765/,عالم بيانات- الإمارات العربية المتحدة - بيت.كوم,Data Scientist,,,United Arab Emirates,,,,2026-12-01T21:32:27+00:00,,,,,,,bayt.com
@@ -90,3 +91,4 @@
 594,bayt,https://www.bayt.com/ar/uae/jobs/safety-security-data-analyst-uae-national-75602740/,Safety & Security Data Analyst ( UAE National ) - بيت.كوم,Data Analyst,,,United Arab Emirates,,,,2026-12-09T18:14:11+00:00,,,,,,,bayt.com
 645,linkedin,https://www.linkedin.com/jobs/view/4498409543/,Data Scientist في AIQU,Data Scientist,,Abu Dhabi,United Arab Emirates,,,,2026-12-10T18:17:08+00:00,,,,,,,linkedin.com
 646,bayt,https://www.bayt.com/ar/uae/jobs/data-analyst-75614042/,Data Analyst في شركة AECOM - دبي - بيت.كوم,Data Analyst,,Dubai,United Arab Emirates,,,,2026-12-10T18:17:08+00:00,,,,,,,bayt.com
+676,linkedin,https://www.linkedin.com/jobs/view/4499755936/,Data Analyst في AECOM,Data Analyst,,Dubai,United Arab Emirates,,,,2026-12-12T00:16:48+00:00,,,,,,,linkedin.com

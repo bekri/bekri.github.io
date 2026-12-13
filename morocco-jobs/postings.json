@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T00:25:05Z",
- "count": 172,
+ "updated_at": "2026-12-13T06:20:53Z",
+ "count": 173,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1185,6 +1185,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "myworkdayjobs.com"
+  },
+  {
+   "id": 7604,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-senior-data-scientist-recrutement-alten-maroc-rabat-147364.html",
+   "role": "Senior Data scientist",
+   "role_family": "Data Scientist",
+   "company_name": "ALTEN",
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-13T06:07:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 7234,

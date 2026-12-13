@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T00:25:05Z",
- "count": 163,
+ "updated_at": "2026-12-13T06:20:54Z",
+ "count": 165,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -3059,6 +3059,27 @@
    "origin_site": "bayt.com"
   },
   {
+   "id": 729,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/senior-data-scientist-75642672/",
+   "role": "Senior Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "EPAM Systems",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-13T06:14:25+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 123,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4402867869/",
@@ -3540,6 +3561,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 731,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497454831/",
+   "role": "محلل بيانات في مجمع تبوك الصحي",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Tabuk",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-13T06:17:49+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

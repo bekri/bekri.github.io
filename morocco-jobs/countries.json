@@ -3,14 +3,14 @@
  "countries": [
   {
    "name": "Morocco",
-   "postings": 173,
-   "records": 229,
+   "postings": 174,
+   "records": 230,
    "held_for_review": 0,
    "too_old": 0,
-   "with_url": 173,
+   "with_url": 174,
    "roles": {
     "Data Scientist": 72,
-    "Data Analyst": 101
+    "Data Analyst": 102
    },
    "cities": [
     [
@@ -19,7 +19,7 @@
     ],
     [
      "Rabat",
-     25
+     26
     ],
     [
      "Fès",
@@ -47,7 +47,7 @@
     ]
    ],
    "sources": {
-    "rekrute": 52,
+    "rekrute": 53,
     "emploi.ma": 28,
     "linkedin": 56,
     "indeed": 26,
@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 319,
-   "records": 332,
+   "postings": 323,
+   "records": 336,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 319,
+   "with_url": 323,
    "roles": {
-    "Data Scientist": 153,
-    "Data Analyst": 166
+    "Data Scientist": 155,
+    "Data Analyst": 168
    },
    "cities": [
     [
@@ -127,26 +127,26 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 45,
-    "linkedin": 79,
-    "welcometothejungle": 71,
-    "hellowork": 61,
+    "apec": 46,
+    "linkedin": 80,
+    "welcometothejungle": 72,
+    "hellowork": 62,
     "jooble": 47,
     "francetravail": 6
    },
-   "with_skills": 59,
+   "with_skills": 60,
    "skills": {
     "SQL": 21,
     "Power BI": 16,
-    "Python": 20,
+    "Python": 21,
     "Excel": 0,
     "DAX": 1,
     "Tableau": 1,
     "R": 2,
     "Spark": 2,
-    "Machine Learning": 18,
+    "Machine Learning": 17,
     "Statistics": 9,
-    "Pandas": 1,
+    "Pandas": 2,
     "Azure": 2,
     "AWS": 1,
     "ETL": 0,
@@ -163,19 +163,19 @@
   },
   {
    "name": "United Arab Emirates",
-   "postings": 102,
-   "records": 121,
+   "postings": 103,
+   "records": 122,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 102,
+   "with_url": 103,
    "roles": {
-    "Data Scientist": 45,
+    "Data Scientist": 46,
     "Data Analyst": 57
    },
    "cities": [
     [
      "Dubai",
-     49
+     50
     ],
     [
      "Abu Dhabi",
@@ -194,7 +194,7 @@
     "linkedin": 12,
     "naukrigulf": 13,
     "bayt": 16,
-    "jooble": 46,
+    "jooble": 47,
     "gulftalent": 4,
     "indeed": 11
    },
@@ -217,10 +217,10 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 13,
+   "experience_stated": 12,
    "experience": {
     "0-1": 2,
-    "2-3": 6,
+    "2-3": 5,
     "4-5": 4,
     "6+": 1
    }

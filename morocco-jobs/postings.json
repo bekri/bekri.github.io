@@ -1,8 +1,29 @@
 {
- "updated_at": "2026-12-12T18:21:22Z",
- "count": 171,
+ "updated_at": "2026-12-13T00:25:05Z",
+ "count": 172,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
+  {
+   "id": 7415,
+   "source": "indeed",
+   "url": "https://ma.indeed.com/viewjob?jk=a051e3a82c5428e6",
+   "role": "Stage PFE Data Analyst RH H/F",
+   "role_family": "Data Analyst",
+   "company_name": "BMCE Capital",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-12",
+   "fetched_at": "2026-12-13T00:10:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "ma.indeed.com"
+  },
   {
    "id": 6830,
    "source": "rekrute",

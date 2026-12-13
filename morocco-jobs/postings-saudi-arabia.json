@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T06:20:54Z",
- "count": 64,
+ "updated_at": "2026-12-13T12:21:09Z",
+ "count": 65,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -574,6 +574,29 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-11T00:17:17+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 743,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-grid-analytics-75642645/",
+   "role": "Data Scientist – Grid Analytics",
+   "role_family": "Data Scientist",
+   "company_name": "INTECH",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "ETL"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-13T12:17:53+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

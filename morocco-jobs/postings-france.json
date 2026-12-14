@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T06:22:37Z",
- "count": 325,
+ "updated_at": "2026-12-14T12:21:07Z",
+ "count": 329,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -69,6 +69,29 @@
    ],
    "posted_at": "2026-11-18",
    "fetched_at": "2026-12-04T12:10:13+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
+  },
+  {
+   "id": 419,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/data-scientist-f-h_paris",
+   "role": "Data Scientist () - Ingénieur Statisticien Risque de Crédit - Crédit Mutuel Alliance Fédérale - CDI",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": "5",
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": "2026-11-25",
+   "fetched_at": "2026-12-06T00:10:10+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -168,6 +191,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
+  },
+  {
+   "id": 767,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/en/companies/aqemia/jobs/staff-data-scientist_paris_nx3mvsrg",
+   "role": "Staff Data Scientist - AQEMIA - Permanent",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": "10+",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-14T12:09:48+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 198,
@@ -327,7 +373,7 @@
    "country": "France",
    "experience": "5",
    "skills": [],
-   "posted_at": "2026-12-08",
+   "posted_at": "2026-12-07",
    "fetched_at": "2026-12-03T06:13:40+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -462,27 +508,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
-  },
-  {
-   "id": 419,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/data-scientist-f-h_paris",
-   "role": "Data Scientist () - Ingénieur Statisticien Risque de Crédit - Crédit Mutuel Alliance Fédérale - CDI",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": "5",
-   "skills": [],
-   "posted_at": "2026-11-25",
-   "fetched_at": "2026-12-06T00:10:10+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 430,
@@ -1218,7 +1243,6 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "Python",
     "Machine Learning",
     "Statistics"
    ],
@@ -1231,34 +1255,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
-  },
-  {
-   "id": 264,
-   "source": "francetravail",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QFRQ",
-   "role": "Offre d'emploi Junior Data Analyst / Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Power BI",
-    "Python",
-    "Spark",
-    "Azure",
-    "Databricks"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T06:13:40+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "candidat.francetravail.fr"
   },
   {
    "id": 280,
@@ -1753,30 +1749,6 @@
    "origin_site": "welcometothejungle.com"
   },
   {
-   "id": 529,
-   "source": "hellowork",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86238177.html",
-   "role": "Stage Ingenieur Data Scientist  Generali France",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "Python",
-    "Statistics"
-   ],
-   "posted_at": "2026-12-07",
-   "fetched_at": "2026-12-08T12:10:37+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "hellowork.com"
-  },
-  {
    "id": 542,
    "source": "apec",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179944427W",
@@ -2015,6 +1987,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "welcometothejungle.com"
+  },
+  {
+   "id": 766,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498399523/",
+   "role": "Data analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Visian",
+   "city": "Courbevoie",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL"
+   ],
+   "posted_at": "2026-12-10",
+   "fetched_at": "2026-12-14T12:09:48+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 132,
@@ -3300,8 +3295,8 @@
   {
    "id": 47,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/wigroup/jobs/data-scientist-ai-engineer_paris",
-   "role": "Data Scientist / AI Engineer - Wivoo, a Wavestone company - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/wigroup/jobs/data-scientist-ai-engineer_paris",
+   "role": "Data Scientist / AI Engineer - Wivoo, a Wavestone company - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -4474,6 +4469,27 @@
    "origin_site": "hellowork.com"
   },
   {
+   "id": 264,
+   "source": "francetravail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QFRQ",
+   "role": "Offre d'emploi Junior Data Analyst / Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T06:13:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "candidat.francetravail.fr"
+  },
+  {
    "id": 279,
    "source": "welcometothejungle",
    "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/data-analyst-support-service-client-europe-f-h_toulouse",
@@ -4875,8 +4891,8 @@
   {
    "id": 345,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/caisse-d-epargne-languedoc-roussillon/jobs/data-analyst-h-f-cdi_montpellier_CDL_4JJdGA0",
-   "role": "Data Analyst () - CDI - Caisse D'Épargne Languedoc-Roussillon - CDI",
+   "url": "https://www.welcometothejungle.com/en/companies/caisse-d-epargne-languedoc-roussillon/jobs/data-analyst-h-f-cdi_montpellier_CDL_4JJdGA0",
+   "role": "Data Analyst () - CDI - Caisse D'Épargne Languedoc-Roussillon - Permanent",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Montpellier",
@@ -5881,6 +5897,27 @@
    "origin_site": "welcometothejungle.com"
   },
   {
+   "id": 529,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86238177.html",
+   "role": "Stage Ingenieur Data Scientist  Generali France",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-08T12:10:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
+  },
+  {
    "id": 530,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/82707746.html",
@@ -6534,8 +6571,8 @@
   {
    "id": 678,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/thales/jobs/ingenieur-data-scientist-recherche-operationnelle-f-h_toulouse",
-   "role": "Ingénieur Data Scientist Recherche Operationnelle  - Thales - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/thales/jobs/ingenieur-data-scientist-recherche-operationnelle-f-h_toulouse",
+   "role": "Ingénieur Data Scientist Recherche Operationnelle  - Thales - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Toulouse",
@@ -6992,6 +7029,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 765,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4490363910/",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-14T12:09:48+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 768,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/la-javaness/jobs/data-scientist-senior_paris",
+   "role": "Data Scientist Senior  - La Javaness - CDI",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-14T12:09:48+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
   }
  ]
 }

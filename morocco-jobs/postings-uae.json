@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T00:22:59Z",
- "count": 103,
+ "updated_at": "2026-12-14T06:22:37Z",
+ "count": 106,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -259,6 +259,48 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-12T18:14:55+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 761,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/junior-data-analyst-pmo-support-75641604/",
+   "role": "Junior Data Analyst / PMO Support",
+   "role_family": "Data Analyst",
+   "company_name": "Salt Search Ltd",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": "2-3",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-14T06:16:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 762,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/hiring-financial-data-analyst-jobs-in-dubai-uae-in-abdulwahed-bin-shabib-investment-group-llc-2-to-5-years-n-cd-264486-jid-241126000197",
+   "role": "Financial Data Analyst jobs in Abdulwahed Bin Shabib ...",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "2-5",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-14T06:16:16+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -716,29 +758,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
-  },
-  {
-   "id": 703,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/uae/jobs/data-scientist-intern-75635369/",
-   "role": "Data Scientist Intern في شركة Middlesex University Duba",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-12T12:15:44+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   },
   {
    "id": 96,
@@ -2148,6 +2167,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 703,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-scientist-intern-75635369/",
+   "role": "Data Scientist Intern",
+   "role_family": "Data Scientist",
+   "company_name": "Middlesex University Duba",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-12T12:15:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 704,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/uae/jobs/data-analyst-intern-75632115/",
@@ -2230,6 +2270,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 760,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501505324/",
+   "role": "Product Data Scientist ($150–175/hr) في Begun",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-14T06:16:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

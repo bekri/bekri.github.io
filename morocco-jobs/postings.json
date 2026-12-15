@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T12:22:57Z",
- "count": 181,
+ "updated_at": "2026-12-15T18:21:02Z",
+ "count": 183,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1164,6 +1164,52 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "ma.indeed.com"
+  },
+  {
+   "id": 9014,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-scientist-recrutement-majorel-teleperformance-casablanca-128260.html",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Teleperformance",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": "5",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T18:06:32+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 9007,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-analyst-power-bi-specialist-h-f-recrutement-confidentiel-rabat-157296.html",
+   "role": "Data Analyst – Power BI Specialist (H/ F)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T18:06:27+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
   },
   {
    "id": 8909,

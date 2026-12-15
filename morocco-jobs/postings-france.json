@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T12:22:57Z",
- "count": 342,
+ "updated_at": "2026-12-15T18:21:02Z",
+ "count": 344,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -766,27 +766,6 @@
    "origin_site": "hellowork.com"
   },
   {
-   "id": 724,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179833112W",
-   "role": "Offre d`emploi Data Analyst -  Montpellier - 34",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": "4",
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-13T06:09:48+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 735,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4500405188/",
@@ -950,6 +929,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "handicap-job.com"
+  },
+  {
+   "id": 820,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/-7368679054899033694",
+   "role": "Data Analyst Media / Data Scientist - Client Luxe ()",
+   "role_family": "Data Scientist",
+   "company_name": "Labelium",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "BigQuery"
+   ],
+   "posted_at": "2026-12-15",
+   "fetched_at": "2026-12-15T18:09:05+00:00",
+   "employment_type": "Temps plein",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "neuralroles.com"
   },
   {
    "id": 38,
@@ -3195,6 +3197,27 @@
    "origin_site": "neuralroles.com"
   },
   {
+   "id": 821,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/2989461041092891499",
+   "role": "Stage FE - Data Scientist / Analytics Engineer (H-F)",
+   "role_family": "Data Scientist",
+   "company_name": "Labelium",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-15",
+   "fetched_at": "2026-12-15T18:09:05+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "neuralroles.com"
+  },
+  {
    "id": 35,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4489957398/",
@@ -5024,8 +5047,8 @@
   {
    "id": 345,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/caisse-d-epargne-languedoc-roussillon/jobs/data-analyst-h-f-cdi_montpellier_CDL_4JJdGA0",
-   "role": "Data Analyst () - CDI - Caisse D'Épargne Languedoc-Roussillon - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/caisse-d-epargne-languedoc-roussillon/jobs/data-analyst-h-f-cdi_montpellier_CDL_4JJdGA0",
+   "role": "Data Analyst () - CDI - Caisse D'Épargne Languedoc-Roussillon - CDI",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Montpellier",
@@ -6975,6 +6998,27 @@
    "origin_site": "hellowork.com"
   },
   {
+   "id": 724,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179833112W",
+   "role": "Offre d`emploi Data Analyst -  Montpellier - 34",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-13T06:09:48+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 726,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86440270.html",
@@ -7006,7 +7050,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-11",
+   "posted_at": "2026-12-10",
    "fetched_at": "2026-12-13T12:09:48+00:00",
    "employment_type": null,
    "work_mode": null,

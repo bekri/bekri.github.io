@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T06:21:17Z",
- "count": 112,
+ "updated_at": "2026-12-15T12:22:57Z",
+ "count": 114,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -667,6 +667,30 @@
    "origin_site": "jobsbylevel.com"
   },
   {
+   "id": 813,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/7107388342595510043",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Masdar",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Machine Learning",
+    "Statistics"
+   ],
+   "posted_at": "2026-12-15",
+   "fetched_at": "2026-12-15T12:16:00+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "neuralroles.com"
+  },
+  {
    "id": 290,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/databricks-data-analyst-ai-bi-finops-654712",
@@ -734,6 +758,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 816,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-power-bi-apply-via-link-75631770/",
+   "role": "Data Analyst - Power BI (Apply Via Link)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T12:16:23+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 96,
@@ -1259,27 +1306,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "oracle.com"
-  },
-  {
-   "id": 76,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/1040950242595153703",
-   "role": "Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": "Masdar",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-09",
-   "fetched_at": "2026-12-01T21:32:05+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "jobsbylevel.com"
   },
   {
    "id": 77,
@@ -2414,6 +2440,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 815,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4498102601/",
+   "role": "Lead Data Analyst في Virtusa",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T12:16:23+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

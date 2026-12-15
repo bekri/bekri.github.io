@@ -4,7 +4,7 @@
   {
    "name": "Morocco",
    "postings": 181,
-   "records": 241,
+   "records": 242,
    "held_for_review": 0,
    "too_old": 0,
    "with_url": 181,
@@ -47,9 +47,9 @@
     ]
    ],
    "sources": {
-    "rekrute": 59,
+    "rekrute": 58,
     "emploi.ma": 28,
-    "linkedin": 58,
+    "linkedin": 59,
     "indeed": 26,
     "jooble": 10
    },
@@ -82,23 +82,23 @@
   },
   {
    "name": "France",
-   "postings": 334,
-   "records": 351,
+   "postings": 342,
+   "records": 359,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 334,
+   "with_url": 342,
    "roles": {
-    "Data Scientist": 164,
+    "Data Scientist": 172,
     "Data Analyst": 170
    },
    "cities": [
     [
      "Paris",
-     119
+     123
     ],
     [
      "Lille",
-     10
+     11
     ],
     [
      "Île-de-France",
@@ -127,11 +127,11 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 46,
+    "apec": 47,
     "welcometothejungle": 76,
-    "linkedin": 83,
-    "hellowork": 66,
-    "jooble": 47,
+    "linkedin": 84,
+    "hellowork": 67,
+    "jooble": 52,
     "francetravail": 6
    },
    "with_skills": 63,
@@ -163,19 +163,19 @@
   },
   {
    "name": "United Arab Emirates",
-   "postings": 112,
-   "records": 132,
+   "postings": 114,
+   "records": 136,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 112,
+   "with_url": 114,
    "roles": {
     "Data Scientist": 52,
-    "Data Analyst": 60
+    "Data Analyst": 62
    },
    "cities": [
     [
      "Dubai",
-     54
+     55
     ],
     [
      "Abu Dhabi",
@@ -191,25 +191,25 @@
     ]
    ],
    "sources": {
-    "linkedin": 14,
+    "linkedin": 15,
     "naukrigulf": 14,
-    "bayt": 18,
+    "bayt": 19,
     "jooble": 50,
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 22,
+   "with_skills": 24,
    "skills": {
     "SQL": 4,
-    "Power BI": 0,
+    "Power BI": 1,
     "Python": 7,
     "Excel": 1,
     "DAX": 0,
     "Tableau": 0,
     "R": 3,
     "Spark": 0,
-    "Machine Learning": 10,
-    "Statistics": 4,
+    "Machine Learning": 11,
+    "Statistics": 5,
     "Pandas": 1,
     "Azure": 3,
     "AWS": 2,
@@ -293,12 +293,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 14,
+   "experience_stated": 13,
    "experience": {
     "0-1": 1,
     "2-3": 6,
     "4-5": 4,
-    "6+": 3
+    "6+": 2
    }
   }
  ]

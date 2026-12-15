@@ -35,8 +35,8 @@ Morocco,city,Agadir,3
 Morocco,city,Tanger,3
 Morocco,city,Salé,2
 Morocco,city,El Jadida,1
-France,total,all,332
-France,roles,Data Scientist,162
+France,total,all,334
+France,roles,Data Scientist,164
 France,roles,Data Analyst,170
 France,skills,SQL,20
 France,skills,Power BI,15
@@ -46,7 +46,7 @@ France,skills,DAX,1
 France,skills,Tableau,1
 France,skills,R,2
 France,skills,Spark,2
-France,skills,Machine Learning,19
+France,skills,Machine Learning,20
 France,skills,Statistics,11
 France,skills,Pandas,2
 France,skills,Azure,2
@@ -55,14 +55,14 @@ France,skills,ETL,0
 France,skills,Looker,0
 France,skills,SAS,1
 France,experience,0-1,2
-France,experience,2-3,15
+France,experience,2-3,16
 France,experience,4-5,15
 France,experience,6+,4
 France,sources,indeed,10
 France,sources,apec,46
 France,sources,welcometothejungle,76
 France,sources,linkedin,83
-France,sources,hellowork,64
+France,sources,hellowork,66
 France,sources,jooble,47
 France,sources,francetravail,6
 France,city,Paris,119
@@ -73,10 +73,10 @@ France,city,Lyon,8
 France,city,Nanterre,8
 France,city,Nantes,7
 France,city,Courbevoie,6
-United Arab Emirates,total,all,109
-United Arab Emirates,roles,Data Scientist,49
+United Arab Emirates,total,all,112
+United Arab Emirates,roles,Data Scientist,52
 United Arab Emirates,roles,Data Analyst,60
-United Arab Emirates,skills,SQL,5
+United Arab Emirates,skills,SQL,4
 United Arab Emirates,skills,Power BI,0
 United Arab Emirates,skills,Python,7
 United Arab Emirates,skills,Excel,1
@@ -94,16 +94,16 @@ United Arab Emirates,skills,Looker,0
 United Arab Emirates,skills,SAS,0
 United Arab Emirates,experience,0-1,2
 United Arab Emirates,experience,2-3,7
-United Arab Emirates,experience,4-5,4
+United Arab Emirates,experience,4-5,3
 United Arab Emirates,experience,6+,1
 United Arab Emirates,sources,linkedin,14
 United Arab Emirates,sources,naukrigulf,14
 United Arab Emirates,sources,bayt,18
-United Arab Emirates,sources,jooble,48
-United Arab Emirates,sources,gulftalent,4
+United Arab Emirates,sources,jooble,50
+United Arab Emirates,sources,gulftalent,5
 United Arab Emirates,sources,indeed,11
-United Arab Emirates,city,Dubai,53
-United Arab Emirates,city,Abu Dhabi,23
+United Arab Emirates,city,Dubai,54
+United Arab Emirates,city,Abu Dhabi,24
 United Arab Emirates,city,Ajman,1
 United Arab Emirates,city,Sharjah,1
 Saudi Arabia,total,all,70

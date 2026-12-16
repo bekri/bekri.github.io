@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T18:21:02Z",
- "count": 183,
+ "updated_at": "2026-12-16T00:25:15Z",
+ "count": 182,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1143,27 +1143,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": null
-  },
-  {
-   "id": 598,
-   "source": "indeed",
-   "url": "https://ma.indeed.com/viewjob?jk=68c34bac5742c766",
-   "role": "Stage pré-embauche Data Scientist / IA & Automation",
-   "role_family": "Data Scientist",
-   "company_name": "MABSYRA",
-   "city": "Agadir",
-   "country": "Morocco",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-09-16",
-   "fetched_at": "2026-11-30T20:55:09+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "ma.indeed.com"
   },
   {
    "id": 9014,

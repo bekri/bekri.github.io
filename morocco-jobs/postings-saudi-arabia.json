@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:24:41Z",
+ "updated_at": "2026-12-16T18:24:08Z",
  "count": 74,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
@@ -123,6 +123,31 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 790,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-senior-consultant-75662563/",
+   "role": "Senior Consultant - Data Scientist Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "5-8",
+   "skills": [
+    "SQL",
+    "Python",
+    "Statistics"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T00:18:36+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 836,
@@ -1558,27 +1583,6 @@
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/geological-data-scientist-75660645/",
    "role": "Geological Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-15T00:18:36+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
-   "id": 790,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-senior-consultant-75662563/",
-   "role": "Senior Consultant - Data Scientist Jobs",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": null,

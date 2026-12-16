@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T00:25:15Z",
- "count": 182,
+ "updated_at": "2026-12-16T12:24:40Z",
+ "count": 183,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1136,6 +1136,29 @@
    ],
    "posted_at": "2026-09-17",
    "fetched_at": "2026-11-30T01:42:07+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 9422,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-scientist-machine-learning-engineer-fh-recrutement-cgi-technologies-et-solutions-maroc-rabat-189684.html",
+   "role": "Data Scientist / Machine Learning Engineer (F/H)",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-16T12:09:19+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

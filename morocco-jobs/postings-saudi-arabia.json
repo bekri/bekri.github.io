@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T00:25:15Z",
- "count": 71,
+ "updated_at": "2026-12-16T06:21:08Z",
+ "count": 72,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -148,6 +148,50 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 836,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-senior-consultant-jobs-in-riyadh-saudi-arabia-in-atkins-realis-group-5-to-10-years-n-cd-10003262-jid-151226500956",
+   "role": "Data Scientist - Senior Consultant Atkins Realis Group",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "5-10",
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-16T06:17:55+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 107,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/-2328497520578757352",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Devoteam",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": "25",
+   "skills": [],
+   "posted_at": "2026-11-14",
+   "fetched_at": "2026-12-01T21:45:46+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
   },
   {
    "id": 110,
@@ -530,7 +574,7 @@
    "skills": [
     "ETL"
    ],
-   "posted_at": "2026-12-07",
+   "posted_at": "2026-12-15",
    "fetched_at": "2026-12-07T18:17:25+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -651,27 +695,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "sa.indeed.com"
-  },
-  {
-   "id": 107,
-   "source": "jooble",
-   "url": "https://sa.jooble.org/desc/-2328497520578757352",
-   "role": "Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "Devoteam",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-14",
-   "fetched_at": "2026-12-01T21:45:46+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "joinrs.com"
   },
   {
    "id": 108,

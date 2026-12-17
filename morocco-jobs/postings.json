@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T06:21:19Z",
- "count": 186,
+ "updated_at": "2026-12-17T12:20:14Z",
+ "count": 187,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -393,9 +393,9 @@
    "origin_site": null
   },
   {
-   "id": 573,
+   "id": 10036,
    "source": "jooble",
-   "url": "https://ma.jooble.org/desc/-3315319143990946381",
+   "url": "https://ma.jooble.org/desc/981813997721409299",
    "role": "Senior Data Scientist H/F",
    "role_family": "Data Scientist",
    "company_name": "Devoteam",
@@ -403,15 +403,15 @@
    "country": "Morocco",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-11-25",
-   "fetched_at": "2026-11-30T20:43:47+00:00",
+   "posted_at": "2026-11-26",
+   "fetched_at": "2026-12-17T12:06:41+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "smartrecruiters.com"
+   "origin_site": "joinrs.com"
   },
   {
    "id": 447,
@@ -1156,6 +1156,27 @@
    ],
    "posted_at": "2026-10-01",
    "fetched_at": "2026-11-30T01:42:07+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 10064,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-scientist-hf-recrutement-sofrecom-maroc-sala-al-jadida-154513.html",
+   "role": "Data scientist (H/F) - Sala Al Jadida",
+   "role_family": "Data Scientist",
+   "company_name": "Sofrecom",
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-17T12:07:35+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:24:08Z",
+ "updated_at": "2026-12-17T00:23:20Z",
  "count": 190,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
@@ -310,27 +310,6 @@
    "origin_site": "gulfcareerhunt.com"
   },
   {
-   "id": 107,
-   "source": "jooble",
-   "url": "https://sa.jooble.org/desc/-2328497520578757352",
-   "role": "Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "Devoteam",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": "25",
-   "skills": [],
-   "posted_at": "2026-11-14",
-   "fetched_at": "2026-12-01T21:45:46+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "joinrs.com"
-  },
-  {
    "id": 110,
    "source": "jooble",
    "url": "https://sa.jooble.org/desc/5506423967716483302",
@@ -539,6 +518,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 787,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-scientist-75660598/",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Etihad Airways",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": "5-7",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T00:15:22+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 828,
@@ -1408,29 +1408,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
-  },
-  {
-   "id": 787,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/data-scientist-75660598/",
-   "role": "Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": "Etihad Airways",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Statistics"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-15T00:15:22+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   },
   {
    "id": 816,
@@ -2404,6 +2381,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "jobsbylevel.com"
+  },
+  {
+   "id": 107,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/-2328497520578757352",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Devoteam",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-11-14",
+   "fetched_at": "2026-12-01T21:45:46+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "joinrs.com"
   },
   {
    "id": 108,

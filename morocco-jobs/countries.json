@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "countries": [
   {
    "name": "Morocco",
-   "postings": 183,
-   "records": 244,
+   "postings": 182,
+   "records": 243,
    "held_for_review": 0,
    "too_old": 0,
-   "with_url": 183,
+   "with_url": 182,
    "roles": {
     "Data Scientist": 74,
-    "Data Analyst": 109
+    "Data Analyst": 108
    },
    "cities": [
     [
@@ -19,7 +19,7 @@
     ],
     [
      "Rabat",
-     33
+     32
     ],
     [
      "Fès",
@@ -49,16 +49,16 @@
    "sources": {
     "rekrute": 61,
     "emploi.ma": 28,
-    "linkedin": 59,
+    "linkedin": 58,
     "indeed": 25,
     "jooble": 10
    },
-   "with_skills": 35,
+   "with_skills": 34,
    "skills": {
     "SQL": 7,
     "Power BI": 9,
     "Python": 8,
-    "Excel": 1,
+    "Excel": 0,
     "DAX": 0,
     "Tableau": 0,
     "R": 2,
@@ -66,7 +66,7 @@
     "Machine Learning": 15,
     "Statistics": 5,
     "Pandas": 0,
-    "Azure": 1,
+    "Azure": 0,
     "AWS": 0,
     "ETL": 0,
     "Looker": 0,
@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 360,
-   "records": 378,
+   "postings": 363,
+   "records": 381,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 360,
+   "with_url": 363,
    "roles": {
     "Data Scientist": 181,
-    "Data Analyst": 179
+    "Data Analyst": 182
    },
    "cities": [
     [
      "Paris",
-     130
+     132
     ],
     [
      "Lille",
@@ -128,9 +128,9 @@
    "sources": {
     "indeed": 10,
     "apec": 49,
-    "welcometothejungle": 77,
+    "welcometothejungle": 79,
     "linkedin": 87,
-    "hellowork": 71,
+    "hellowork": 72,
     "jooble": 60,
     "francetravail": 6
    },
@@ -153,12 +153,12 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 36,
+   "experience_stated": 38,
    "experience": {
     "0-1": 2,
-    "2-3": 15,
+    "2-3": 16,
     "4-5": 15,
-    "6+": 4
+    "6+": 5
    }
   },
   {
@@ -198,7 +198,7 @@
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 27,
+   "with_skills": 26,
    "skills": {
     "SQL": 4,
     "Power BI": 1,
@@ -209,7 +209,7 @@
     "R": 3,
     "Spark": 0,
     "Machine Learning": 11,
-    "Statistics": 8,
+    "Statistics": 7,
     "Pandas": 1,
     "Azure": 3,
     "AWS": 2,
@@ -217,11 +217,11 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 14,
+   "experience_stated": 15,
    "experience": {
     "0-1": 2,
     "2-3": 7,
-    "4-5": 3,
+    "4-5": 4,
     "6+": 2
    }
   },
@@ -293,12 +293,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 16,
+   "experience_stated": 15,
    "experience": {
     "0-1": 1,
     "2-3": 6,
     "4-5": 6,
-    "6+": 3
+    "6+": 2
    }
   }
  ]

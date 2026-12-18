@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T00:23:09Z",
- "count": 196,
+ "updated_at": "2026-12-18T06:20:47Z",
+ "count": 199,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1410,6 +1410,30 @@
    "origin_site": "bayt.com"
   },
   {
+   "id": 908,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-intern-75507806/",
+   "role": "Data Analyst - Intern",
+   "role_family": "Data Analyst",
+   "company_name": "EMPG LABS",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Excel"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T06:14:33+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 653,
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/",
@@ -2379,6 +2403,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "jobsbylevel.com"
+  },
+  {
+   "id": 905,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/8238078005321955483",
+   "role": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
+   "role_family": "Data Analyst",
+   "company_name": "Bybit",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-18",
+   "fetched_at": "2026-12-18T06:14:10+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "borderlessdevs.com"
   },
   {
    "id": 107,
@@ -3618,6 +3663,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 907,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4491841099/",
+   "role": "Senior Data Scientist في EPAM Systems",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T06:14:33+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 123,

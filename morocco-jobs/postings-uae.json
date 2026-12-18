@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T12:23:48Z",
- "count": 124,
+ "updated_at": "2026-12-18T18:23:51Z",
+ "count": 126,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -87,29 +87,6 @@
    "experience": "3-5",
    "skills": [
     "Statistics"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-15T18:14:18+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 828,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-dubai-uae-in-al-ghurair-7-to-12-years-n-cd-49820-jid-151226000222",
-   "role": "Senior Data Scientist Al Ghurair Investment LLC",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": "7-12",
-   "skills": [
-    "Machine Learning"
    ],
    "posted_at": null,
    "fetched_at": "2026-12-15T18:14:18+00:00",
@@ -302,6 +279,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-14T06:16:16+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 828,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-dubai-uae-in-al-ghurair-7-to-12-years-n-cd-49820-jid-151226000222",
+   "role": "Senior Data Scientist Al Ghurair Investment LLC",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "7-12",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T18:14:18+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -853,6 +851,30 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 928,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
+   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T18:17:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 96,
@@ -1756,6 +1778,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "borderlessdevs.com"
+  },
+  {
+   "id": 924,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/2250422982087452143",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "DeepLight AI",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-11",
+   "fetched_at": "2026-12-18T18:17:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "jobsbylevel.com"
   },
   {
    "id": 92,

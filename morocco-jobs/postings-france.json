@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T00:21:03Z",
- "count": 386,
+ "updated_at": "2026-12-19T06:22:09Z",
+ "count": 389,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -51,29 +51,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
-  },
-  {
-   "id": 419,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/data-scientist-f-h_paris",
-   "role": "Data Scientist () - Ingénieur Statisticien Risque de Crédit - Crédit Mutuel Alliance Fédérale - CDI",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": "5",
-   "skills": [
-    "Statistics"
-   ],
-   "posted_at": "2026-11-25",
-   "fetched_at": "2026-12-06T00:10:10+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 518,
@@ -488,6 +465,27 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 419,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/credit-mutuel-alliance-federale/jobs/data-scientist-f-h_paris",
+   "role": "Data Scientist () - Ingénieur Statisticien Risque de Crédit - Crédit Mutuel Alliance Fédérale - CDI",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": "5",
+   "skills": [],
+   "posted_at": "2026-11-25",
+   "fetched_at": "2026-12-06T00:10:10+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
+  },
+  {
    "id": 430,
    "source": "apec",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179807740W",
@@ -759,27 +757,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 922,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179944055W",
-   "role": "Data Scientist confirmé / senior  Lyon 02 - 69",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": "3+",
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-18T18:12:49+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
   },
   {
    "id": 137,
@@ -2131,6 +2108,33 @@
    "origin_site": "hellowork.com"
   },
   {
+   "id": 922,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179944055W",
+   "role": "Data Scientist confirmé / senior  Lyon 02 - 69",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python",
+    "R",
+    "Machine Learning",
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T18:12:49+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 932,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/85315366.html",
@@ -2145,6 +2149,29 @@
    ],
    "posted_at": "2026-12-10",
    "fetched_at": "2026-12-19T00:09:49+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
+  },
+  {
+   "id": 939,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86597353.html",
+   "role": "Offre Emploi Stage Data Scientist Schiltigheim (67)",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Python"
+   ],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-19T06:10:51+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -5125,7 +5152,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": null,
+   "posted_at": "2026-12-17",
    "fetched_at": "2026-12-03T12:08:59+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -8284,6 +8311,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 937,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179971337W",
+   "role": "Lead Data Scientist Recherche Opérationnelle",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-10",
+   "fetched_at": "2026-12-19T06:10:51+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
+   "id": 938,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86392451.html",
+   "role": "Data Scientist  BRED Banque Populaire",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-19T06:10:51+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
   }
  ]
 }

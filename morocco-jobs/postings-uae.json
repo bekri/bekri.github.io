@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T12:21:31Z",
- "count": 130,
+ "updated_at": "2026-12-19T18:23:24Z",
+ "count": 131,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -99,29 +99,6 @@
    "origin_site": "naukrigulf.com"
   },
   {
-   "id": 935,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4501151143/",
-   "role": "Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "ALEC FITOUT",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": "3+",
-   "skills": [
-    "Power BI"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-19T00:14:32+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
-  },
-  {
    "id": 936,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4491642481/",
@@ -146,6 +123,30 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 962,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/commercial-data-analyst-75698869/",
+   "role": "Commercial Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Combuzz",
+   "city": "Ras Al Khaimah",
+   "country": "United Arab Emirates",
+   "experience": "3-5",
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-19T18:16:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 65,
@@ -337,6 +338,27 @@
    "origin_site": "naukrigulf.com"
   },
   {
+   "id": 787,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-scientist-75660598/",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Etihad Airways",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": "5-7",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T00:15:22+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 828,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-dubai-uae-in-al-ghurair-7-to-12-years-n-cd-49820-jid-151226000222",
@@ -356,6 +378,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 963,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/financial-data-analyst-5517341/",
+   "role": "Financial Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Samcom Electronics LLC",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": "3-5",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-19T18:16:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 54,
@@ -1723,27 +1766,6 @@
    "origin_site": "edarabia.com"
   },
   {
-   "id": 770,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/-4877814501366725827",
-   "role": "Data Scientist",
-   "role_family": "Data Scientist",
-   "company_name": "Etihad Airways",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-14",
-   "fetched_at": "2026-12-14T12:14:02+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "jobsbylevel.com"
-  },
-  {
    "id": 796,
    "source": "jooble",
    "url": "https://ae.jooble.org/desc/3690133356480245671",
@@ -2605,27 +2627,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 787,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/uae/jobs/data-scientist-75660598/",
-   "role": "Data Scientist في شركة Etihad Airways - أبو ظبي - بيت.كوم",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-15T00:15:22+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 799,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/data-scientist-665914",
@@ -2792,6 +2793,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 935,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501151143/",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "ALEC FITOUT",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-19T00:14:32+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 951,

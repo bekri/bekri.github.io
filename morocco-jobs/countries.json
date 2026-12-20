@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "countries": [
   {
    "name": "Morocco",
@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 395,
-   "records": 415,
+   "postings": 400,
+   "records": 420,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 395,
+   "with_url": 400,
    "roles": {
-    "Data Scientist": 194,
-    "Data Analyst": 201
+    "Data Scientist": 196,
+    "Data Analyst": 204
    },
    "cities": [
     [
@@ -127,10 +127,10 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 56,
-    "linkedin": 91,
+    "apec": 58,
+    "linkedin": 92,
     "welcometothejungle": 80,
-    "hellowork": 80,
+    "hellowork": 82,
     "jooble": 72,
     "francetravail": 6
    },
@@ -186,11 +186,11 @@
      2
     ],
     [
-     "Ras Al Khaimah",
+     "Ajman",
      1
     ],
     [
-     "Ajman",
+     "Ras Al Khaimah",
      1
     ]
    ],
@@ -202,10 +202,10 @@
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 30,
+   "with_skills": 31,
    "skills": {
     "SQL": 7,
-    "Power BI": 2,
+    "Power BI": 3,
     "Python": 8,
     "Excel": 4,
     "DAX": 0,
@@ -231,19 +231,19 @@
   },
   {
    "name": "Saudi Arabia",
-   "postings": 78,
+   "postings": 77,
    "records": 101,
    "held_for_review": 1,
    "too_old": 0,
-   "with_url": 78,
+   "with_url": 77,
    "roles": {
     "Data Scientist": 37,
-    "Data Analyst": 41
+    "Data Analyst": 40
    },
    "cities": [
     [
      "Riyadh",
-     41
+     40
     ],
     [
      "Al Khobar",
@@ -272,24 +272,24 @@
    ],
    "sources": {
     "naukrigulf": 10,
-    "bayt": 18,
+    "bayt": 17,
     "jooble": 30,
     "indeed": 2,
     "linkedin": 16,
     "gulftalent": 2
    },
-   "with_skills": 18,
+   "with_skills": 17,
    "skills": {
-    "SQL": 8,
+    "SQL": 7,
     "Power BI": 2,
-    "Python": 10,
+    "Python": 9,
     "Excel": 1,
     "DAX": 0,
     "Tableau": 2,
     "R": 0,
     "Spark": 0,
     "Machine Learning": 5,
-    "Statistics": 7,
+    "Statistics": 6,
     "Pandas": 4,
     "Azure": 0,
     "AWS": 0,
@@ -297,11 +297,11 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 16,
+   "experience_stated": 14,
    "experience": {
     "0-1": 1,
     "2-3": 6,
-    "4-5": 7,
+    "4-5": 5,
     "6+": 2
    }
   }

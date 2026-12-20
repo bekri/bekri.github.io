@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 406,
-   "records": 426,
+   "postings": 411,
+   "records": 432,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 406,
+   "with_url": 411,
    "roles": {
-    "Data Scientist": 199,
-    "Data Analyst": 207
+    "Data Scientist": 200,
+    "Data Analyst": 211
    },
    "cities": [
     [
@@ -127,27 +127,27 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 62,
+    "apec": 64,
     "linkedin": 92,
-    "welcometothejungle": 81,
-    "hellowork": 82,
+    "welcometothejungle": 82,
+    "hellowork": 84,
     "jooble": 72,
     "francetravail": 7
    },
    "with_skills": 71,
    "skills": {
-    "SQL": 25,
-    "Power BI": 16,
-    "Python": 23,
-    "Excel": 0,
+    "SQL": 24,
+    "Power BI": 15,
+    "Python": 22,
+    "Excel": 1,
     "DAX": 1,
     "Tableau": 2,
     "R": 4,
-    "Spark": 2,
+    "Spark": 1,
     "Machine Learning": 23,
     "Statistics": 10,
     "Pandas": 3,
-    "Azure": 2,
+    "Azure": 1,
     "AWS": 1,
     "ETL": 0,
     "Looker": 0,
@@ -156,8 +156,8 @@
    "experience_stated": 38,
    "experience": {
     "0-1": 2,
-    "2-3": 16,
-    "4-5": 17,
+    "2-3": 15,
+    "4-5": 18,
     "6+": 3
    }
   },
@@ -297,12 +297,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 15,
+   "experience_stated": 14,
    "experience": {
     "0-1": 1,
     "2-3": 6,
     "4-5": 5,
-    "6+": 3
+    "6+": 2
    }
   }
  ]

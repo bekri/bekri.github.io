@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:24:15Z",
+ "updated_at": "2026-12-20T06:23:49Z",
  "count": 131,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
@@ -51,29 +51,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 486,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/",
-   "role": "Data Analyst | Al-Futtaim Automotive | Abu Dhabi",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": "3+",
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-07T12:14:56+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   },
   {
    "id": 827,
@@ -146,6 +123,30 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 962,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/commercial-data-analyst-75698869/",
+   "role": "Commercial Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Combuzz",
+   "city": "Ras Al Khaimah",
+   "country": "United Arab Emirates",
+   "experience": "3-5",
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-19T18:16:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 65,
@@ -872,6 +873,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 486,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/uae-national-data-analyst-al-futtaim-automotive-abu-dhabi-5516507/",
+   "role": "Data Analyst | Al-Futtaim Automotive | Abu Dhabi",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T12:14:56+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 609,
@@ -2316,10 +2340,10 @@
   {
    "id": 551,
    "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-market-planning-75594985/",
-   "role": "Data Analyst Market Planning",
+   "url": "https://www.bayt.com/ar/uae/jobs/data-analyst-market-planning-75594985/",
+   "role": "Data Analyst Market Planning - Nord Anglia Education",
    "role_family": "Data Analyst",
-   "company_name": "Nord Anglia Education",
+   "company_name": null,
    "city": null,
    "country": "United Arab Emirates",
    "experience": null,
@@ -2816,27 +2840,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 962,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/commercial-data-analyst-75698869/",
-   "role": "Commercial Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "Combuzz",
-   "city": "Ras Al Khaimah",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-19T18:16:45+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   }
  ]
 }

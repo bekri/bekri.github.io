@@ -4,7 +4,7 @@
   {
    "name": "Morocco",
    "postings": 192,
-   "records": 257,
+   "records": 258,
    "held_for_review": 0,
    "too_old": 0,
    "with_url": 192,
@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 400,
-   "records": 420,
+   "postings": 406,
+   "records": 426,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 400,
+   "with_url": 406,
    "roles": {
-    "Data Scientist": 196,
-    "Data Analyst": 204
+    "Data Scientist": 199,
+    "Data Analyst": 207
    },
    "cities": [
     [
      "Paris",
-     141
+     142
     ],
     [
      "Lille",
@@ -127,14 +127,14 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 58,
+    "apec": 62,
     "linkedin": 92,
-    "welcometothejungle": 80,
+    "welcometothejungle": 81,
     "hellowork": 82,
     "jooble": 72,
-    "francetravail": 6
+    "francetravail": 7
    },
-   "with_skills": 70,
+   "with_skills": 71,
    "skills": {
     "SQL": 25,
     "Power BI": 16,
@@ -156,15 +156,15 @@
    "experience_stated": 38,
    "experience": {
     "0-1": 2,
-    "2-3": 17,
-    "4-5": 16,
+    "2-3": 16,
+    "4-5": 17,
     "6+": 3
    }
   },
   {
    "name": "United Arab Emirates",
    "postings": 131,
-   "records": 157,
+   "records": 158,
    "held_for_review": 3,
    "too_old": 0,
    "with_url": 131,
@@ -186,11 +186,11 @@
      2
     ],
     [
-     "Ajman",
+     "Ras Al Khaimah",
      1
     ],
     [
-     "Ras Al Khaimah",
+     "Ajman",
      1
     ]
    ],
@@ -202,11 +202,11 @@
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 31,
+   "with_skills": 32,
    "skills": {
-    "SQL": 7,
+    "SQL": 8,
     "Power BI": 3,
-    "Python": 8,
+    "Python": 9,
     "Excel": 4,
     "DAX": 0,
     "Tableau": 1,
@@ -297,12 +297,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 14,
+   "experience_stated": 15,
    "experience": {
     "0-1": 1,
     "2-3": 6,
     "4-5": 5,
-    "6+": 2
+    "6+": 3
    }
   }
  ]

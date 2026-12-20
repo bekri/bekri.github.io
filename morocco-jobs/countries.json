@@ -82,13 +82,13 @@
   },
   {
    "name": "France",
-   "postings": 411,
-   "records": 432,
+   "postings": 412,
+   "records": 433,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 411,
+   "with_url": 412,
    "roles": {
-    "Data Scientist": 200,
+    "Data Scientist": 201,
     "Data Analyst": 211
    },
    "cities": [
@@ -127,26 +127,26 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 64,
+    "apec": 65,
     "linkedin": 92,
     "welcometothejungle": 82,
     "hellowork": 84,
     "jooble": 72,
     "francetravail": 7
    },
-   "with_skills": 71,
+   "with_skills": 72,
    "skills": {
-    "SQL": 24,
+    "SQL": 25,
     "Power BI": 15,
     "Python": 22,
     "Excel": 1,
     "DAX": 1,
     "Tableau": 2,
-    "R": 4,
+    "R": 3,
     "Spark": 1,
-    "Machine Learning": 23,
+    "Machine Learning": 22,
     "Statistics": 10,
-    "Pandas": 3,
+    "Pandas": 2,
     "Azure": 1,
     "AWS": 1,
     "ETL": 0,
@@ -163,19 +163,19 @@
   },
   {
    "name": "United Arab Emirates",
-   "postings": 131,
-   "records": 158,
+   "postings": 132,
+   "records": 159,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 131,
+   "with_url": 132,
    "roles": {
-    "Data Scientist": 60,
+    "Data Scientist": 61,
     "Data Analyst": 71
    },
    "cities": [
     [
      "Dubai",
-     60
+     61
     ],
     [
      "Abu Dhabi",
@@ -195,7 +195,7 @@
     ]
    ],
    "sources": {
-    "linkedin": 21,
+    "linkedin": 22,
     "naukrigulf": 18,
     "bayt": 23,
     "jooble": 53,

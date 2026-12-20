@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T06:23:49Z",
- "count": 131,
+ "updated_at": "2026-12-20T18:25:03Z",
+ "count": 132,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -2833,6 +2833,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-19T12:14:51+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 991,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4497971343/",
+   "role": "Data Scientist في Apparel Group",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-20T18:18:09+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

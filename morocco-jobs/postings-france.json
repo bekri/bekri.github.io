@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:23:47Z",
+ "updated_at": "2026-12-21T12:22:49Z",
  "count": 413,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
@@ -805,27 +805,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 922,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179944055W",
-   "role": "Data Scientist confirmé / senior  Lyon 02 - 69",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": "3+",
-   "skills": [],
-   "posted_at": "2026-12-07",
-   "fetched_at": "2026-12-18T18:12:49+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 137,
    "source": "indeed",
    "url": "https://fr.indeed.com/viewjob?jk=993e9af3c9cfbc03",
@@ -959,7 +938,7 @@
     "Power BI",
     "Python"
    ],
-   "posted_at": "2026-12-18",
+   "posted_at": "2026-12-20",
    "fetched_at": "2026-12-03T18:10:49+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -2153,6 +2132,29 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 887,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179893350W",
+   "role": "DATA ANALYST (Analyste de données)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": "2026-11-27",
+   "fetched_at": "2026-12-18T00:12:04+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 888,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86034851.html",
@@ -2197,6 +2199,33 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
+  },
+  {
+   "id": 922,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179944055W",
+   "role": "Data Scientist confirmé / senior  Lyon 02 - 69",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python",
+    "R",
+    "Machine Learning",
+    "Pandas"
+   ],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-18T18:12:49+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   },
   {
    "id": 932,
@@ -2929,7 +2958,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-19",
+   "posted_at": "2026-12-21",
    "fetched_at": "2026-12-02T12:55:46+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -3559,7 +3588,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-16",
+   "posted_at": "2026-12-21",
    "fetched_at": "2026-12-16T18:12:16+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -8335,27 +8364,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 887,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179893350W",
-   "role": "DATA ANALYST (Analyste de données)",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-27",
-   "fetched_at": "2026-12-18T00:12:04+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
   },
   {
    "id": 901,

@@ -134,29 +134,29 @@
     "jooble": 72,
     "francetravail": 7
    },
-   "with_skills": 71,
+   "with_skills": 73,
    "skills": {
-    "SQL": 24,
-    "Power BI": 15,
-    "Python": 21,
+    "SQL": 25,
+    "Power BI": 16,
+    "Python": 22,
     "Excel": 1,
     "DAX": 1,
     "Tableau": 2,
-    "R": 3,
+    "R": 4,
     "Spark": 1,
-    "Machine Learning": 22,
+    "Machine Learning": 23,
     "Statistics": 10,
-    "Pandas": 2,
+    "Pandas": 3,
     "Azure": 1,
     "AWS": 1,
     "ETL": 0,
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 38,
+   "experience_stated": 37,
    "experience": {
     "0-1": 2,
-    "2-3": 16,
+    "2-3": 15,
     "4-5": 17,
     "6+": 3
    }
@@ -186,27 +186,27 @@
      2
     ],
     [
-     "Ras Al Khaimah",
+     "Ajman",
      1
     ],
     [
-     "Ajman",
+     "Ras Al Khaimah",
      1
     ]
    ],
    "sources": {
     "linkedin": 22,
     "naukrigulf": 18,
-    "bayt": 23,
     "jooble": 54,
+    "bayt": 23,
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 32,
+   "with_skills": 31,
    "skills": {
-    "SQL": 8,
+    "SQL": 7,
     "Power BI": 3,
-    "Python": 9,
+    "Python": 8,
     "Excel": 4,
     "DAX": 0,
     "Tableau": 1,
@@ -221,24 +221,24 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 18,
+   "experience_stated": 17,
    "experience": {
     "0-1": 2,
-    "2-3": 10,
+    "2-3": 9,
     "4-5": 4,
     "6+": 2
    }
   },
   {
    "name": "Saudi Arabia",
-   "postings": 78,
-   "records": 103,
+   "postings": 79,
+   "records": 104,
    "held_for_review": 1,
    "too_old": 0,
-   "with_url": 78,
+   "with_url": 79,
    "roles": {
     "Data Scientist": 37,
-    "Data Analyst": 41
+    "Data Analyst": 42
    },
    "cities": [
     [
@@ -271,16 +271,16 @@
     ]
    ],
    "sources": {
-    "naukrigulf": 10,
+    "naukrigulf": 11,
     "bayt": 17,
     "jooble": 30,
     "indeed": 2,
     "linkedin": 17,
     "gulftalent": 2
    },
-   "with_skills": 17,
+   "with_skills": 16,
    "skills": {
-    "SQL": 7,
+    "SQL": 6,
     "Power BI": 2,
     "Python": 9,
     "Excel": 1,
@@ -297,11 +297,11 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 15,
+   "experience_stated": 16,
    "experience": {
     "0-1": 1,
     "2-3": 6,
-    "4-5": 5,
+    "4-5": 6,
     "6+": 3
    }
   }

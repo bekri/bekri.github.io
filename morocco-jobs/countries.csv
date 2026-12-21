@@ -35,12 +35,12 @@ Morocco,city,Tanger,3
 Morocco,city,Agadir,2
 Morocco,city,Salé,2
 Morocco,city,Meknès,1
-France,total,all,413
-France,roles,Data Scientist,201
-France,roles,Data Analyst,212
-France,skills,SQL,25
-France,skills,Power BI,16
-France,skills,Python,22
+France,total,all,419
+France,roles,Data Scientist,204
+France,roles,Data Analyst,215
+France,skills,SQL,26
+France,skills,Power BI,17
+France,skills,Python,23
 France,skills,Excel,1
 France,skills,DAX,1
 France,skills,Tableau,2
@@ -55,15 +55,15 @@ France,skills,ETL,0
 France,skills,Looker,0
 France,skills,SAS,1
 France,experience,0-1,2
-France,experience,2-3,15
+France,experience,2-3,16
 France,experience,4-5,17
 France,experience,6+,3
 France,sources,indeed,10
-France,sources,apec,66
+France,sources,apec,67
 France,sources,welcometothejungle,82
 France,sources,linkedin,92
-France,sources,hellowork,84
-France,sources,jooble,72
+France,sources,hellowork,86
+France,sources,jooble,75
 France,sources,francetravail,7
 France,city,Paris,142
 France,city,Lille,12
@@ -73,9 +73,9 @@ France,city,Lyon,10
 France,city,Marseille,8
 France,city,Courbevoie,7
 France,city,Nantes,7
-United Arab Emirates,total,all,133
+United Arab Emirates,total,all,134
 United Arab Emirates,roles,Data Scientist,62
-United Arab Emirates,roles,Data Analyst,71
+United Arab Emirates,roles,Data Analyst,72
 United Arab Emirates,skills,SQL,7
 United Arab Emirates,skills,Power BI,3
 United Arab Emirates,skills,Python,8
@@ -93,20 +93,20 @@ United Arab Emirates,skills,ETL,0
 United Arab Emirates,skills,Looker,0
 United Arab Emirates,skills,SAS,0
 United Arab Emirates,experience,0-1,2
-United Arab Emirates,experience,2-3,9
+United Arab Emirates,experience,2-3,10
 United Arab Emirates,experience,4-5,4
 United Arab Emirates,experience,6+,2
 United Arab Emirates,sources,linkedin,22
 United Arab Emirates,sources,naukrigulf,18
-United Arab Emirates,sources,jooble,54
 United Arab Emirates,sources,bayt,23
+United Arab Emirates,sources,jooble,55
 United Arab Emirates,sources,gulftalent,5
 United Arab Emirates,sources,indeed,11
-United Arab Emirates,city,Dubai,61
+United Arab Emirates,city,Dubai,62
 United Arab Emirates,city,Abu Dhabi,28
 United Arab Emirates,city,Sharjah,2
-United Arab Emirates,city,Ajman,1
 United Arab Emirates,city,Ras Al Khaimah,1
+United Arab Emirates,city,Ajman,1
 Saudi Arabia,total,all,79
 Saudi Arabia,roles,Data Scientist,37
 Saudi Arabia,roles,Data Analyst,42

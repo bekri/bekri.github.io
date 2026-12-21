@@ -35,19 +35,19 @@ Morocco,city,Tanger,3
 Morocco,city,Agadir,2
 Morocco,city,Salé,2
 Morocco,city,Meknès,1
-France,total,all,412
+France,total,all,413
 France,roles,Data Scientist,201
-France,roles,Data Analyst,211
-France,skills,SQL,25
+France,roles,Data Analyst,212
+France,skills,SQL,24
 France,skills,Power BI,15
-France,skills,Python,22
+France,skills,Python,21
 France,skills,Excel,1
 France,skills,DAX,1
 France,skills,Tableau,2
 France,skills,R,3
 France,skills,Spark,1
 France,skills,Machine Learning,22
-France,skills,Statistics,10
+France,skills,Statistics,9
 France,skills,Pandas,2
 France,skills,Azure,1
 France,skills,AWS,1
@@ -55,11 +55,11 @@ France,skills,ETL,0
 France,skills,Looker,0
 France,skills,SAS,1
 France,experience,0-1,2
-France,experience,2-3,15
+France,experience,2-3,16
 France,experience,4-5,18
 France,experience,6+,3
 France,sources,indeed,10
-France,sources,apec,65
+France,sources,apec,66
 France,sources,linkedin,92
 France,sources,welcometothejungle,82
 France,sources,hellowork,84

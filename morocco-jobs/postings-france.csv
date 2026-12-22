@@ -1,6 +1,5 @@
 ﻿id,source,url,role,role_family,company_name,city,country,experience,skills,posted_at,fetched_at,employment_type,work_mode,salary_min,salary_max,salary_currency,education,origin_site
 139,indeed,https://fr.indeed.com/viewjob?jk=6963385260e29c03,"Data Analyst / Data Scientist Senior – Python, SQL, Dataiku, Power BI () (IT) / Freelance",Data Scientist,Octopus Group,Paris,France,5+,"SQL, Power BI, Python",2026-12-01,2026-12-01T23:33:20+00:00,Indépendant / freelance,,,,,,fr.indeed.com
-294,jooble,https://fr.jooble.org/desc/2045723995543587920,"Data Analyst Senior / Analytics Engineer  | Python, SQL, Power BI",Data Analyst,Mixity (Groupe Impulse),Paris,France,5,"SQL, Power BI, Python",2026-12-20,2026-12-03T18:10:49+00:00,Temps plein,,,,,,handicap-job.com
 233,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179715370W,Consultant Data scientist / AI Applied Engineer,Data Scientist,,,France,5+,"Python, Machine Learning",2026-11-05,2026-12-03T00:13:40+00:00,,,,,,,apec.fr
 518,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179788666W,Ingénieur IA - Data Scientist #Défense&Compétences,Data Scientist,,,France,3+,Python,,2026-12-08T06:11:27+00:00,,,,,,,apec.fr
 574,linkedin,https://www.linkedin.com/jobs/view/4497412811/,Data Scientist,Data Scientist,Consort Group,Paris,France,3+,Machine Learning,2026-12-08,2026-12-09T12:09:23+00:00,,,,,,,linkedin.com
@@ -13,7 +12,6 @@
 198,welcometothejungle,https://www.welcometothejungle.com/fr/companies/ministere-de-la-culture/jobs/data-scientist-h-f_paris,Data scientist  - Ministère de la Culture - CDI,Data Scientist,,Paris,France,3+,,2026-11-18,2026-12-02T12:56:09+00:00,,,,,,,welcometothejungle.com
 201,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179870580W,Data Analyst,Data Analyst,,,France,3,,2026-11-25,2026-12-02T12:56:09+00:00,,,,,,,apec.fr
 223,linkedin,https://www.linkedin.com/jobs/view/4487146078/,Data Scientist (),Data Scientist,MP DATA,Lille,France,1+,,2026-11-09,2026-12-03T00:13:40+00:00,,,,,,,linkedin.com
-225,welcometothejungle,https://www.welcometothejungle.com/fr/companies/evaneos/jobs/product-data-analyst_paris_EVANE_1ZA22ZM,Product Data Analyst - Evaneos - CDI,Data Analyst,,Paris,France,3,,,2026-12-03T00:13:40+00:00,,,,,,,welcometothejungle.com
 228,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179859891W,Offre d`emploi Data Analyst  Paris 13 - 75,Data Analyst,,,France,3+,,,2026-12-03T00:13:40+00:00,,,,,,,apec.fr
 231,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179882147W,Offre d`emploi Senior Data Scientist  Paris 12 - 75,Data Scientist,,,France,3+,,2026-11-26,2026-12-03T00:13:40+00:00,,,,,,,apec.fr
 234,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179856128W,Actuaire - Data Scientist - Prévoyance Collective,Data Scientist,,,France,3,,,2026-12-03T00:13:40+00:00,,,,,,,apec.fr
@@ -45,6 +43,7 @@
 4,jooble,https://fr.jooble.org/desc/3819406111627871266,Consultant(e) Senior Data Analyst / Engineer - Expertise GCP & DBT (),Data Analyst,ALTEN,Boulogne-Billancourt,France,,dbt,2026-11-06,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
 9,jooble,https://fr.jooble.org/desc/4222140881389430983,Data Analyst Finance - SQL / Snowflake / Qlik Sense (),Data Analyst,CITECH,Marseille,France,,"SQL, Snowflake, Qlik Sense",2026-11-25,2026-12-01T21:25:51+00:00,,,,,,,smartrecruiters.com
 27,jooble,https://fr.jooble.org/desc/-6233637562206418279,Data Scientist & Analytics Engineer,Data Scientist,Ledger,Paris,France,,"Tableau, dbt",2026-11-25,2026-12-01T21:25:51+00:00,Temps plein,,,,,,neuralroles.com
+294,jooble,https://fr.jooble.org/desc/2045723995543587920,"Data Analyst Senior / Analytics Engineer  | Python, SQL, Power BI",Data Analyst,Mixity (Groupe Impulse),Paris,France,,"SQL, Power BI, Python",2026-12-20,2026-12-03T18:10:49+00:00,Temps plein,,,,,,handicap-job.com
 820,jooble,https://fr.jooble.org/desc/-7368679054899033694,Data Analyst Media / Data Scientist - Client Luxe (),Data Scientist,Labelium,Paris,France,,BigQuery,2026-12-15,2026-12-15T18:09:05+00:00,Temps plein,,,,,,neuralroles.com
 910,jooble,https://fr.jooble.org/desc/-7180520151693901945,"Data Analyst / Analytics Engineer () : dbt, SQL, Power BI & IA",Data Analyst,Consultaas,Paris,France,,"SQL, Power BI, dbt",2026-12-17,2026-12-18T12:12:03+00:00,,,,,,,taleez.com
 38,welcometothejungle,https://www.welcometothejungle.com/en/companies/thales/jobs/data-analyst-experimente-h-f_lyon,Data Analyst expérimenté () - Thales - Permanent,Data Analyst,,Lyon,France,,Power BI,2026-11-10,2026-12-01T21:26:14+00:00,,,,,,,welcometothejungle.com
@@ -99,8 +98,10 @@
 932,hellowork,https://www.hellowork.com/fr-fr/emplois/85315366.html,Data Analyst  LHH Recruitment Solutions,Data Analyst,,,France,,Tableau,2026-12-10,2026-12-19T00:09:49+00:00,,,,,,,hellowork.com
 939,hellowork,https://www.hellowork.com/fr-fr/emplois/86597353.html,Offre Emploi Stage Data Scientist Schiltigheim (67),Data Scientist,,,France,,Python,2026-12-17,2026-12-19T06:10:51+00:00,,,,,,,hellowork.com
 979,welcometothejungle,https://www.welcometothejungle.com/fr/companies/allianz/jobs/analyste-de-marche-data-analyst-h-f-stage_puteaux_AF_j0WyA0m,Analyste de marché / Data analyst () - Stage,Data Analyst,,Puteaux,France,,Excel,,2026-12-20T12:09:11+00:00,,,,,,,welcometothejungle.com
+980,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179953544W,Offre d`emploi Business Data Analyst  Blagnac - 31,Data Analyst,,,France,,Python,,2026-12-20T12:09:11+00:00,,,,,,,apec.fr
 1011,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179915515W,AMOA Finance - Data Analyst Power Bi - Pau,Data Analyst,,,France,,Power BI,2026-12-01,2026-12-21T18:11:44+00:00,,,,,,,apec.fr
 1012,hellowork,https://www.hellowork.com/fr-fr/emplois/86685711.html,Data Analyst - Power Bi,Data Analyst,,,France,,Power BI,,2026-12-21T18:11:44+00:00,,,,,,,hellowork.com
+1041,linkedin,https://www.linkedin.com/jobs/view/4504071908/,Data Scientist -,Data Scientist,MP DATA,Boulogne-Billancourt,France,,Statistics,,2026-12-22T12:10:17+00:00,,,,,,,linkedin.com
 132,indeed,https://fr.indeed.com/viewjob?jk=e07fe8561ee08508,Data analyst () - Assurances de biens,Data Analyst,Crédit Mutuel Alliance Fédérale,Strasbourg,France,,,2026-12-01,2026-12-01T23:33:20+00:00,CDI,,,,,,fr.indeed.com
 133,indeed,https://fr.indeed.com/viewjob?jk=9e7138103fea860d,Data analyst (),Data Analyst,Crédit Mutuel Alliance Fédérale,Paris,France,,,2026-12-01,2026-12-01T23:33:20+00:00,CDI,,,,,,fr.indeed.com
 134,indeed,https://fr.indeed.com/viewjob?jk=e0bda2fda1825317,Data Analyst – Expert ELK – N4,Data Analyst,KEONI CONSULTING,Paris,France,,,2026-12-01,2026-12-01T23:33:20+00:00,,,,,,,fr.indeed.com
@@ -149,7 +150,7 @@
 586,jooble,https://fr.jooble.org/desc/-549455616615147222,DATA SCIENTIST EN CHARGE DE LA DOCUMENTION DES DONNÉES DEPP C3,Data Scientist,,Paris,France,,,2026-12-09,2026-12-09T18:09:34+00:00,,,,,,,place-emploi-public.gouv.fr
 690,jooble,https://fr.jooble.org/desc/4459512777531215796,Stage - Investment Strategy and Financial Data Analyst,Data Analyst,,Paris,France,,,2026-12-01,2026-12-12T12:10:22+00:00,,,,,,,studentjob.fr
 691,jooble,https://fr.jooble.org/desc/3523214649433313581,Data Analyst / BI Developer,Data Analyst,Orange SA,Marseille,France,,,2026-09-24,2026-12-12T12:10:22+00:00,Temps plein,,,,,,icims.com
-706,jooble,https://fr.jooble.org/desc/-3826998621258083490,Senior Consultant - Product Data Scientist (),Data Scientist,Forums Talents Handicap,Nanterre,France,,,2026-12-21,2026-12-12T18:09:33+00:00,Temps plein,,,,,,handicap-job.com
+706,jooble,https://fr.jooble.org/desc/-3826998621258083490,Senior Consultant - Product Data Scientist (),Data Scientist,Forums Talents Handicap,Nanterre,France,,,2026-12-22,2026-12-12T18:09:33+00:00,Temps plein,,,,,,handicap-job.com
 733,jooble,https://fr.jooble.org/desc/8434123566295158343,STAGE - Analyste de données marketing -,Data Analyst,Bpifrance.io,Paris,France,,,2026-12-12,2026-12-13T12:09:25+00:00,,,,,,,tekkit.io
 801,jooble,https://fr.jooble.org/desc/4196866010525199353,Senior Consultant.e - Data Scientist (),Data Scientist,Wavestone,Puteaux,France,,,2026-12-15,2026-12-15T12:11:21+00:00,Temps plein,,,,,,neuralroles.com
 802,jooble,https://fr.jooble.org/desc/-1863137142261830165,Data Scientist / AI Engineer (),Data Scientist,W HUB,Lille,France,,,2026-12-15,2026-12-15T12:11:21+00:00,"Temps plein, Intérimaire",,,,,,talentdetection.com
@@ -233,6 +234,7 @@
 204,hellowork,https://www.hellowork.com/fr-fr/emplois/85850925.html,CDI - Data Scientist  Canal Plus,Data Scientist,,,France,,,,2026-12-02T12:56:09+00:00,,,,,,,hellowork.com
 222,linkedin,https://www.linkedin.com/jobs/view/4492289900/,Online Data Analyst - French speakers,Data Analyst,,,France,,,2026-11-29,2026-12-03T00:13:40+00:00,,,,,,,linkedin.com
 224,linkedin,https://www.linkedin.com/jobs/view/4488537903/,Data Scientist () - stage,Data Scientist,AXA en France,Nanterre,France,,,2026-11-12,2026-12-03T00:13:40+00:00,,,,,,,linkedin.com
+225,welcometothejungle,https://www.welcometothejungle.com/fr/companies/evaneos/jobs/product-data-analyst_paris_EVANE_1ZA22ZM,Product Data Analyst - Evaneos - CDI,Data Analyst,,Paris,France,,,,2026-12-03T00:13:40+00:00,,,,,,,welcometothejungle.com
 226,welcometothejungle,https://www.welcometothejungle.com/en/companies/pass-culture/jobs/data-scientist-ai-engineer_paris,Data Scientist / AI Engineer - pass Culture - Permanent,Data Scientist,,Paris,France,,,2026-11-12,2026-12-03T00:13:40+00:00,,,,,,,welcometothejungle.com
 227,welcometothejungle,https://www.welcometothejungle.com/fr/companies/axa/jobs/data-scientist-tarification-iard-f-h_nanterre_y4gsrxwj,Data Scientist tarification IARD () - AXA - CDI,Data Scientist,,Nanterre,France,,,2026-11-25,2026-12-03T00:13:40+00:00,,,,,,,welcometothejungle.com
 232,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179824474W,Offre d`emploi Lead Data Scientist  Paris 12 - 75,Data Scientist,,,France,,,2026-11-17,2026-12-03T00:13:40+00:00,,,,,,,apec.fr
@@ -413,7 +415,6 @@
 973,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179968615W,Offre d`emploi DATA SCIENTIST  92 ok  Gennevilliers,Data Scientist,,,France,,,2026-12-10,2026-12-20T06:12:28+00:00,,,,,,,apec.fr
 974,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180010272W,Offre de stage STAGE - Data Scientist  Paris 06 - 75,Data Scientist,,,France,,,2026-12-17,2026-12-20T06:12:28+00:00,,,,,,,apec.fr
 975,francetravail,https://candidat.francetravail.fr/offres/recherche/detail/217KQWP,Offre d'emploi Consultant data scientist () - 75,Data Scientist,,,France,,,2026-12-20,2026-12-20T06:12:28+00:00,,,,,,,candidat.francetravail.fr
-980,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179953544W,Offre d`emploi Business Data Analyst  Blagnac - 31,Data Analyst,,,France,,,,2026-12-20T12:09:11+00:00,,,,,,,apec.fr
 981,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180013241W,STAGE - Data Scientist Santé & Prévoyance  Paris 01 - 75,Data Scientist,,,France,,,,2026-12-20T12:09:11+00:00,,,,,,,apec.fr
 982,hellowork,https://www.hellowork.com/fr-fr/emplois/86645747.html,Data Analyst  Manpower France,Data Analyst,,,France,,,,2026-12-20T12:09:11+00:00,,,,,,,hellowork.com
 983,hellowork,https://www.hellowork.com/fr-fr/emplois/86617585.html,Offre Emploi Stage Informatique Data Analyst Toulouse (31),Data Analyst,,,France,,,,2026-12-20T12:09:11+00:00,,,,,,,hellowork.com
@@ -424,3 +425,6 @@
 1020,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179932651W,Offre d`emploi Data analyst  Toulouse - 31,Data Analyst,,,France,,,,2026-12-22T00:11:11+00:00,,,,,,,apec.fr
 1021,hellowork,https://www.hellowork.com/fr-fr/emplois/85786327.html,Data Analyst Business Bilingual  Alveor,Data Analyst,,,France,,,2026-11-23,2026-12-22T00:11:11+00:00,,,,,,,hellowork.com
 1027,apec,https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179984894W,Offre d`emploi Data Analyst FTH & Génie Civil  Lyon 01,Data Analyst,,,France,,,,2026-12-22T06:13:22+00:00,,,,,,,apec.fr
+1040,linkedin,https://www.linkedin.com/jobs/view/4502418707/,Data Analyst Senior,Data Analyst,Oventi,Courbevoie,France,,,,2026-12-22T12:10:17+00:00,,,,,,,linkedin.com
+1043,hellowork,https://www.hellowork.com/fr-fr/emplois/86708393.html,Data Scientist  Muséum Nationel d'Histoire Naturelle,Data Scientist,,,France,,,,2026-12-22T12:10:17+00:00,,,,,,,hellowork.com
+1044,hellowork,https://www.hellowork.com/fr-fr/emplois/86704315.html,Data Scientist Confirmé  Canal Plus,Data Scientist,,Puteaux,France,,,,2026-12-22T12:10:17+00:00,,,,,,,hellowork.com

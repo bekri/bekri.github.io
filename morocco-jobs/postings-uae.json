@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T12:21:22Z",
- "count": 140,
+ "updated_at": "2026-12-22T18:23:43Z",
+ "count": 142,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -123,6 +123,53 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 962,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/commercial-data-analyst-75698869/",
+   "role": "Commercial Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Combuzz",
+   "city": "Ras Al Khaimah",
+   "country": "United Arab Emirates",
+   "experience": "3-5",
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-19T18:16:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 1059,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/sr-data-scientist-ai-ml-personalisation-75708612/",
+   "role": "Sr. Data Scientist (AI/ML) - Personalisation",
+   "role_family": "Data Scientist",
+   "company_name": "Talabat",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": "5+",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T18:16:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 65,
@@ -377,27 +424,6 @@
    "origin_site": "naukrigulf.com"
   },
   {
-   "id": 962,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/commercial-data-analyst-75698869/",
-   "role": "Commercial Data Analyst",
-   "role_family": "Data Analyst",
-   "company_name": "Combuzz",
-   "city": "Ras Al Khaimah",
-   "country": "United Arab Emirates",
-   "experience": "3-5",
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-19T18:16:45+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 963,
    "source": "bayt",
    "url": "https://www.bayt.com/en/uae/jobs/financial-data-analyst-5517341/",
@@ -417,6 +443,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 1060,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/sr-data-scientist-ai-ml-marketplace-75713708/",
+   "role": "Sr. Data Scientist (AI/ML) - Marketplace",
+   "role_family": "Data Scientist",
+   "company_name": "Delivery Hero SE",
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "7+",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T18:16:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 1061,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-and-business-intelligence-analyst-jobs-in-dubai-uae-in-gallega-global-logistics-single-owner-l-l-c-3-to-6-years-n-cd-250414-jid-151226000153",
+   "role": "Full-time On-site Data and Business intelligence Analyst ...",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "5+",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T18:16:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 54,
@@ -868,29 +936,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "edarabia.com"
-  },
-  {
-   "id": 1032,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/-4528467692029081702",
-   "role": "Sr. Data Scientist (AI/ML) - Personalisation",
-   "role_family": "Data Scientist",
-   "company_name": "talabat",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": "2026-12-21",
-   "fetched_at": "2026-12-22T06:17:36+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "smartrecruiters.com"
   },
   {
    "id": 1033,
@@ -2387,7 +2432,7 @@
    "url": "https://www.linkedin.com/jobs/view/4452362869/",
    "role": "Sr. Data Scientist (AI & ML)",
    "role_family": "Data Scientist",
-   "company_name": "talabat",
+   "company_name": "Talabat",
    "city": "Dubai",
    "country": "United Arab Emirates",
    "experience": null,

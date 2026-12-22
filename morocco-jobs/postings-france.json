@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T00:22:23Z",
- "count": 422,
+ "updated_at": "2026-12-22T06:24:32Z",
+ "count": 425,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -27,6 +27,31 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "fr.indeed.com"
+  },
+  {
+   "id": 294,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/2045723995543587920",
+   "role": "Data Analyst Senior / Analytics Engineer  | Python, SQL, Power BI",
+   "role_family": "Data Analyst",
+   "company_name": "Mixity (Groupe Impulse)",
+   "city": "Paris",
+   "country": "France",
+   "experience": "5",
+   "skills": [
+    "SQL",
+    "Power BI",
+    "Python"
+   ],
+   "posted_at": "2026-12-20",
+   "fetched_at": "2026-12-03T18:10:49+00:00",
+   "employment_type": "Temps plein",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "handicap-job.com"
   },
   {
    "id": 233,
@@ -213,6 +238,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "welcometothejungle.com"
+  },
+  {
+   "id": 1028,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179922084W",
+   "role": "Offre d`emploi Data Analyst Senior Tableau  Massy - 91",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": "7+",
+   "skills": [
+    "Tableau"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T06:13:22+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   },
   {
    "id": 198,
@@ -824,6 +872,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 1029,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86698833.html",
+   "role": "Data Analyst Bi  Mitsubishi Electric France",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": "3+",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T06:13:22+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
+  },
+  {
    "id": 137,
    "source": "indeed",
    "url": "https://fr.indeed.com/viewjob?jk=993e9af3c9cfbc03",
@@ -941,31 +1010,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "neuralroles.com"
-  },
-  {
-   "id": 294,
-   "source": "jooble",
-   "url": "https://fr.jooble.org/desc/2045723995543587920",
-   "role": "Data Analyst Senior / Analytics Engineer  | Python, SQL, Power BI",
-   "role_family": "Data Analyst",
-   "company_name": "Mixity (Groupe Impulse)",
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Power BI",
-    "Python"
-   ],
-   "posted_at": "2026-12-20",
-   "fetched_at": "2026-12-03T18:10:49+00:00",
-   "employment_type": "Temps plein",
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "handicap-job.com"
   },
   {
    "id": 820,
@@ -1746,30 +1790,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 429,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/back-market/jobs/senior-data-scientist-pricing_paris",
-   "role": "Senior Data Scientist - Pricing - Back Market - CDI",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-06T06:11:30+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
-  },
-  {
    "id": 441,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/84277692.html",
@@ -2173,29 +2193,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
-  },
-  {
-   "id": 888,
-   "source": "hellowork",
-   "url": "https://www.hellowork.com/fr-fr/emplois/86034851.html",
-   "role": "Recrutement par Hays France - Emploi Data analyst Niort",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL"
-   ],
-   "posted_at": "2026-12-01",
-   "fetched_at": "2026-12-18T00:12:04+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "hellowork.com"
   },
   {
    "id": 922,
@@ -6477,6 +6474,27 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 429,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/back-market/jobs/senior-data-scientist-pricing_paris",
+   "role": "Senior Data Scientist - Pricing - Back Market - CDI",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-06T06:11:30+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
+  },
+  {
    "id": 431,
    "source": "apec",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179745333W",
@@ -8272,7 +8290,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-17",
+   "posted_at": "2026-12-16",
    "fetched_at": "2026-12-16T18:12:40+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -8449,6 +8467,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 888,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86034851.html",
+   "role": "Recrutement par Hays France - Emploi Data analyst Niort",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-01",
+   "fetched_at": "2026-12-18T00:12:04+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
   },
   {
    "id": 889,
@@ -9058,6 +9097,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
+  },
+  {
+   "id": 1027,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179984894W",
+   "role": "Offre d`emploi Data Analyst FTH & Génie Civil  Lyon 01",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T06:13:22+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   }
  ]
 }

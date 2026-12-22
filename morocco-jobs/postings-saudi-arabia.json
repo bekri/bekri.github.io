@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T00:22:23Z",
- "count": 79,
+ "updated_at": "2026-12-22T06:24:32Z",
+ "count": 81,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -600,6 +600,30 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 1036,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/5010774181336828416",
+   "role": "Fraud Analyst (Data Analyst)",
+   "role_family": "Data Analyst",
+   "company_name": "Group-IB",
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "Python",
+    "Pandas"
+   ],
+   "posted_at": "2026-12-22",
+   "fetched_at": "2026-12-22T06:21:06+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "borderlessdevs.com"
+  },
+  {
    "id": 653,
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/",
@@ -1023,6 +1047,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "joinrs.com"
+  },
+  {
+   "id": 1035,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/3089672122894529812",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "Egis Group",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-21",
+   "fetched_at": "2026-12-22T06:21:06+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "smartrecruiters.com"
   },
   {
    "id": 123,

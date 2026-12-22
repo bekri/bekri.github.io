@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T00:22:23Z",
- "count": 194,
+ "updated_at": "2026-12-22T06:24:32Z",
+ "count": 195,
  "refresh_url": "https://roots-conferencing-lighting-normal.trycloudflare.com",
  "postings": [
   {
@@ -1219,6 +1219,30 @@
    ],
    "posted_at": "2026-10-01",
    "fetched_at": "2026-11-30T01:42:07+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 12605,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-scientist-confirme-sql-python-gcp-recrutement-alten-maroc-rabat-184735.html",
+   "role": "Data Scientist confirmé – SQL / Python / GCP ...",
+   "role_family": "Data Scientist",
+   "company_name": "ALTEN",
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T06:11:13+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

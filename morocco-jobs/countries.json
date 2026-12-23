@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 446,
-   "records": 472,
+   "postings": 448,
+   "records": 474,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 446,
+   "with_url": 448,
    "roles": {
-    "Data Scientist": 215,
-    "Data Analyst": 231
+    "Data Scientist": 216,
+    "Data Analyst": 232
    },
    "cities": [
     [
@@ -105,11 +105,11 @@
      12
     ],
     [
-     "Île-de-France",
-     10
+     "Lyon",
+     11
     ],
     [
-     "Lyon",
+     "Île-de-France",
      10
     ],
     [
@@ -129,21 +129,21 @@
     "indeed": 10,
     "apec": 76,
     "linkedin": 95,
-    "welcometothejungle": 83,
-    "hellowork": 94,
+    "welcometothejungle": 84,
+    "hellowork": 95,
     "jooble": 80,
     "francetravail": 8
    },
-   "with_skills": 83,
+   "with_skills": 84,
    "skills": {
     "SQL": 25,
     "Power BI": 21,
-    "Python": 23,
+    "Python": 24,
     "Excel": 1,
     "DAX": 1,
-    "Tableau": 3,
+    "Tableau": 4,
     "R": 4,
-    "Spark": 2,
+    "Spark": 1,
     "Machine Learning": 24,
     "Statistics": 10,
     "Pandas": 3,
@@ -153,18 +153,18 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 42,
+   "experience_stated": 44,
    "experience": {
     "0-1": 4,
-    "2-3": 18,
-    "4-5": 16,
+    "2-3": 19,
+    "4-5": 17,
     "6+": 4
    }
   },
   {
    "name": "United Arab Emirates",
    "postings": 146,
-   "records": 178,
+   "records": 180,
    "held_for_review": 3,
    "too_old": 0,
    "with_url": 146,
@@ -175,11 +175,11 @@
    "cities": [
     [
      "Dubai",
-     69
+     71
     ],
     [
      "Abu Dhabi",
-     31
+     29
     ],
     [
      "Sharjah",
@@ -202,12 +202,12 @@
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 39,
+   "with_skills": 38,
    "skills": {
-    "SQL": 8,
+    "SQL": 7,
     "Power BI": 3,
     "Python": 9,
-    "Excel": 4,
+    "Excel": 3,
     "DAX": 0,
     "Tableau": 1,
     "R": 3,
@@ -221,12 +221,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 22,
+   "experience_stated": 23,
    "experience": {
     "0-1": 2,
     "2-3": 11,
     "4-5": 6,
-    "6+": 3
+    "6+": 4
    }
   },
   {

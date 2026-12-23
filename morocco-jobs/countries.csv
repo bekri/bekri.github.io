@@ -35,18 +35,18 @@ Morocco,city,Tanger,3
 Morocco,city,Agadir,2
 Morocco,city,Salé,2
 Morocco,city,Meknès,1
-France,total,all,436
-France,roles,Data Scientist,210
-France,roles,Data Analyst,226
+France,total,all,441
+France,roles,Data Scientist,213
+France,roles,Data Analyst,228
 France,skills,SQL,25
-France,skills,Power BI,18
+France,skills,Power BI,19
 France,skills,Python,22
 France,skills,Excel,1
 France,skills,DAX,1
 France,skills,Tableau,3
 France,skills,R,4
 France,skills,Spark,1
-France,skills,Machine Learning,22
+France,skills,Machine Learning,24
 France,skills,Statistics,10
 France,skills,Pandas,3
 France,skills,Azure,1
@@ -55,17 +55,17 @@ France,skills,ETL,0
 France,skills,Looker,0
 France,skills,SAS,1
 France,experience,0-1,4
-France,experience,2-3,17
+France,experience,2-3,18
 France,experience,4-5,17
 France,experience,6+,4
 France,sources,indeed,10
-France,sources,apec,72
+France,sources,apec,73
 France,sources,linkedin,95
 France,sources,welcometothejungle,83
-France,sources,hellowork,92
-France,sources,jooble,77
-France,sources,francetravail,7
-France,city,Paris,145
+France,sources,hellowork,93
+France,sources,jooble,79
+France,sources,francetravail,8
+France,city,Paris,147
 France,city,Lille,12
 France,city,Nanterre,12
 France,city,Île-de-France,10
@@ -73,18 +73,18 @@ France,city,Lyon,10
 France,city,Courbevoie,8
 France,city,Marseille,8
 France,city,Nantes,7
-United Arab Emirates,total,all,142
+United Arab Emirates,total,all,145
 United Arab Emirates,roles,Data Scientist,68
-United Arab Emirates,roles,Data Analyst,74
-United Arab Emirates,skills,SQL,6
+United Arab Emirates,roles,Data Analyst,77
+United Arab Emirates,skills,SQL,7
 United Arab Emirates,skills,Power BI,3
-United Arab Emirates,skills,Python,7
+United Arab Emirates,skills,Python,8
 United Arab Emirates,skills,Excel,4
 United Arab Emirates,skills,DAX,0
 United Arab Emirates,skills,Tableau,1
 United Arab Emirates,skills,R,3
 United Arab Emirates,skills,Spark,0
-United Arab Emirates,skills,Machine Learning,16
+United Arab Emirates,skills,Machine Learning,17
 United Arab Emirates,skills,Statistics,7
 United Arab Emirates,skills,Pandas,1
 United Arab Emirates,skills,Azure,3
@@ -93,23 +93,23 @@ United Arab Emirates,skills,ETL,0
 United Arab Emirates,skills,Looker,0
 United Arab Emirates,skills,SAS,0
 United Arab Emirates,experience,0-1,2
-United Arab Emirates,experience,2-3,10
+United Arab Emirates,experience,2-3,11
 United Arab Emirates,experience,4-5,6
-United Arab Emirates,experience,6+,2
-United Arab Emirates,sources,linkedin,22
+United Arab Emirates,experience,6+,4
+United Arab Emirates,sources,linkedin,23
 United Arab Emirates,sources,naukrigulf,19
 United Arab Emirates,sources,bayt,25
-United Arab Emirates,sources,jooble,60
+United Arab Emirates,sources,jooble,62
 United Arab Emirates,sources,gulftalent,5
 United Arab Emirates,sources,indeed,11
-United Arab Emirates,city,Dubai,67
-United Arab Emirates,city,Abu Dhabi,29
+United Arab Emirates,city,Dubai,68
+United Arab Emirates,city,Abu Dhabi,31
 United Arab Emirates,city,Sharjah,2
-United Arab Emirates,city,Ajman,1
 United Arab Emirates,city,Ras Al Khaimah,1
-Saudi Arabia,total,all,81
-Saudi Arabia,roles,Data Scientist,37
-Saudi Arabia,roles,Data Analyst,44
+United Arab Emirates,city,Ajman,1
+Saudi Arabia,total,all,83
+Saudi Arabia,roles,Data Scientist,38
+Saudi Arabia,roles,Data Analyst,45
 Saudi Arabia,skills,SQL,6
 Saudi Arabia,skills,Power BI,2
 Saudi Arabia,skills,Python,10
@@ -119,7 +119,7 @@ Saudi Arabia,skills,Tableau,2
 Saudi Arabia,skills,R,0
 Saudi Arabia,skills,Spark,0
 Saudi Arabia,skills,Machine Learning,5
-Saudi Arabia,skills,Statistics,7
+Saudi Arabia,skills,Statistics,6
 Saudi Arabia,skills,Pandas,5
 Saudi Arabia,skills,Azure,0
 Saudi Arabia,skills,AWS,0
@@ -132,11 +132,11 @@ Saudi Arabia,experience,4-5,6
 Saudi Arabia,experience,6+,2
 Saudi Arabia,sources,naukrigulf,11
 Saudi Arabia,sources,bayt,17
-Saudi Arabia,sources,jooble,32
+Saudi Arabia,sources,jooble,34
 Saudi Arabia,sources,indeed,2
 Saudi Arabia,sources,linkedin,17
 Saudi Arabia,sources,gulftalent,2
-Saudi Arabia,city,Riyadh,42
+Saudi Arabia,city,Riyadh,44
 Saudi Arabia,city,Al Khobar,2
 Saudi Arabia,city,Dhahran,2
 Saudi Arabia,city,Dammam,2

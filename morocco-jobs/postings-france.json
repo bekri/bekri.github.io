@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T00:22:17Z",
- "count": 436,
+ "updated_at": "2026-12-23T06:22:03Z",
+ "count": 441,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -181,7 +181,7 @@
     "SQL",
     "Python"
    ],
-   "posted_at": "2026-12-16",
+   "posted_at": "2026-12-15",
    "fetched_at": "2026-12-17T12:09:22+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -323,6 +323,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 225,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/evaneos/jobs/product-data-analyst_paris_EVANE_1ZA22ZM",
+   "role": "Product Data Analyst - Evaneos - CDI",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": "3",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T00:13:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 228,
@@ -1046,7 +1067,7 @@
     "Power BI",
     "Python"
    ],
-   "posted_at": "2026-12-20",
+   "posted_at": "2026-12-22",
    "fetched_at": "2026-12-03T18:10:49+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -1150,6 +1171,52 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "place-emploi-public.gouv.fr"
+  },
+  {
+   "id": 1070,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/6453217417297066839",
+   "role": "Data Scientist - France",
+   "role_family": "Data Scientist",
+   "company_name": "Talent Quanta",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-12-09",
+   "fetched_at": "2026-12-23T06:10:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "skillbourg.com"
+  },
+  {
+   "id": 1071,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/4374405870505658953",
+   "role": "Senior Data Scientist - Applied Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "vestiairecollective",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-12-10",
+   "fetched_at": "2026-12-23T06:10:08+00:00",
+   "employment_type": "Temps plein",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "jobs.lever.co"
   },
   {
    "id": 38,
@@ -2452,6 +2519,29 @@
    "origin_site": "hellowork.com"
   },
   {
+   "id": 1073,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180043318W",
+   "role": "Data Analyst Power BI",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-23T06:10:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 132,
    "source": "indeed",
    "url": "https://fr.indeed.com/viewjob?jk=e07fe8561ee08508",
@@ -3470,7 +3560,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-22",
+   "posted_at": "2026-12-23",
    "fetched_at": "2026-12-12T18:09:33+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -4281,8 +4371,8 @@
   {
    "id": 47,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/wigroup/jobs/data-scientist-ai-engineer_paris",
-   "role": "Data Scientist / AI Engineer - Wivoo, a Wavestone company - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/wigroup/jobs/data-scientist-ai-engineer_paris",
+   "role": "Data Scientist / AI Engineer - Wivoo, a Wavestone company - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -5222,27 +5312,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 225,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/evaneos/jobs/product-data-analyst_paris_EVANE_1ZA22ZM",
-   "role": "Product Data Analyst - Evaneos - CDI",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T00:13:40+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 226,
@@ -9014,7 +9083,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-19",
+   "posted_at": "2026-12-20",
    "fetched_at": "2026-12-20T06:12:28+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -9359,6 +9428,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 1074,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/85469782.html",
+   "role": "Stagiaire Data Analyst  Colas France",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-14",
+   "fetched_at": "2026-12-23T06:10:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
+  },
+  {
+   "id": 1075,
+   "source": "francetravail",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZWQL",
+   "role": "Offre d'emploi Développeur IA / Data Scientist () - 75",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-23T06:10:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "candidat.francetravail.fr"
   }
  ]
 }

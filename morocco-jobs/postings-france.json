@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T06:22:03Z",
- "count": 441,
+ "updated_at": "2026-12-23T12:21:50Z",
+ "count": 446,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -428,27 +428,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
-  },
-  {
-   "id": 256,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4494694175/",
-   "role": "Data Scientist Expérimenté ()",
-   "role_family": "Data Scientist",
-   "company_name": "Allianz France",
-   "city": "Paris",
-   "country": "France",
-   "experience": "5",
-   "skills": [],
-   "posted_at": "2026-12-17",
-   "fetched_at": "2026-12-03T06:13:40+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
   },
   {
    "id": 259,
@@ -1219,6 +1198,30 @@
    "origin_site": "jobs.lever.co"
   },
   {
+   "id": 1084,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/4188723488809769686",
+   "role": "Analytics Engineer / Data Analyst (dbt, BigQuery) - Pretto Galaxie",
+   "role_family": "Data Analyst",
+   "company_name": "Paytm",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "dbt",
+    "BigQuery"
+   ],
+   "posted_at": "2026-12-22",
+   "fetched_at": "2026-12-23T12:10:20+00:00",
+   "employment_type": "Temps plein",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
    "id": 38,
    "source": "welcometothejungle",
    "url": "https://www.welcometothejungle.com/en/companies/thales/jobs/data-analyst-experimente-h-f_lyon",
@@ -1525,6 +1528,31 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 256,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4494694175/",
+   "role": "Data Scientist Expérimenté ()",
+   "role_family": "Data Scientist",
+   "company_name": "Allianz France",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python",
+    "Spark"
+   ],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-03T06:13:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 280,
@@ -2029,9 +2057,7 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "SQL",
-    "Power BI",
-    "DAX"
+    "Power BI"
    ],
    "posted_at": null,
    "fetched_at": "2026-12-08T18:11:54+00:00",
@@ -2540,6 +2566,53 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 1087,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179646822W",
+   "role": "Data Analyst / BI Analyst – Power BI  Paris 11 - 75",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-23T12:10:43+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
+   "id": 1090,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86736798.html",
+   "role": "Data Analyst Power BI  HOUSE OF ABY",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Power BI",
+    "DAX"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-23T12:10:43+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
   },
   {
    "id": 132,
@@ -9470,6 +9543,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "candidat.francetravail.fr"
+  },
+  {
+   "id": 1088,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179925144W",
+   "role": "Offre d`emploi Data Scientist  Paris 18 - 75",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-23T12:10:43+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
+   "id": 1089,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179917534W",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-23T12:10:43+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   }
  ]
 }

@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 441,
-   "records": 466,
+   "postings": 446,
+   "records": 472,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 441,
+   "with_url": 446,
    "roles": {
-    "Data Scientist": 213,
-    "Data Analyst": 228
+    "Data Scientist": 215,
+    "Data Analyst": 231
    },
    "cities": [
     [
      "Paris",
-     147
+     148
     ],
     [
      "Lille",
@@ -127,23 +127,23 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 73,
+    "apec": 76,
     "linkedin": 95,
     "welcometothejungle": 83,
-    "hellowork": 93,
-    "jooble": 79,
+    "hellowork": 94,
+    "jooble": 80,
     "francetravail": 8
    },
-   "with_skills": 79,
+   "with_skills": 83,
    "skills": {
     "SQL": 25,
-    "Power BI": 19,
-    "Python": 22,
+    "Power BI": 21,
+    "Python": 23,
     "Excel": 1,
     "DAX": 1,
     "Tableau": 3,
     "R": 4,
-    "Spark": 1,
+    "Spark": 2,
     "Machine Learning": 24,
     "Statistics": 10,
     "Pandas": 3,
@@ -153,29 +153,29 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 43,
+   "experience_stated": 42,
    "experience": {
     "0-1": 4,
     "2-3": 18,
-    "4-5": 17,
+    "4-5": 16,
     "6+": 4
    }
   },
   {
    "name": "United Arab Emirates",
-   "postings": 145,
-   "records": 176,
+   "postings": 146,
+   "records": 178,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 145,
+   "with_url": 146,
    "roles": {
-    "Data Scientist": 68,
+    "Data Scientist": 69,
     "Data Analyst": 77
    },
    "cities": [
     [
      "Dubai",
-     68
+     69
     ],
     [
      "Abu Dhabi",
@@ -198,21 +198,21 @@
     "linkedin": 23,
     "naukrigulf": 19,
     "bayt": 25,
-    "jooble": 62,
+    "jooble": 63,
     "gulftalent": 5,
     "indeed": 11
    },
-   "with_skills": 37,
+   "with_skills": 39,
    "skills": {
-    "SQL": 7,
+    "SQL": 8,
     "Power BI": 3,
-    "Python": 8,
+    "Python": 9,
     "Excel": 4,
     "DAX": 0,
     "Tableau": 1,
     "R": 3,
     "Spark": 0,
-    "Machine Learning": 17,
+    "Machine Learning": 18,
     "Statistics": 7,
     "Pandas": 1,
     "Azure": 3,
@@ -221,18 +221,18 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 23,
+   "experience_stated": 22,
    "experience": {
     "0-1": 2,
     "2-3": 11,
     "4-5": 6,
-    "6+": 4
+    "6+": 3
    }
   },
   {
    "name": "Saudi Arabia",
    "postings": 83,
-   "records": 109,
+   "records": 110,
    "held_for_review": 2,
    "too_old": 0,
    "with_url": 83,

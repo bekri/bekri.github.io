@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T12:22:54Z",
+ "updated_at": "2026-12-24T18:24:19Z",
  "count": 86,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -26,31 +26,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 315,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dhahran",
-   "country": "Saudi Arabia",
-   "experience": "5+",
-   "skills": [
-    "Python",
-    "Statistics",
-    "Pandas"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T18:18:42+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 327,
@@ -1393,6 +1368,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 315,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dhahran",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:18:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 448,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/",
@@ -1542,10 +1538,10 @@
   {
    "id": 621,
    "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
-   "role": "Data Analyst - No Experience Required",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
+   "role": "محلل بيانات",
    "role_family": "Data Analyst",
-   "company_name": "Peroptyx",
+   "company_name": null,
    "city": "Riyadh",
    "country": "Saudi Arabia",
    "experience": null,

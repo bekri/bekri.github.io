@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T12:22:54Z",
- "count": 239,
+ "updated_at": "2026-12-24T18:24:19Z",
+ "count": 240,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -173,6 +173,29 @@
    "origin_site": "bayt.com"
   },
   {
+   "id": 1059,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/sr-data-scientist-ai-ml-personalisation-75708612/",
+   "role": "Sr. Data Scientist (AI/ML) - Personalisation",
+   "role_family": "Data Scientist",
+   "company_name": "Talabat",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": "5+",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-22T18:16:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 253,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/senior-data-scientist-jobs-in-yanbu-saudi-arabia-in-databorn-fz-llc-3-to-8-years-n-cd-275728-jid-061126000133",
@@ -195,31 +218,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 315,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dhahran",
-   "country": "Saudi Arabia",
-   "experience": "5+",
-   "skills": [
-    "Python",
-    "Statistics",
-    "Pandas"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T18:18:42+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 327,
@@ -602,27 +600,6 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-19T18:16:45+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
-   "id": 1059,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/sr-data-scientist-ai-ml-personalisation-75708612/",
-   "role": "Sr. Data Scientist (AI/ML) - Personalisation",
-   "role_family": "Data Scientist",
-   "company_name": "Talabat",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": "5+",
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-22T18:16:41+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -1865,30 +1842,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
-  },
-  {
-   "id": 928,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
-   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-18T18:17:31+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
   },
   {
    "id": 1060,
@@ -4462,6 +4415,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 928,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
+   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T18:17:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
    "id": 951,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4501172741/",
@@ -4502,6 +4476,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1162,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/uae/jobs/data-analyst-corporate-services-5521424/",
+   "role": "محلل بيانات | خدمات الشركات- الإمارات العربية المتحدة - بيت.كوم",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-24T18:17:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 123,
@@ -4714,6 +4709,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 315,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dhahran",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:18:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 448,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/",
@@ -4863,10 +4879,10 @@
   {
    "id": 621,
    "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
-   "role": "Data Analyst - No Experience Required",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
+   "role": "محلل بيانات",
    "role_family": "Data Analyst",
-   "company_name": "Peroptyx",
+   "company_name": null,
    "city": "Riyadh",
    "country": "Saudi Arabia",
    "experience": null,

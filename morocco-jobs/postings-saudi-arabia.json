@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T00:21:03Z",
- "count": 84,
+ "updated_at": "2026-12-24T06:22:47Z",
+ "count": 86,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -603,6 +603,31 @@
    "origin_site": "borderlessdevs.com"
   },
   {
+   "id": 1135,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/-3328907049472491160",
+   "role": "Data Analyst-- NBFI Data Standardization",
+   "role_family": "Data Analyst",
+   "company_name": "Leading Edge",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python",
+    "Pandas"
+   ],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-24T06:19:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
    "id": 653,
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/",
@@ -1103,6 +1128,27 @@
    "skills": [],
    "posted_at": "2026-12-15",
    "fetched_at": "2026-12-23T06:18:17+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
+   "id": 1134,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/4431443275242724398",
+   "role": "Data Analyst-Incorta",
+   "role_family": "Data Analyst",
+   "company_name": "Leading Edge",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-24T06:19:14+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

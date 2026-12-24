@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T06:22:03Z",
- "count": 83,
+ "updated_at": "2026-12-24T00:21:03Z",
+ "count": 84,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -1796,6 +1796,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-21T06:20:26+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1116,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4503573977/",
+   "role": "Junior Data Scientist في Why Hiring",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-24T00:17:48+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

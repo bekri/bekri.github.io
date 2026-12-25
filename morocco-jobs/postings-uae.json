@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:23:06Z",
+ "updated_at": "2026-12-25T06:21:24Z",
  "count": 155,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -1211,6 +1211,30 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-15T12:16:23+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 908,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-intern-75507806/",
+   "role": "Data Analyst - Intern",
+   "role_family": "Data Analyst",
+   "company_name": "EMPG LABS",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Excel"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T06:14:33+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -3243,27 +3267,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 908,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-intern-75507806/",
-   "role": "Data Analyst - Intern",
-   "role_family": "Data Analyst",
-   "company_name": "EMPG LABS",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-18T06:14:33+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 918,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4503239422/",
@@ -3348,25 +3351,25 @@
    "origin_site": "bayt.com"
   },
   {
-   "id": 1168,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/uae/jobs/flight-data-analyst-75746117/",
-   "role": "Flight Data Analyst في شركة Etihad Airways",
+   "id": 1182,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/flight-data-analyst-668478",
+   "role": "Flight Data Analyst | Job",
    "role_family": "Data Analyst",
    "company_name": null,
-   "city": "Abu Dhabi",
+   "city": null,
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
    "posted_at": null,
-   "fetched_at": "2026-12-25T00:16:19+00:00",
+   "fetched_at": "2026-12-25T06:15:02+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "bayt.com"
+   "origin_site": "gulftalent.com"
   }
  ]
 }

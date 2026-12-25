@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T12:22:06Z",
- "count": 158,
+ "updated_at": "2026-12-25T18:24:17Z",
+ "count": 157,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -2297,27 +2297,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "borderlessdevs.com"
-  },
-  {
-   "id": 1078,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/1372517486200994623",
-   "role": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
-   "role_family": "Data Analyst",
-   "company_name": "Databricks",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-17",
-   "fetched_at": "2026-12-23T06:14:43+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "tivrin.com"
   },
   {
    "id": 1101,

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T12:22:06Z",
- "count": 248,
+ "updated_at": "2026-12-25T18:24:17Z",
+ "count": 247,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -218,31 +218,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 315,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dhahran",
-   "country": "Saudi Arabia",
-   "experience": "5+",
-   "skills": [
-    "Python",
-    "Statistics",
-    "Pandas"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T18:18:42+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 327,
@@ -3060,27 +3035,6 @@
    "origin_site": "borderlessdevs.com"
   },
   {
-   "id": 1078,
-   "source": "jooble",
-   "url": "https://ae.jooble.org/desc/1372517486200994623",
-   "role": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
-   "role_family": "Data Analyst",
-   "company_name": "Databricks",
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-17",
-   "fetched_at": "2026-12-23T06:14:43+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "tivrin.com"
-  },
-  {
    "id": 1101,
    "source": "jooble",
    "url": "https://ae.jooble.org/desc/7775970611681272323",
@@ -4864,6 +4818,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 315,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dhahran",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:18:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 448,

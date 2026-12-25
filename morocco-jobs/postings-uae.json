@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T18:24:19Z",
- "count": 154,
+ "updated_at": "2026-12-25T00:23:06Z",
+ "count": 155,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -1218,6 +1218,30 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 928,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
+   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T18:17:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 1060,
@@ -3261,27 +3285,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 928,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
-   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-18T18:17:31+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
-  },
-  {
    "id": 951,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4501172741/",
@@ -3336,6 +3339,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-24T18:17:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
+   "id": 1168,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/uae/jobs/flight-data-analyst-75746117/",
+   "role": "Flight Data Analyst في شركة Etihad Airways",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-25T00:16:19+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T18:24:19Z",
- "count": 86,
+ "updated_at": "2026-12-25T00:23:06Z",
+ "count": 87,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -26,6 +26,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 315,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dhahran",
+   "country": "Saudi Arabia",
+   "experience": "5+",
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-03T18:18:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 327,
@@ -1368,27 +1391,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 315,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-663330",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dhahran",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-03T18:18:42+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
-  },
-  {
    "id": 448,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-scientist-75556114/",
@@ -1863,6 +1865,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-24T00:17:48+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1172,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4501467033/",
+   "role": "Data Analyst في Emdad By Elm",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Abha",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-25T00:19:53+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

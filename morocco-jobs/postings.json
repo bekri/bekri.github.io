@@ -1,8 +1,29 @@
 {
- "updated_at": "2026-12-24T12:22:54Z",
- "count": 197,
+ "updated_at": "2026-12-25T00:23:06Z",
+ "count": 198,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
+  {
+   "id": 13925,
+   "source": "indeed",
+   "url": "https://ma.indeed.com/viewjob?jk=413a9842ee0747d2",
+   "role": "FORMATEUR(TRICE) EN DATA ANALYTICS",
+   "role_family": "Data Analyst",
+   "company_name": "EFMC",
+   "city": "Casablanca",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-23",
+   "fetched_at": "2026-12-25T00:08:52+00:00",
+   "employment_type": "Full-time, Part-time, Contract, Permanent",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "ma.indeed.com"
+  },
   {
    "id": 10896,
    "source": "jooble",

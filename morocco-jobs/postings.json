@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T18:24:16Z",
- "count": 202,
+ "updated_at": "2026-12-26T00:24:46Z",
+ "count": 203,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -44,6 +44,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": null
+  },
+  {
+   "id": 14440,
+   "source": "indeed",
+   "url": "https://ma.indeed.com/viewjob?jk=8f742731686b0d05",
+   "role": "Data Analyst Junior : Power BI et IA",
+   "role_family": "Data Analyst",
+   "company_name": "Expleo Group",
+   "city": "Tanger",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": "2026-12-25",
+   "fetched_at": "2026-12-26T00:10:32+00:00",
+   "employment_type": "Full-time",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "ma.indeed.com"
   },
   {
    "id": 13925,

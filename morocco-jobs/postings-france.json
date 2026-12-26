@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T18:24:16Z",
- "count": 480,
+ "updated_at": "2026-12-26T00:24:46Z",
+ "count": 481,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -166,6 +166,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "apec.fr"
+  },
+  {
+   "id": 775,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/en/companies/natixis/jobs/data-scientist-senior-f-h_paris_NATIX_X3qdGNK",
+   "role": "Data Scientist Senior () - Natixis - Permanent",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": "7+",
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-12-10",
+   "fetched_at": "2026-12-14T18:10:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 782,
@@ -407,6 +430,27 @@
    "experience": "3+",
    "skills": [],
    "posted_at": null,
+   "fetched_at": "2026-12-03T00:13:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
+   "id": 231,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179882147W",
+   "role": "Offre d`emploi Senior Data Scientist  Paris 12 - 75",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": "3+",
+   "skills": [],
+   "posted_at": "2026-11-26",
    "fetched_at": "2026-12-03T00:13:40+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -961,6 +1005,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
+  },
+  {
+   "id": 1063,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4493056595/",
+   "role": "Data Analyst RH",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": "1+",
+   "skills": [],
+   "posted_at": "2026-12-10",
+   "fetched_at": "2026-12-23T00:13:54+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   },
   {
    "id": 1121,
@@ -1997,8 +2062,8 @@
   {
    "id": 408,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/cgi/jobs/consultant-experimente-data-analyst-power-bi-f-h_paris",
-   "role": "Consultant(e) expérimenté(e) Data Analyst - Power BI () - CGI - CDI",
+   "url": "https://www.welcometothejungle.com/en/companies/cgi/jobs/consultant-experimente-data-analyst-power-bi-f-h_paris",
+   "role": "Consultant(e) expérimenté(e) Data Analyst - Power BI () - CGI - Permanent",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": "Paris",
@@ -2826,6 +2891,29 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 1146,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180049690W",
+   "role": "Offre de stage Data Scientist & IA Assistant  Paris 01 - 75",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-12-23",
+   "fetched_at": "2026-12-24T12:11:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 1155,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/84379034.html",
@@ -2864,7 +2952,7 @@
     "Python",
     "Pandas"
    ],
-   "posted_at": null,
+   "posted_at": "2026-12-25",
    "fetched_at": "2026-12-25T06:10:33+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -2875,18 +2963,17 @@
    "origin_site": "apec.fr"
   },
   {
-   "id": 1188,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180054597W",
-   "role": "Business Data Analyst Senior  La Garenne-Colombes",
+   "id": 1187,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/alma/jobs/business-analyst_paris_ALMA_awAo3XP",
+   "role": "Revenue Operations Data Analyst - Alma - CDI",
    "role_family": "Data Analyst",
    "company_name": null,
-   "city": null,
+   "city": "Paris",
    "country": "France",
    "experience": null,
    "skills": [
-    "SQL",
-    "Python"
+    "SQL"
    ],
    "posted_at": null,
    "fetched_at": "2026-12-25T12:11:13+00:00",
@@ -2896,7 +2983,7 @@
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "apec.fr"
+   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 132,
@@ -5755,27 +5842,6 @@
    "origin_site": "welcometothejungle.com"
   },
   {
-   "id": 231,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179882147W",
-   "role": "Offre d`emploi Senior Data Scientist  Paris 12 - 75",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-11-26",
-   "fetched_at": "2026-12-03T00:13:40+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 232,
    "source": "apec",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179824474W",
@@ -5912,7 +5978,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-04",
+   "posted_at": "2026-11-27",
    "fetched_at": "2026-12-03T06:13:40+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -6450,8 +6516,8 @@
   {
    "id": 349,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/allianz/jobs/data-scientist-h-f_puteaux",
-   "role": "Data Scientist () - Allianz France - CDI",
+   "url": "https://www.welcometothejungle.com/en/companies/allianz/jobs/data-scientist-h-f_puteaux",
+   "role": "Data Scientist () - Allianz France - Permanent",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Puteaux",
@@ -7668,8 +7734,8 @@
   {
    "id": 588,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/phenix-1/jobs/applied-data-scientist_paris",
-   "role": "Applied Data Scientist - Phenix - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/phenix-1/jobs/applied-data-scientist_paris",
+   "role": "Applied Data Scientist - Phenix - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -8611,27 +8677,6 @@
    "origin_site": "welcometothejungle.com"
   },
   {
-   "id": 775,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/natixis/jobs/data-scientist-senior-f-h_paris_NATIX_X3qdGNK",
-   "role": "Data Scientist Senior () - Natixis - CDI",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-10",
-   "fetched_at": "2026-12-14T18:10:14+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
-  },
-  {
    "id": 777,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86465632.html",
@@ -9524,7 +9569,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-19",
+   "posted_at": "2026-12-20",
    "fetched_at": "2026-12-20T06:12:28+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -9785,27 +9830,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
-  },
-  {
-   "id": 1063,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4493056595/",
-   "role": "Data Analyst RH",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-10",
-   "fetched_at": "2026-12-23T00:13:54+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
   },
   {
    "id": 1065,
@@ -10081,27 +10105,6 @@
    "origin_site": "welcometothejungle.com"
   },
   {
-   "id": 1146,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180049690W",
-   "role": "Offre de stage Data Scientist & IA Assistant  Paris 01 - 75",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-23",
-   "fetched_at": "2026-12-24T12:11:37+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 1154,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4505183032/",
@@ -10249,17 +10252,17 @@
    "origin_site": "hellowork.com"
   },
   {
-   "id": 1187,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/alma/jobs/business-analyst_paris_ALMA_awAo3XP",
-   "role": "Revenue Operations Data Analyst - Alma - CDI",
+   "id": 1188,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180054597W",
+   "role": "Business Data Analyst Senior  La Garenne-Colombes",
    "role_family": "Data Analyst",
    "company_name": null,
-   "city": "Paris",
+   "city": null,
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": null,
+   "posted_at": "2026-12-23",
    "fetched_at": "2026-12-25T12:11:13+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -10267,7 +10270,7 @@
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "welcometothejungle.com"
+   "origin_site": "apec.fr"
   },
   {
    "id": 1189,
@@ -10280,7 +10283,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": null,
+   "posted_at": "2026-12-25",
    "fetched_at": "2026-12-25T12:11:13+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -10331,6 +10334,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1202,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179923910W",
+   "role": "Chef de Projet Statisticien / Data Scientist ? Fiabilité et ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-26T00:13:28+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   }
  ]
 }

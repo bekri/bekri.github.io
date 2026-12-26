@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:23:29Z",
+ "updated_at": "2026-12-26T18:21:53Z",
  "count": 163,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -194,32 +194,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
-  },
-  {
-   "id": 1222,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/uae/jobs/data-analyst-668851",
-   "role": "Data Analyst | Jobs",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": "3+",
-   "skills": [
-    "SQL",
-    "Python",
-    "R",
-    "Pandas"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-26T12:16:45+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 65,
@@ -1150,6 +1124,30 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 1233,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-5620885479955557885",
+   "role": "Senior Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "BlackStone eIT",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Python",
+    "R"
+   ],
+   "posted_at": "2026-12-26",
+   "fetched_at": "2026-12-26T18:14:40+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "neuralroles.com"
+  },
+  {
    "id": 290,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/databricks-data-analyst-ai-bi-finops-654712",
@@ -1240,6 +1238,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 703,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/uae/jobs/data-scientist-intern-75635369/",
+   "role": "Data Scientist Intern في شركة Middlesex University Duba",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-12T12:15:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 816,
@@ -2234,7 +2255,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-18",
+   "posted_at": "2026-12-22",
    "fetched_at": "2026-12-18T06:14:10+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3064,27 +3085,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 703,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/data-scientist-intern-75635369/",
-   "role": "Data Scientist Intern",
-   "role_family": "Data Scientist",
-   "company_name": "Middlesex University Duba",
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-12T12:15:44+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 704,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/uae/jobs/data-analyst-intern-75632115/",
@@ -3463,27 +3463,6 @@
    "origin_site": "bayt.com"
   },
   {
-   "id": 1169,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/uae/jobs/data-scientist-75723652/",
-   "role": "Data Scientist في شركة Masdar - أبو ظبي - بيت.كوم",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-25T00:16:19+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 1182,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/flight-data-analyst-668478",
@@ -3545,6 +3524,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1222,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-analyst-668851",
+   "role": "Data Analyst | Jobs",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-26T12:16:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   }
  ]
 }

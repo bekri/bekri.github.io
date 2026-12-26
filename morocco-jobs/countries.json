@@ -4,7 +4,7 @@
   {
    "name": "Morocco",
    "postings": 203,
-   "records": 275,
+   "records": 276,
    "held_for_review": 0,
    "too_old": 0,
    "with_url": 203,
@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 481,
-   "records": 509,
+   "postings": 482,
+   "records": 510,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 481,
+   "with_url": 482,
    "roles": {
     "Data Scientist": 235,
-    "Data Analyst": 246
+    "Data Analyst": 247
    },
    "cities": [
     [
@@ -114,7 +114,7 @@
     ],
     [
      "Courbevoie",
-     8
+     9
     ],
     [
      "Nantes",
@@ -129,42 +129,42 @@
     "indeed": 10,
     "apec": 85,
     "linkedin": 100,
-    "welcometothejungle": 92,
+    "welcometothejungle": 93,
     "hellowork": 103,
     "jooble": 83,
     "francetravail": 8
    },
-   "with_skills": 96,
+   "with_skills": 99,
    "skills": {
     "SQL": 31,
     "Power BI": 24,
-    "Python": 28,
+    "Python": 29,
     "Excel": 2,
     "DAX": 1,
     "Tableau": 4,
     "R": 4,
     "Spark": 1,
-    "Machine Learning": 26,
-    "Statistics": 11,
-    "Pandas": 4,
+    "Machine Learning": 28,
+    "Statistics": 12,
+    "Pandas": 3,
     "Azure": 1,
     "AWS": 1,
     "ETL": 1,
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 49,
+   "experience_stated": 50,
    "experience": {
     "0-1": 4,
     "2-3": 20,
     "4-5": 17,
-    "6+": 8
+    "6+": 9
    }
   },
   {
    "name": "United Arab Emirates",
    "postings": 160,
-   "records": 203,
+   "records": 204,
    "held_for_review": 3,
    "too_old": 0,
    "with_url": 160,
@@ -197,14 +197,14 @@
    "sources": {
     "linkedin": 26,
     "naukrigulf": 21,
-    "bayt": 27,
+    "bayt": 26,
     "jooble": 68,
-    "gulftalent": 7,
+    "gulftalent": 8,
     "indeed": 11
    },
    "with_skills": 43,
    "skills": {
-    "SQL": 11,
+    "SQL": 10,
     "Power BI": 3,
     "Python": 11,
     "Excel": 4,
@@ -212,8 +212,8 @@
     "Tableau": 1,
     "R": 3,
     "Spark": 0,
-    "Machine Learning": 18,
-    "Statistics": 8,
+    "Machine Learning": 19,
+    "Statistics": 9,
     "Pandas": 2,
     "Azure": 4,
     "AWS": 2,

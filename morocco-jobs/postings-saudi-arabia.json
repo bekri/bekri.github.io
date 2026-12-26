@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:24:46Z",
+ "updated_at": "2026-12-26T06:23:54Z",
  "count": 90,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -1561,10 +1561,10 @@
   {
    "id": 621,
    "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
-   "role": "Data Analyst - No Experience Required",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
+   "role": "محلل بيانات",
    "role_family": "Data Analyst",
-   "company_name": "Peroptyx",
+   "company_name": null,
    "city": "Riyadh",
    "country": "Saudi Arabia",
    "experience": null,

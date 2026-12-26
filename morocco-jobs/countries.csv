@@ -35,20 +35,20 @@ Morocco,city,Marrakech,3
 Morocco,city,Agadir,2
 Morocco,city,Salé,2
 Morocco,city,Meknès,1
-France,total,all,481
+France,total,all,482
 France,roles,Data Scientist,235
-France,roles,Data Analyst,246
+France,roles,Data Analyst,247
 France,skills,SQL,31
 France,skills,Power BI,24
-France,skills,Python,28
+France,skills,Python,29
 France,skills,Excel,2
 France,skills,DAX,1
 France,skills,Tableau,4
 France,skills,R,4
 France,skills,Spark,1
-France,skills,Machine Learning,26
-France,skills,Statistics,11
-France,skills,Pandas,4
+France,skills,Machine Learning,28
+France,skills,Statistics,12
+France,skills,Pandas,3
 France,skills,Azure,1
 France,skills,AWS,1
 France,skills,ETL,1
@@ -57,11 +57,11 @@ France,skills,SAS,1
 France,experience,0-1,4
 France,experience,2-3,20
 France,experience,4-5,17
-France,experience,6+,8
+France,experience,6+,9
 France,sources,indeed,10
 France,sources,apec,85
 France,sources,linkedin,100
-France,sources,welcometothejungle,92
+France,sources,welcometothejungle,93
 France,sources,hellowork,103
 France,sources,jooble,83
 France,sources,francetravail,8
@@ -70,13 +70,13 @@ France,city,Lille,12
 France,city,Nanterre,12
 France,city,Lyon,11
 France,city,Île-de-France,10
-France,city,Courbevoie,8
+France,city,Courbevoie,9
 France,city,Nantes,8
 France,city,Boulogne-Billancourt,8
 United Arab Emirates,total,all,160
 United Arab Emirates,roles,Data Scientist,74
 United Arab Emirates,roles,Data Analyst,86
-United Arab Emirates,skills,SQL,11
+United Arab Emirates,skills,SQL,10
 United Arab Emirates,skills,Power BI,3
 United Arab Emirates,skills,Python,11
 United Arab Emirates,skills,Excel,4
@@ -84,8 +84,8 @@ United Arab Emirates,skills,DAX,0
 United Arab Emirates,skills,Tableau,1
 United Arab Emirates,skills,R,3
 United Arab Emirates,skills,Spark,0
-United Arab Emirates,skills,Machine Learning,18
-United Arab Emirates,skills,Statistics,8
+United Arab Emirates,skills,Machine Learning,19
+United Arab Emirates,skills,Statistics,9
 United Arab Emirates,skills,Pandas,2
 United Arab Emirates,skills,Azure,4
 United Arab Emirates,skills,AWS,2
@@ -98,9 +98,9 @@ United Arab Emirates,experience,4-5,8
 United Arab Emirates,experience,6+,5
 United Arab Emirates,sources,linkedin,26
 United Arab Emirates,sources,naukrigulf,21
-United Arab Emirates,sources,bayt,27
+United Arab Emirates,sources,bayt,26
 United Arab Emirates,sources,jooble,68
-United Arab Emirates,sources,gulftalent,7
+United Arab Emirates,sources,gulftalent,8
 United Arab Emirates,sources,indeed,11
 United Arab Emirates,city,Dubai,75
 United Arab Emirates,city,Abu Dhabi,33

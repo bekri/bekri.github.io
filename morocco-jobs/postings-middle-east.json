@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T06:23:54Z",
- "count": 250,
+ "updated_at": "2026-12-26T12:23:29Z",
+ "count": 253,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -194,6 +194,32 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 1222,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-analyst-668851",
+   "role": "Data Analyst | Jobs",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": "3+",
+   "skills": [
+    "SQL",
+    "Python",
+    "R",
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-26T12:16:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 253,
@@ -798,6 +824,27 @@
    "origin_site": "naukrigulf.com"
   },
   {
+   "id": 621,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
+   "role": "محلل بيانات",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": "5+",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-10T00:17:58+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 647,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/data-analyst-jobs-in-riyadh-saudi-arabia-in-hungerstation-2-to-6-years-n-cd-10005727-jid-091226500619",
@@ -1370,7 +1417,7 @@
    "skills": [
     "Machine Learning"
    ],
-   "posted_at": "2026-12-17",
+   "posted_at": "2026-12-19",
    "fetched_at": "2026-12-22T12:14:23+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3039,6 +3086,27 @@
    "origin_site": "borderlessdevs.com"
   },
   {
+   "id": 1078,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/1372517486200994623",
+   "role": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
+   "role_family": "Data Analyst",
+   "company_name": "Databricks",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-23T06:14:43+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
    "id": 1101,
    "source": "jooble",
    "url": "https://ae.jooble.org/desc/7775970611681272323",
@@ -4593,6 +4661,27 @@
    "origin_site": "bayt.com"
   },
   {
+   "id": 1169,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/uae/jobs/data-scientist-75723652/",
+   "role": "Data Scientist في شركة Masdar - أبو ظبي - بيت.كوم",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-25T00:16:19+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 1182,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/flight-data-analyst-668478",
@@ -5025,27 +5114,6 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-09T18:17:53+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
-   "id": 621,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-no-experience-required-5517371/",
-   "role": "محلل بيانات",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-10T00:17:58+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

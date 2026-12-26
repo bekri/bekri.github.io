@@ -82,13 +82,13 @@
   },
   {
    "name": "France",
-   "postings": 482,
-   "records": 510,
+   "postings": 486,
+   "records": 514,
    "held_for_review": 8,
    "too_old": 0,
-   "with_url": 482,
+   "with_url": 486,
    "roles": {
-    "Data Scientist": 235,
+    "Data Scientist": 239,
     "Data Analyst": 247
    },
    "cities": [
@@ -127,50 +127,50 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 85,
-    "linkedin": 100,
+    "apec": 86,
+    "linkedin": 101,
     "welcometothejungle": 93,
-    "hellowork": 103,
-    "jooble": 83,
+    "hellowork": 104,
+    "jooble": 84,
     "francetravail": 8
    },
-   "with_skills": 99,
+   "with_skills": 101,
    "skills": {
-    "SQL": 31,
-    "Power BI": 24,
-    "Python": 29,
+    "SQL": 32,
+    "Power BI": 25,
+    "Python": 30,
     "Excel": 2,
     "DAX": 1,
     "Tableau": 4,
     "R": 4,
     "Spark": 1,
-    "Machine Learning": 28,
-    "Statistics": 12,
-    "Pandas": 3,
+    "Machine Learning": 29,
+    "Statistics": 13,
+    "Pandas": 4,
     "Azure": 1,
     "AWS": 1,
     "ETL": 1,
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 50,
+   "experience_stated": 49,
    "experience": {
     "0-1": 4,
-    "2-3": 20,
-    "4-5": 17,
-    "6+": 9
+    "2-3": 19,
+    "4-5": 18,
+    "6+": 8
    }
   },
   {
    "name": "United Arab Emirates",
-   "postings": 160,
-   "records": 204,
+   "postings": 163,
+   "records": 205,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 160,
+   "with_url": 163,
    "roles": {
-    "Data Scientist": 74,
-    "Data Analyst": 86
+    "Data Scientist": 75,
+    "Data Analyst": 88
    },
    "cities": [
     [
@@ -179,7 +179,7 @@
     ],
     [
      "Abu Dhabi",
-     33
+     36
     ],
     [
      "Sharjah",
@@ -197,34 +197,34 @@
    "sources": {
     "linkedin": 26,
     "naukrigulf": 21,
-    "bayt": 26,
-    "jooble": 68,
-    "gulftalent": 8,
+    "bayt": 27,
+    "gulftalent": 9,
+    "jooble": 69,
     "indeed": 11
    },
-   "with_skills": 43,
+   "with_skills": 44,
    "skills": {
-    "SQL": 10,
+    "SQL": 11,
     "Power BI": 3,
-    "Python": 11,
+    "Python": 12,
     "Excel": 4,
     "DAX": 0,
     "Tableau": 1,
-    "R": 3,
+    "R": 4,
     "Spark": 0,
     "Machine Learning": 19,
     "Statistics": 9,
-    "Pandas": 2,
+    "Pandas": 3,
     "Azure": 4,
     "AWS": 2,
     "ETL": 0,
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 24,
+   "experience_stated": 25,
    "experience": {
     "0-1": 2,
-    "2-3": 9,
+    "2-3": 10,
     "4-5": 8,
     "6+": 5
    }
@@ -301,11 +301,11 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 15,
+   "experience_stated": 16,
    "experience": {
     "0-1": 1,
     "2-3": 6,
-    "4-5": 6,
+    "4-5": 7,
     "6+": 2
    }
   }

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "countries": [
   {
    "name": "Morocco",
@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 492,
-   "records": 520,
+   "postings": 495,
+   "records": 524,
    "held_for_review": 9,
    "too_old": 0,
-   "with_url": 492,
+   "with_url": 495,
    "roles": {
-    "Data Scientist": 242,
-    "Data Analyst": 250
+    "Data Scientist": 244,
+    "Data Analyst": 251
    },
    "cities": [
     [
@@ -127,55 +127,55 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 88,
+    "apec": 90,
     "linkedin": 101,
     "welcometothejungle": 94,
-    "hellowork": 105,
+    "hellowork": 106,
     "jooble": 86,
     "francetravail": 8
    },
-   "with_skills": 99,
+   "with_skills": 101,
    "skills": {
-    "SQL": 32,
+    "SQL": 34,
     "Power BI": 25,
-    "Python": 31,
+    "Python": 33,
     "Excel": 1,
     "DAX": 1,
     "Tableau": 4,
     "R": 4,
-    "Spark": 1,
+    "Spark": 2,
     "Machine Learning": 27,
-    "Statistics": 11,
-    "Pandas": 4,
-    "Azure": 1,
+    "Statistics": 10,
+    "Pandas": 5,
+    "Azure": 2,
     "AWS": 1,
     "ETL": 0,
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 48,
+   "experience_stated": 45,
    "experience": {
     "0-1": 4,
     "2-3": 18,
-    "4-5": 18,
-    "6+": 8
+    "4-5": 17,
+    "6+": 6
    }
   },
   {
    "name": "United Arab Emirates",
-   "postings": 163,
-   "records": 206,
+   "postings": 165,
+   "records": 208,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 163,
+   "with_url": 165,
    "roles": {
-    "Data Scientist": 75,
-    "Data Analyst": 88
+    "Data Scientist": 76,
+    "Data Analyst": 89
    },
    "cities": [
     [
      "Dubai",
-     75
+     77
     ],
     [
      "Abu Dhabi",
@@ -195,36 +195,36 @@
     ]
    ],
    "sources": {
-    "linkedin": 26,
-    "naukrigulf": 21,
+    "linkedin": 27,
+    "naukrigulf": 22,
     "bayt": 26,
     "jooble": 70,
     "gulftalent": 9,
     "indeed": 11
    },
-   "with_skills": 45,
+   "with_skills": 44,
    "skills": {
     "SQL": 10,
     "Power BI": 3,
-    "Python": 12,
+    "Python": 11,
     "Excel": 4,
     "DAX": 0,
     "Tableau": 1,
     "R": 4,
     "Spark": 0,
     "Machine Learning": 20,
-    "Statistics": 9,
-    "Pandas": 2,
+    "Statistics": 10,
+    "Pandas": 1,
     "Azure": 4,
     "AWS": 2,
     "ETL": 0,
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 24,
+   "experience_stated": 25,
    "experience": {
     "0-1": 2,
-    "2-3": 9,
+    "2-3": 10,
     "4-5": 8,
     "6+": 5
    }

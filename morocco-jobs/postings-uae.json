@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T06:22:18Z",
- "count": 165,
+ "updated_at": "2026-12-27T12:23:02Z",
+ "count": 167,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -1146,6 +1146,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "neuralroles.com"
+  },
+  {
+   "id": 1257,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-4259398797001628465",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Techcarrot",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-12-25",
+   "fetched_at": "2026-12-27T12:16:07+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
   },
   {
    "id": 290,
@@ -2495,6 +2518,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "jobsbylevel.com"
+  },
+  {
+   "id": 1255,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/1121995959790669091",
+   "role": "Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "BlackStone eIT",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-25",
+   "fetched_at": "2026-12-27T12:16:07+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
   },
   {
    "id": 92,

@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 505,
-   "records": 534,
+   "postings": 508,
+   "records": 537,
    "held_for_review": 9,
    "too_old": 0,
-   "with_url": 505,
+   "with_url": 508,
    "roles": {
-    "Data Scientist": 253,
-    "Data Analyst": 252
+    "Data Scientist": 255,
+    "Data Analyst": 253
    },
    "cities": [
     [
@@ -102,7 +102,7 @@
     ],
     [
      "Lyon",
-     12
+     13
     ],
     [
      "Nanterre",
@@ -127,25 +127,25 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 92,
+    "apec": 94,
     "linkedin": 102,
     "welcometothejungle": 95,
     "hellowork": 106,
-    "jooble": 92,
+    "jooble": 93,
     "francetravail": 8
    },
-   "with_skills": 100,
+   "with_skills": 101,
    "skills": {
-    "SQL": 33,
+    "SQL": 35,
     "Power BI": 24,
-    "Python": 33,
+    "Python": 35,
     "Excel": 1,
     "DAX": 1,
     "Tableau": 4,
     "R": 4,
-    "Spark": 1,
+    "Spark": 2,
     "Machine Learning": 27,
-    "Statistics": 10,
+    "Statistics": 9,
     "Pandas": 5,
     "Azure": 2,
     "AWS": 2,
@@ -153,9 +153,9 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 46,
+   "experience_stated": 45,
    "experience": {
-    "0-1": 4,
+    "0-1": 3,
     "2-3": 18,
     "4-5": 18,
     "6+": 6

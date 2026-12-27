@@ -82,23 +82,23 @@
   },
   {
    "name": "France",
-   "postings": 495,
-   "records": 524,
+   "postings": 499,
+   "records": 528,
    "held_for_review": 9,
    "too_old": 0,
-   "with_url": 495,
+   "with_url": 499,
    "roles": {
-    "Data Scientist": 244,
+    "Data Scientist": 248,
     "Data Analyst": 251
    },
    "cities": [
     [
      "Paris",
-     159
+     160
     ],
     [
      "Lille",
-     13
+     14
     ],
     [
      "Nanterre",
@@ -127,37 +127,37 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 90,
+    "apec": 92,
     "linkedin": 101,
-    "welcometothejungle": 94,
+    "welcometothejungle": 95,
     "hellowork": 106,
-    "jooble": 86,
+    "jooble": 87,
     "francetravail": 8
    },
    "with_skills": 101,
    "skills": {
-    "SQL": 34,
+    "SQL": 33,
     "Power BI": 25,
     "Python": 33,
     "Excel": 1,
     "DAX": 1,
     "Tableau": 4,
     "R": 4,
-    "Spark": 2,
+    "Spark": 1,
     "Machine Learning": 27,
     "Statistics": 10,
     "Pandas": 5,
     "Azure": 2,
-    "AWS": 1,
+    "AWS": 2,
     "ETL": 0,
     "Looker": 0,
     "SAS": 1
    },
    "experience_stated": 45,
    "experience": {
-    "0-1": 4,
+    "0-1": 3,
     "2-3": 18,
-    "4-5": 17,
+    "4-5": 18,
     "6+": 6
    }
   },
@@ -202,7 +202,7 @@
     "gulftalent": 9,
     "indeed": 11
    },
-   "with_skills": 44,
+   "with_skills": 45,
    "skills": {
     "SQL": 10,
     "Power BI": 3,
@@ -212,7 +212,7 @@
     "Tableau": 1,
     "R": 4,
     "Spark": 0,
-    "Machine Learning": 20,
+    "Machine Learning": 21,
     "Statistics": 10,
     "Pandas": 1,
     "Azure": 4,
@@ -221,12 +221,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 25,
+   "experience_stated": 24,
    "experience": {
     "0-1": 2,
     "2-3": 10,
     "4-5": 8,
-    "6+": 5
+    "6+": 4
    }
   },
   {

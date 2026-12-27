@@ -35,38 +35,38 @@ Morocco,city,Marrakech,3
 Morocco,city,Agadir,2
 Morocco,city,Salé,2
 Morocco,city,Meknès,1
-France,total,all,495
-France,roles,Data Scientist,244
+France,total,all,499
+France,roles,Data Scientist,248
 France,roles,Data Analyst,251
-France,skills,SQL,34
+France,skills,SQL,33
 France,skills,Power BI,25
 France,skills,Python,33
 France,skills,Excel,1
 France,skills,DAX,1
 France,skills,Tableau,4
 France,skills,R,4
-France,skills,Spark,2
+France,skills,Spark,1
 France,skills,Machine Learning,27
 France,skills,Statistics,10
 France,skills,Pandas,5
 France,skills,Azure,2
-France,skills,AWS,1
+France,skills,AWS,2
 France,skills,ETL,0
 France,skills,Looker,0
 France,skills,SAS,1
-France,experience,0-1,4
+France,experience,0-1,3
 France,experience,2-3,18
-France,experience,4-5,17
+France,experience,4-5,18
 France,experience,6+,6
 France,sources,indeed,10
-France,sources,apec,90
+France,sources,apec,92
 France,sources,linkedin,101
-France,sources,welcometothejungle,94
+France,sources,welcometothejungle,95
 France,sources,hellowork,106
-France,sources,jooble,86
+France,sources,jooble,87
 France,sources,francetravail,8
-France,city,Paris,159
-France,city,Lille,13
+France,city,Paris,160
+France,city,Lille,14
 France,city,Nanterre,12
 France,city,Lyon,11
 France,city,Île-de-France,10
@@ -84,7 +84,7 @@ United Arab Emirates,skills,DAX,0
 United Arab Emirates,skills,Tableau,1
 United Arab Emirates,skills,R,4
 United Arab Emirates,skills,Spark,0
-United Arab Emirates,skills,Machine Learning,20
+United Arab Emirates,skills,Machine Learning,21
 United Arab Emirates,skills,Statistics,10
 United Arab Emirates,skills,Pandas,1
 United Arab Emirates,skills,Azure,4
@@ -95,7 +95,7 @@ United Arab Emirates,skills,SAS,0
 United Arab Emirates,experience,0-1,2
 United Arab Emirates,experience,2-3,10
 United Arab Emirates,experience,4-5,8
-United Arab Emirates,experience,6+,5
+United Arab Emirates,experience,6+,4
 United Arab Emirates,sources,linkedin,27
 United Arab Emirates,sources,naukrigulf,22
 United Arab Emirates,sources,bayt,26

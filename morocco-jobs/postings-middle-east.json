@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T06:20:21Z",
- "count": 263,
+ "updated_at": "2026-12-28T12:21:33Z",
+ "count": 265,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -196,20 +196,21 @@
    "origin_site": "bayt.com"
   },
   {
-   "id": 1195,
+   "id": 1317,
    "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/sr-data-scientist-marketplace-jobs-in-dubai-uae-in-talabat-7-to-12-years-n-cd-10005727-jid-241226500346",
-   "role": "Sr. Data Scientist (AI/ML) - Marketplace talabat",
-   "role_family": "Data Scientist",
+   "url": "https://www.naukrigulf.com/data-analyst-corporate-services-blue-jobs-in-dubai-uae-in-al-futtaim-private-company-3-to-5-years-n-cd-120015-jid-281226000049",
+   "role": "Data Analyst | Corporate Services | Blue Al Futtaim Private ...",
+   "role_family": "Data Analyst",
    "company_name": null,
    "city": null,
    "country": "United Arab Emirates",
-   "experience": "7-12",
+   "experience": "3-5",
    "skills": [
-    "Machine Learning"
+    "SQL",
+    "Python"
    ],
    "posted_at": null,
-   "fetched_at": "2026-12-25T12:15:42+00:00",
+   "fetched_at": "2026-12-28T12:15:50+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -644,6 +645,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-22T18:16:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 1195,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/sr-data-scientist-marketplace-jobs-in-dubai-uae-in-talabat-7-to-12-years-n-cd-10005727-jid-241226500346",
+   "role": "Sr. Data Scientist (AI/ML) - Marketplace talabat",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "7-12",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-25T12:15:42+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -1910,6 +1932,29 @@
    "origin_site": "gulftalent.com"
   },
   {
+   "id": 799,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-665914",
+   "role": "Data Scientist | Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T06:14:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 816,
    "source": "bayt",
    "url": "https://www.bayt.com/en/uae/jobs/data-analyst-power-bi-apply-via-link-75631770/",
@@ -3107,6 +3152,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "borderlessdevs.com"
+  },
+  {
+   "id": 1078,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/1372517486200994623",
+   "role": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
+   "role_family": "Data Analyst",
+   "company_name": "Databricks",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-23T06:14:43+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
   },
   {
    "id": 1101,
@@ -4535,27 +4601,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 799,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-665914",
-   "role": "Data Scientist | Jobs",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-15T06:14:44+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 815,

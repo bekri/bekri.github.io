@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T00:22:03Z",
- "count": 305,
+ "updated_at": "2026-12-30T06:17:38Z",
+ "count": 307,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -703,7 +703,7 @@
    "company_name": null,
    "city": "Dubai",
    "country": "United Arab Emirates",
-   "experience": "3-7",
+   "experience": "3-4",
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-27T00:14:24+00:00",
@@ -2284,30 +2284,6 @@
    "origin_site": "bayt.com"
   },
   {
-   "id": 928,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
-   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-18T18:17:31+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
-  },
-  {
    "id": 1060,
    "source": "bayt",
    "url": "https://www.bayt.com/en/uae/jobs/sr-data-scientist-ai-ml-marketplace-75713708/",
@@ -2425,29 +2401,6 @@
    "origin_site": "gulftalent.com"
   },
   {
-   "id": 125,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
-   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Al Khobar",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [
-    "Power BI"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-01T21:46:08+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 653,
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/",
@@ -2516,6 +2469,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 1450,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-8-to-13-years-n-cd-10050428-jid-281226500847",
+   "role": "Data Scientist jobs in Saudi Aramco (ASC) in Al Madina ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-30T06:15:03+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 96,
@@ -4009,6 +3985,27 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 1449,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-4423823216225340327",
+   "role": "Senior Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Careem",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-30",
+   "fetched_at": "2026-12-30T06:11:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "edarabia.com"
+  },
+  {
    "id": 107,
    "source": "jooble",
    "url": "https://sa.jooble.org/desc/-2328497520578757352",
@@ -5500,6 +5497,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 928,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
+   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T18:17:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
    "id": 951,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4501172741/",
@@ -5897,6 +5915,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 125,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
+   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Al Khobar",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-01T21:46:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 221,

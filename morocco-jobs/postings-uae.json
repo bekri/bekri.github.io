@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T00:22:03Z",
- "count": 205,
+ "updated_at": "2026-12-30T06:17:38Z",
+ "count": 206,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -542,7 +542,7 @@
    "company_name": null,
    "city": "Dubai",
    "country": "United Arab Emirates",
-   "experience": "3-7",
+   "experience": "3-4",
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-27T00:14:24+00:00",
@@ -1614,30 +1614,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
-  },
-  {
-   "id": 928,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
-   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-18T18:17:31+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
   },
   {
    "id": 1060,
@@ -3227,6 +3203,27 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 1449,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-4423823216225340327",
+   "role": "Senior Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Careem",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-30",
+   "fetched_at": "2026-12-30T06:11:42+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "edarabia.com"
+  },
+  {
    "id": 92,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4387922644/",
@@ -4086,6 +4083,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 928,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-analytics-engineer-market-planning-jobs-in-dubai-uae-in-group-central-support-me-office-0-to-5-years-n-cd-10002301-jid-181226501040",
+   "role": "Data Scientist & Analytics Engineer - Market Planning jobs ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-18T18:17:31+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
   },
   {
    "id": 951,

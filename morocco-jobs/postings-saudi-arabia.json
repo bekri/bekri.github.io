@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T12:17:31Z",
+ "updated_at": "2026-12-30T18:20:49Z",
  "count": 101,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -672,6 +672,29 @@
    "origin_site": "teamtailor.com"
   },
   {
+   "id": 1537,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/8815309118199370820",
+   "role": "Data Scientist - Grid Analytics",
+   "role_family": "Data Scientist",
+   "company_name": "Intech",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "ETL"
+   ],
+   "posted_at": "2026-12-07",
+   "fetched_at": "2026-12-30T18:17:55+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
    "id": 125,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
@@ -710,29 +733,6 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-11T00:17:17+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
-   "id": 743,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/saudi-arabia/jobs/data-scientist-grid-analytics-75642645/",
-   "role": "Data Scientist – Grid Analytics",
-   "role_family": "Data Scientist",
-   "company_name": "INTECH",
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [
-    "ETL"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-13T12:17:53+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

@@ -82,14 +82,14 @@
   },
   {
    "name": "France",
-   "postings": 573,
-   "records": 611,
+   "postings": 582,
+   "records": 620,
    "held_for_review": 9,
    "too_old": 0,
-   "with_url": 573,
+   "with_url": 582,
    "roles": {
-    "Data Scientist": 281,
-    "Data Analyst": 292
+    "Data Scientist": 284,
+    "Data Analyst": 298
    },
    "cities": [
     [
@@ -109,11 +109,11 @@
      13
     ],
     [
-     "Île-de-France",
-     11
+     "Courbevoie",
+     12
     ],
     [
-     "Courbevoie",
+     "Île-de-France",
      11
     ],
     [
@@ -127,16 +127,16 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 113,
-    "linkedin": 113,
+    "apec": 117,
+    "linkedin": 114,
     "welcometothejungle": 104,
-    "hellowork": 118,
-    "jooble": 102,
-    "francetravail": 13
+    "hellowork": 119,
+    "jooble": 103,
+    "francetravail": 15
    },
-   "with_skills": 112,
+   "with_skills": 114,
    "skills": {
-    "SQL": 38,
+    "SQL": 40,
     "Power BI": 28,
     "Python": 38,
     "Excel": 1,
@@ -144,33 +144,33 @@
     "Tableau": 4,
     "R": 5,
     "Spark": 2,
-    "Machine Learning": 27,
+    "Machine Learning": 28,
     "Statistics": 10,
-    "Pandas": 4,
+    "Pandas": 5,
     "Azure": 2,
     "AWS": 2,
     "ETL": 1,
     "Looker": 0,
     "SAS": 2
    },
-   "experience_stated": 54,
+   "experience_stated": 53,
    "experience": {
     "0-1": 3,
-    "2-3": 24,
+    "2-3": 23,
     "4-5": 19,
     "6+": 8
    }
   },
   {
    "name": "United Arab Emirates",
-   "postings": 208,
-   "records": 309,
+   "postings": 212,
+   "records": 316,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 208,
+   "with_url": 212,
    "roles": {
-    "Data Scientist": 96,
-    "Data Analyst": 112
+    "Data Scientist": 97,
+    "Data Analyst": 115
    },
    "cities": [
     [
@@ -179,7 +179,7 @@
     ],
     [
      "Abu Dhabi",
-     48
+     51
     ],
     [
      "Sharjah",
@@ -195,18 +195,18 @@
     ]
    ],
    "sources": {
-    "jooble": 104,
-    "linkedin": 30,
+    "jooble": 106,
+    "linkedin": 31,
     "naukrigulf": 25,
-    "bayt": 28,
+    "bayt": 29,
     "gulftalent": 11,
     "indeed": 10
    },
-   "with_skills": 58,
+   "with_skills": 59,
    "skills": {
-    "SQL": 12,
+    "SQL": 13,
     "Power BI": 4,
-    "Python": 12,
+    "Python": 13,
     "Excel": 5,
     "DAX": 1,
     "Tableau": 1,
@@ -232,7 +232,7 @@
   {
    "name": "Saudi Arabia",
    "postings": 101,
-   "records": 142,
+   "records": 143,
    "held_for_review": 3,
    "too_old": 0,
    "with_url": 101,
@@ -276,8 +276,8 @@
    ],
    "sources": {
     "naukrigulf": 12,
-    "bayt": 19,
-    "jooble": 46,
+    "bayt": 18,
+    "jooble": 47,
     "indeed": 1,
     "linkedin": 21,
     "gulftalent": 2

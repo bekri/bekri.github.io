@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T06:17:38Z",
- "count": 307,
+ "updated_at": "2026-12-30T12:17:31Z",
+ "count": 309,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -707,6 +707,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-27T00:14:24+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 1500,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/junior-data-analyst-finance-jobs-in-abu-dhabi-uae-in-dicetek-llc-0-to-2-years-m-cd-41691-jid-301226000106",
+   "role": "Junior Data Analyst – Finance Dicetek LLC - Jobs",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": "0-2",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-30T12:12:05+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -2355,29 +2376,6 @@
    "origin_site": "gulftalent.com"
   },
   {
-   "id": 1397,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-669271",
-   "role": "Data Scientist | Jobs",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Statistics"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-29T12:14:05+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
-  },
-  {
    "id": 1440,
    "source": "gulftalent",
    "url": "https://www.gulftalent.com/uae/jobs/data-analyst-663553",
@@ -2399,6 +2397,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "gulftalent.com"
+  },
+  {
+   "id": 125,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
+   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Al Khobar",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-01T21:46:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 653,
@@ -4004,6 +4025,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "edarabia.com"
+  },
+  {
+   "id": 1472,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/8825990557455408756",
+   "role": "Operational Risk - Data Analyst",
+   "role_family": "Data Analyst",
+   "company_name": "AubotiX",
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-22",
+   "fetched_at": "2026-12-30T12:11:39+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
   },
   {
    "id": 107,
@@ -5875,6 +5917,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 1397,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-669271",
+   "role": "Data Scientist | Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-29T12:14:05+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 1398,
    "source": "naukrigulf",
    "url": "https://www.naukrigulf.com/commercial-data-analyst-jobs-in-abu-dhabi-uae-in-client-of-aventus-global-talent-3-to-8-years-n-cd-10051875-jid-281226500851",
@@ -5915,27 +5978,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 125,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
-   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Al Khobar",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-01T21:46:08+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   },
   {
    "id": 221,

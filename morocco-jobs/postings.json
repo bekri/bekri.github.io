@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T00:18:11Z",
+ "updated_at": "2026-12-31T12:16:50Z",
  "count": 256,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -888,6 +888,32 @@
    "origin_site": null
   },
   {
+   "id": 17746,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-2419949782450874442",
+   "role": "Data Analyst Sénior - BigQuery / BigTable / BI",
+   "role_family": "Data Analyst",
+   "company_name": "ALTEN",
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Looker"
+   ],
+   "posted_at": "2026-11-26",
+   "fetched_at": "2026-12-31T12:05:26+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
    "id": 17048,
    "source": "jooble",
    "url": "https://ma.jooble.org/desc/6954965372374631846",
@@ -1062,32 +1088,6 @@
    ],
    "posted_at": "2026-11-26",
    "fetched_at": "2026-12-30T12:05:59+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "tivrin.com"
-  },
-  {
-   "id": 16670,
-   "source": "jooble",
-   "url": "https://ma.jooble.org/desc/-3754762505123451301",
-   "role": "Data Analyst Sénior - BigQuery / BigTable / BI",
-   "role_family": "Data Analyst",
-   "company_name": "ALTEN",
-   "city": "Rabat",
-   "country": "Morocco",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Power BI",
-    "Tableau",
-    "Looker"
-   ],
-   "posted_at": "2026-11-26",
-   "fetched_at": "2026-12-30T00:10:08+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

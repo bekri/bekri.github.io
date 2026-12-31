@@ -82,19 +82,19 @@
   },
   {
    "name": "France",
-   "postings": 584,
-   "records": 622,
+   "postings": 589,
+   "records": 627,
    "held_for_review": 9,
    "too_old": 0,
-   "with_url": 584,
+   "with_url": 589,
    "roles": {
-    "Data Scientist": 285,
-    "Data Analyst": 299
+    "Data Scientist": 286,
+    "Data Analyst": 303
    },
    "cities": [
     [
      "Paris",
-     180
+     181
     ],
     [
      "Lille",
@@ -106,7 +106,7 @@
     ],
     [
      "Nanterre",
-     13
+     14
     ],
     [
      "Courbevoie",
@@ -127,19 +127,19 @@
    ],
    "sources": {
     "indeed": 10,
-    "apec": 118,
-    "linkedin": 114,
+    "apec": 119,
+    "linkedin": 115,
     "welcometothejungle": 104,
     "hellowork": 120,
-    "jooble": 103,
-    "francetravail": 15
+    "jooble": 104,
+    "francetravail": 17
    },
-   "with_skills": 116,
+   "with_skills": 117,
    "skills": {
-    "SQL": 41,
+    "SQL": 40,
     "Power BI": 28,
-    "Python": 39,
-    "Excel": 1,
+    "Python": 38,
+    "Excel": 2,
     "DAX": 2,
     "Tableau": 4,
     "R": 5,
@@ -153,33 +153,33 @@
     "Looker": 0,
     "SAS": 1
    },
-   "experience_stated": 53,
+   "experience_stated": 52,
    "experience": {
     "0-1": 3,
-    "2-3": 23,
+    "2-3": 22,
     "4-5": 19,
     "6+": 8
    }
   },
   {
    "name": "United Arab Emirates",
-   "postings": 212,
-   "records": 317,
+   "postings": 214,
+   "records": 320,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 212,
+   "with_url": 214,
    "roles": {
-    "Data Scientist": 97,
-    "Data Analyst": 115
+    "Data Scientist": 98,
+    "Data Analyst": 116
    },
    "cities": [
     [
      "Dubai",
-     102
+     103
     ],
     [
      "Abu Dhabi",
-     51
+     52
     ],
     [
      "Sharjah",
@@ -195,14 +195,14 @@
     ]
    ],
    "sources": {
-    "jooble": 106,
+    "jooble": 107,
     "linkedin": 31,
     "naukrigulf": 25,
-    "bayt": 29,
+    "bayt": 30,
     "gulftalent": 11,
     "indeed": 10
    },
-   "with_skills": 58,
+   "with_skills": 59,
    "skills": {
     "SQL": 13,
     "Power BI": 4,
@@ -213,7 +213,7 @@
     "R": 4,
     "Spark": 1,
     "Machine Learning": 26,
-    "Statistics": 13,
+    "Statistics": 14,
     "Pandas": 2,
     "Azure": 4,
     "AWS": 4,

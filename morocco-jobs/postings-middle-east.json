@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T00:18:12Z",
- "count": 314,
+ "updated_at": "2026-12-31T06:19:24Z",
+ "count": 316,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -2423,6 +2423,29 @@
    "origin_site": "gulftalent.com"
   },
   {
+   "id": 1397,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-669271",
+   "role": "Data Scientist | Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-29T12:14:05+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 125,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
@@ -4091,6 +4114,27 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 1553,
+   "source": "jooble",
+   "url": "https://ae.jooble.org/desc/-622119809633693556",
+   "role": "Data Analyst Lead",
+   "role_family": "Data Analyst",
+   "company_name": "Bybit",
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-31",
+   "fetched_at": "2026-12-31T06:12:44+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "borderlessdevs.com"
+  },
+  {
    "id": 107,
    "source": "jooble",
    "url": "https://sa.jooble.org/desc/-2328497520578757352",
@@ -5477,6 +5521,27 @@
    "origin_site": "linkedin.com"
   },
   {
+   "id": 817,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/graduate-data-scientist-%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D8%B5%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%AF-75661144/",
+   "role": "Graduate Data Scientist إماراتيين (خلاصة القيد)",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-15T12:16:23+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 877,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4501659533/",
@@ -5937,27 +6002,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 1397,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-669271",
-   "role": "Data Scientist | Jobs",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-29T12:14:05+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 1398,

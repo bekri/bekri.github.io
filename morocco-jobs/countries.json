@@ -3,23 +3,23 @@
  "countries": [
   {
    "name": "Morocco",
-   "postings": 256,
-   "records": 375,
+   "postings": 259,
+   "records": 378,
    "held_for_review": 0,
    "too_old": 0,
-   "with_url": 256,
+   "with_url": 259,
    "roles": {
     "Data Scientist": 103,
-    "Data Analyst": 153
+    "Data Analyst": 156
    },
    "cities": [
     [
      "Casablanca",
-     130
+     131
     ],
     [
      "Rabat",
-     50
+     52
     ],
     [
      "Fès",
@@ -48,8 +48,8 @@
    ],
    "sources": {
     "jooble": 35,
-    "rekrute": 86,
-    "emploi.ma": 38,
+    "rekrute": 88,
+    "emploi.ma": 39,
     "linkedin": 69,
     "indeed": 28
    },
@@ -82,23 +82,27 @@
   },
   {
    "name": "France",
-   "postings": 595,
-   "records": 634,
+   "postings": 604,
+   "records": 643,
    "held_for_review": 9,
    "too_old": 0,
-   "with_url": 595,
+   "with_url": 604,
    "roles": {
-    "Data Scientist": 289,
-    "Data Analyst": 306
+    "Data Scientist": 293,
+    "Data Analyst": 311
    },
    "cities": [
     [
      "Paris",
-     182
+     185
+    ],
+    [
+     "Courbevoie",
+     16
     ],
     [
      "Lyon",
-     15
+     16
     ],
     [
      "Lille",
@@ -107,10 +111,6 @@
     [
      "Nanterre",
      14
-    ],
-    [
-     "Courbevoie",
-     13
     ],
     [
      "Île-de-France",
@@ -122,29 +122,29 @@
     ],
     [
      "Bordeaux",
-     10
+     11
     ]
    ],
    "sources": {
     "indeed": 10,
-    "apec": 121,
-    "linkedin": 116,
-    "welcometothejungle": 105,
+    "apec": 122,
+    "linkedin": 117,
+    "welcometothejungle": 112,
     "hellowork": 120,
     "jooble": 105,
     "francetravail": 18
    },
-   "with_skills": 117,
+   "with_skills": 121,
    "skills": {
-    "SQL": 41,
-    "Power BI": 29,
-    "Python": 38,
-    "Excel": 3,
+    "SQL": 43,
+    "Power BI": 32,
+    "Python": 39,
+    "Excel": 4,
     "DAX": 2,
     "Tableau": 4,
     "R": 5,
     "Spark": 1,
-    "Machine Learning": 27,
+    "Machine Learning": 28,
     "Statistics": 11,
     "Pandas": 5,
     "Azure": 2,
@@ -163,14 +163,14 @@
   },
   {
    "name": "United Arab Emirates",
-   "postings": 216,
-   "records": 325,
+   "postings": 218,
+   "records": 327,
    "held_for_review": 3,
    "too_old": 0,
-   "with_url": 216,
+   "with_url": 218,
    "roles": {
-    "Data Scientist": 100,
-    "Data Analyst": 116
+    "Data Scientist": 101,
+    "Data Analyst": 117
    },
    "cities": [
     [
@@ -183,7 +183,7 @@
     ],
     [
      "Sharjah",
-     6
+     7
     ],
     [
      "Ras Al Khaimah",
@@ -196,13 +196,13 @@
    ],
    "sources": {
     "jooble": 108,
-    "linkedin": 31,
-    "naukrigulf": 25,
+    "linkedin": 32,
+    "naukrigulf": 26,
     "bayt": 31,
     "gulftalent": 11,
     "indeed": 10
    },
-   "with_skills": 59,
+   "with_skills": 58,
    "skills": {
     "SQL": 13,
     "Power BI": 4,
@@ -213,7 +213,7 @@
     "R": 4,
     "Spark": 1,
     "Machine Learning": 26,
-    "Statistics": 14,
+    "Statistics": 13,
     "Pandas": 2,
     "Azure": 4,
     "AWS": 4,
@@ -221,18 +221,18 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 26,
+   "experience_stated": 28,
    "experience": {
     "0-1": 3,
-    "2-3": 11,
-    "4-5": 8,
+    "2-3": 12,
+    "4-5": 9,
     "6+": 4
    }
   },
   {
    "name": "Saudi Arabia",
    "postings": 103,
-   "records": 145,
+   "records": 146,
    "held_for_review": 3,
    "too_old": 0,
    "with_url": 103,

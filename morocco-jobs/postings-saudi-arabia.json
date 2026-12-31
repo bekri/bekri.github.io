@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T18:20:49Z",
- "count": 101,
+ "updated_at": "2026-12-31T00:18:11Z",
+ "count": 102,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -2193,6 +2193,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
+  },
+  {
+   "id": 1545,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4505353946/",
+   "role": "Data Analyst في Teslm",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Mecca",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-31T00:15:32+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

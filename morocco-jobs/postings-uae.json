@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T18:20:49Z",
+ "updated_at": "2026-12-31T00:18:11Z",
  "count": 212,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -1723,29 +1723,6 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-26T06:17:14+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
-  },
-  {
-   "id": 1440,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/uae/jobs/data-analyst-663553",
-   "role": "Data Analyst | Job",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Abu Dhabi",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-30T00:16:18+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -4567,6 +4544,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 1440,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-analyst-663553",
+   "role": "Data Analyst | Job",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Abu Dhabi",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-30T00:16:18+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 1535,

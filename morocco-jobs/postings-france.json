@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T18:20:49Z",
- "count": 582,
+ "updated_at": "2026-12-31T00:18:11Z",
+ "count": 584,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -2345,7 +2345,6 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "Machine Learning",
     "Statistics"
    ],
    "posted_at": "2026-12-01",
@@ -2500,6 +2499,31 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 588,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/phenix-1/jobs/applied-data-scientist_paris",
+   "role": "Applied Data Scientist - Phenix - CDI",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python",
+    "Statistics"
+   ],
+   "posted_at": "2026-12-04",
+   "fetched_at": "2026-12-09T18:09:57+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 599,
@@ -3317,7 +3341,7 @@
    "skills": [
     "Statistics"
    ],
-   "posted_at": "2026-12-23",
+   "posted_at": "2026-12-24",
    "fetched_at": "2026-12-28T06:11:01+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3338,12 +3362,9 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "SQL",
-    "Python",
-    "Spark",
-    "SAS"
+    "Statistics"
    ],
-   "posted_at": null,
+   "posted_at": "2026-12-16",
    "fetched_at": "2026-12-28T12:12:07+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3450,30 +3471,6 @@
    "origin_site": "hellowork.com"
   },
   {
-   "id": 1417,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4507035216/",
-   "role": "Stage - Data Analyste",
-   "role_family": "Data Analyst",
-   "company_name": "Enedis",
-   "city": "Courbevoie",
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-29T18:12:23+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
-  },
-  {
    "id": 1419,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86393628.html",
@@ -3519,6 +3516,54 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "candidat.francetravail.fr"
+  },
+  {
+   "id": 1443,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4507036188/",
+   "role": "Stage - Data Analyste",
+   "role_family": "Data Analyst",
+   "company_name": "Enedis",
+   "city": "Courbevoie",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-30T06:08:41+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1522,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180011491W",
+   "role": "Data Analyst () - en stage  Évry-Courcouronnes - 91",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Python"
+   ],
+   "posted_at": "2026-12-17",
+   "fetched_at": "2026-12-30T18:11:45+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
   },
   {
    "id": 132,
@@ -8403,7 +8448,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-11-27",
+   "posted_at": "2026-12-28",
    "fetched_at": "2026-12-08T12:10:37+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -8601,27 +8646,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "hellowork.com"
-  },
-  {
-   "id": 588,
-   "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/fr/companies/phenix-1/jobs/applied-data-scientist_paris",
-   "role": "Applied Data Scientist - Phenix - CDI",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": "2026-12-04",
-   "fetched_at": "2026-12-09T18:09:57+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "welcometothejungle.com"
   },
   {
    "id": 590,
@@ -11217,7 +11241,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-25",
    "fetched_at": "2026-12-25T12:11:13+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -11469,7 +11493,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-25",
    "fetched_at": "2026-12-27T00:09:44+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -12049,8 +12073,8 @@
   {
    "id": 1340,
    "source": "welcometothejungle",
-   "url": "https://www.welcometothejungle.com/en/companies/wiremind/jobs/senior-data-scientist-cdi-cayzn_paris",
-   "role": "Senior Data Scientist - CDI - Cayzn - Wiremind - Permanent",
+   "url": "https://www.welcometothejungle.com/fr/companies/wiremind/jobs/senior-data-scientist-cdi-cayzn_paris",
+   "role": "Senior Data Scientist - CDI - Cayzn - Wiremind - CDI",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": "Paris",
@@ -12383,27 +12407,6 @@
    "origin_site": "linkedin.com"
   },
   {
-   "id": 1522,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180011491W",
-   "role": "Data Analyst () - en stage  Évry-Courcouronnes - 91",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-30T18:11:45+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 1523,
    "source": "apec",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180012713W",
@@ -12456,7 +12459,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-26",
+   "posted_at": "2026-12-27",
    "fetched_at": "2026-12-30T18:11:45+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -12528,6 +12531,48 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "candidat.francetravail.fr"
+  },
+  {
+   "id": 1540,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180045520W",
+   "role": "STAGE - Data Analyst - Mars 2027 -  Évian-les-Bains - 74",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-31T00:09:02+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
+   "id": 1541,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86392725.html",
+   "role": "Senior Data Scientist - Énergie & Iot  mylight150",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-31T00:09:02+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T06:17:19Z",
+ "updated_at": "2027-01-01T12:17:48Z",
  "count": 104,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -324,6 +324,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-21T12:19:35+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 1450,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/data-scientist-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-8-to-13-years-n-cd-10050428-jid-281226500847",
+   "role": "Data Scientist jobs in Saudi Aramco (ASC) in Al Madina ...",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "8-13",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-30T06:15:03+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -674,29 +695,6 @@
    "origin_site": "tivrin.com"
   },
   {
-   "id": 125,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
-   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Al Khobar",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [
-    "Power BI"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-01T21:46:08+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 653,
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/",
@@ -742,29 +740,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
-  },
-  {
-   "id": 1450,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/data-scientist-jobs-in-al-madina-al-munawarah-saudi-arabia-in-saudi-aramco-8-to-13-years-n-cd-10050428-jid-281226500847",
-   "role": "Data Scientist jobs in Saudi Aramco (ASC) in Al Madina ...",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-30T06:15:03+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
   },
   {
    "id": 1595,
@@ -1481,6 +1456,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 125,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
+   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Al Khobar",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-01T21:46:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
   },
   {
    "id": 221,

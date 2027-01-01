@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T06:17:18Z",
- "count": 610,
+ "updated_at": "2027-01-01T12:17:48Z",
+ "count": 614,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -1001,7 +1001,7 @@
    "country": "France",
    "experience": "3-8",
    "skills": [],
-   "posted_at": "2026-12-16",
+   "posted_at": "2026-12-11",
    "fetched_at": "2026-12-24T06:11:40+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1150,6 +1150,27 @@
    "skills": [],
    "posted_at": null,
    "fetched_at": "2026-12-29T12:10:28+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "welcometothejungle.com"
+  },
+  {
+   "id": 1606,
+   "source": "welcometothejungle",
+   "url": "https://www.welcometothejungle.com/fr/companies/havas-sa/jobs/havas-business-science-cdi-consultant-data-scientist-h-f_puteaux",
+   "role": "HAVAS BUSINESS SCIENCE - CDI - CONSULTANT DATA SCIENTIST -  - Havas France - CDI",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Puteaux",
+   "country": "France",
+   "experience": "2",
+   "skills": [],
+   "posted_at": "2026-12-18",
+   "fetched_at": "2027-01-01T12:08:37+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -3049,29 +3070,6 @@
    "origin_site": "apec.fr"
   },
   {
-   "id": 1146,
-   "source": "apec",
-   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180049690W",
-   "role": "Offre de stage Data Scientist & IA Assistant  Paris 01 - 75",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": null,
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "Machine Learning"
-   ],
-   "posted_at": "2026-12-24",
-   "fetched_at": "2026-12-24T12:11:37+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "apec.fr"
-  },
-  {
    "id": 1155,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/84379034.html",
@@ -3664,6 +3662,29 @@
    "origin_site": "welcometothejungle.com"
   },
   {
+   "id": 1607,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179968933W",
+   "role": "Lead Data Scientist Recherche Opérationnelle",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Statistics"
+   ],
+   "posted_at": "2026-12-10",
+   "fetched_at": "2027-01-01T12:08:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 132,
    "source": "indeed",
    "url": "https://fr.indeed.com/viewjob?jk=e07fe8561ee08508",
@@ -4199,7 +4220,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-18",
+   "posted_at": "2027-01-01",
    "fetched_at": "2026-12-01T21:25:51+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -5699,6 +5720,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "vinci.com"
+  },
+  {
+   "id": 1603,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/5534004300602374393",
+   "role": "Stagiaire -Ingénieur Data analyst(e) Performance environnementale",
+   "role_family": "Data Analyst",
+   "company_name": "VINCI",
+   "city": "Nanterre",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-31",
+   "fetched_at": "2027-01-01T12:08:14+00:00",
+   "employment_type": "Stage",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
   },
   {
    "id": 35,
@@ -11224,6 +11266,27 @@
    "origin_site": "welcometothejungle.com"
   },
   {
+   "id": 1146,
+   "source": "apec",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/180049690W",
+   "role": "Offre de stage Data Scientist & IA Assistant  Paris 01 - 75",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": null,
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-23",
+   "fetched_at": "2026-12-24T12:11:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "apec.fr"
+  },
+  {
    "id": 1157,
    "source": "hellowork",
    "url": "https://www.hellowork.com/fr-fr/emplois/86780902.html",
@@ -11360,7 +11423,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-25",
+   "posted_at": "2026-12-24",
    "fetched_at": "2026-12-25T12:11:13+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -13133,6 +13196,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "candidat.francetravail.fr"
+  },
+  {
+   "id": 1605,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4506803436/",
+   "role": "Stage - Data Scientist ()",
+   "role_family": "Data Scientist",
+   "company_name": "Rexel",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-28",
+   "fetched_at": "2027-01-01T12:08:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T00:18:45Z",
+ "updated_at": "2027-01-01T06:17:19Z",
  "count": 104,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -333,27 +333,6 @@
    "origin_site": "naukrigulf.com"
   },
   {
-   "id": 1595,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/hr-data-analyst-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-3-to-8-years-n-cd-40005902-jid-210926500911",
-   "role": "HR Data Analyst SAUDI ARABIAN RESOURCES COMPANY",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": "3-8",
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2027-01-01T00:16:08+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
-  },
-  {
    "id": 115,
    "source": "jooble",
    "url": "https://sa.jooble.org/desc/-4451771241365483757",
@@ -443,7 +422,7 @@
     "Statistics",
     "Pandas"
    ],
-   "posted_at": "2026-12-02",
+   "posted_at": "2027-01-01",
    "fetched_at": "2026-12-03T00:20:36+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -695,6 +674,29 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 125,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
+   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": "Al Khobar",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "Power BI"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-01T21:46:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 653,
    "source": "bayt",
    "url": "https://www.bayt.com/en/saudi-arabia/jobs/senior-data-scientist-75442648/",
@@ -756,6 +758,29 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-30T06:15:03+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 1595,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/hr-data-analyst-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-3-to-8-years-n-cd-40005902-jid-210926500911",
+   "role": "HR Data Analyst SAUDI ARABIAN RESOURCES COMPANY",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "SQL"
+   ],
+   "posted_at": null,
+   "fetched_at": "2027-01-01T00:16:08+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -1456,27 +1481,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 125,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
-   "role": "محلل بيانات- المملكة العربية السعودية - بيت.كوم",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": "Al Khobar",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-01T21:46:08+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   },
   {
    "id": 221,

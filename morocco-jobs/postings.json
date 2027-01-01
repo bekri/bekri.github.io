@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T00:18:45Z",
- "count": 260,
+ "updated_at": "2027-01-01T06:17:18Z",
+ "count": 262,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -347,6 +347,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "teamtailor.com"
+  },
+  {
+   "id": 18245,
+   "source": "jooble",
+   "url": "https://ma.jooble.org/desc/-1697885259568899619",
+   "role": "Data Scientist (AI/ML) (English and French)",
+   "role_family": "Data Scientist",
+   "company_name": "Intetics",
+   "city": null,
+   "country": "Morocco",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-18",
+   "fetched_at": "2027-01-01T06:06:14+00:00",
+   "employment_type": null,
+   "work_mode": "Remote",
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "remoshift.com"
   },
   {
    "id": 10896,
@@ -1859,6 +1880,30 @@
    "skills": [],
    "posted_at": "2026-10-04",
    "fetched_at": "2026-11-30T01:43:26+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": null
+  },
+  {
+   "id": 18260,
+   "source": "rekrute",
+   "url": "https://www.rekrute.com/offre-emploi-data-scientist-python-recrutement-alten-maroc-rabat-148410.html",
+   "role": "Data Scientist Python",
+   "role_family": "Data Scientist",
+   "company_name": "ALTEN",
+   "city": "Rabat",
+   "country": "Morocco",
+   "experience": null,
+   "skills": [
+    "Python",
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2027-01-01T06:06:39+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

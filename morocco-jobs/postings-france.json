@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T12:17:48Z",
- "count": 614,
+ "updated_at": "2027-01-01T18:19:39Z",
+ "count": 616,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -27,31 +27,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "fr.indeed.com"
-  },
-  {
-   "id": 294,
-   "source": "jooble",
-   "url": "https://fr.jooble.org/desc/2045723995543587920",
-   "role": "Data Analyst Senior / Analytics Engineer  | Python, SQL, Power BI",
-   "role_family": "Data Analyst",
-   "company_name": "Mixity (Groupe Impulse)",
-   "city": "Paris",
-   "country": "France",
-   "experience": "5",
-   "skills": [
-    "SQL",
-    "Power BI",
-    "Python"
-   ],
-   "posted_at": "2026-12-31",
-   "fetched_at": "2026-12-03T18:10:49+00:00",
-   "employment_type": "Temps plein",
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "handicap-job.com"
   },
   {
    "id": 231,
@@ -1299,6 +1274,31 @@
    "origin_site": "neuralroles.com"
   },
   {
+   "id": 294,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/2045723995543587920",
+   "role": "Data Analyst Senior / Analytics Engineer  | Python, SQL, Power BI",
+   "role_family": "Data Analyst",
+   "company_name": "Mixity (Groupe Impulse)",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "SQL",
+    "Power BI",
+    "Python"
+   ],
+   "posted_at": "2026-12-31",
+   "fetched_at": "2026-12-03T18:10:49+00:00",
+   "employment_type": "Temps plein",
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "handicap-job.com"
+  },
+  {
    "id": 820,
    "source": "jooble",
    "url": "https://fr.jooble.org/desc/-7368679054899033694",
@@ -2393,9 +2393,7 @@
    "country": "France",
    "experience": null,
    "skills": [
-    "SQL",
-    "Power BI",
-    "DAX"
+    "Power BI"
    ],
    "posted_at": null,
    "fetched_at": "2026-12-08T18:11:54+00:00",
@@ -2596,30 +2594,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "welcometothejungle.com"
-  },
-  {
-   "id": 709,
-   "source": "linkedin",
-   "url": "https://www.linkedin.com/jobs/view/4500296992/",
-   "role": "Data Analyst –",
-   "role_family": "Data Analyst",
-   "company_name": "STORM GROUP",
-   "city": "Paris",
-   "country": "France",
-   "experience": null,
-   "skills": [
-    "SQL",
-    "Python"
-   ],
-   "posted_at": "2026-12-09",
-   "fetched_at": "2026-12-12T18:09:57+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "linkedin.com"
   },
   {
    "id": 766,
@@ -3685,6 +3659,29 @@
    "origin_site": "apec.fr"
   },
   {
+   "id": 1616,
+   "source": "hellowork",
+   "url": "https://www.hellowork.com/fr-fr/emplois/86940220.html",
+   "role": "Consultant(e) AI Engineer & Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": null,
+   "fetched_at": "2027-01-01T18:10:37+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "hellowork.com"
+  },
+  {
    "id": 132,
    "source": "indeed",
    "url": "https://fr.indeed.com/viewjob?jk=e07fe8561ee08508",
@@ -4682,7 +4679,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-30",
+   "posted_at": "2027-01-01",
    "fetched_at": "2026-12-12T18:09:33+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -5741,6 +5738,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "tivrin.com"
+  },
+  {
+   "id": 1613,
+   "source": "jooble",
+   "url": "https://fr.jooble.org/desc/884669032072517509",
+   "role": "Data Engineer / Data Analyst Expérimenté·e",
+   "role_family": "Data Analyst",
+   "company_name": "VALEURIAD",
+   "city": "Nantes",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2027-01-01",
+   "fetched_at": "2027-01-01T18:10:14+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "jobpartout.com"
   },
   {
    "id": 35,
@@ -9366,6 +9384,27 @@
    "experience": null,
    "skills": [],
    "posted_at": "2026-12-08",
+   "fetched_at": "2026-12-12T18:09:57+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "linkedin.com"
+  },
+  {
+   "id": 709,
+   "source": "linkedin",
+   "url": "https://www.linkedin.com/jobs/view/4500296992/",
+   "role": "Data Analyst –",
+   "role_family": "Data Analyst",
+   "company_name": "STORM GROUP",
+   "city": "Paris",
+   "country": "France",
+   "experience": null,
+   "skills": [],
+   "posted_at": "2026-12-09",
    "fetched_at": "2026-12-12T18:09:57+00:00",
    "employment_type": null,
    "work_mode": null,

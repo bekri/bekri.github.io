@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-02T06:21:26Z",
- "count": 104,
+ "updated_at": "2027-01-02T12:19:09Z",
+ "count": 105,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
   {
@@ -356,6 +356,27 @@
    "origin_site": "naukrigulf.com"
   },
   {
+   "id": 1595,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/hr-data-analyst-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-3-to-8-years-n-cd-40005902-jid-210926500911",
+   "role": "HR Data Analyst SAUDI ARABIAN RESOURCES COMPANY",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": "3-8",
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2027-01-01T00:16:08+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
    "id": 115,
    "source": "jooble",
    "url": "https://sa.jooble.org/desc/-4451771241365483757",
@@ -697,6 +718,29 @@
    "origin_site": "tivrin.com"
   },
   {
+   "id": 1650,
+   "source": "jooble",
+   "url": "https://sa.jooble.org/desc/-4084635876770807820",
+   "role": "Data Scientist",
+   "role_family": "Data Scientist",
+   "company_name": "Saudi Aramco",
+   "city": "Dhahran",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "Machine Learning"
+   ],
+   "posted_at": "2026-12-27",
+   "fetched_at": "2027-01-02T12:16:09+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "tivrin.com"
+  },
+  {
    "id": 125,
    "source": "bayt",
    "url": "https://www.bayt.com/ar/saudi-arabia/jobs/data-analyst-5510047/",
@@ -781,29 +825,6 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-30T06:15:03+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 1595,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/hr-data-analyst-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-3-to-8-years-n-cd-40005902-jid-210926500911",
-   "role": "HR Data Analyst SAUDI ARABIAN RESOURCES COMPANY",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [
-    "SQL"
-   ],
-   "posted_at": null,
-   "fetched_at": "2027-01-01T00:16:08+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,

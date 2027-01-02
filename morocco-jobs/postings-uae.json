@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:19:09Z",
+ "updated_at": "2027-01-02T18:21:45Z",
  "count": 228,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -1462,7 +1462,7 @@
    "skills": [
     "Excel"
    ],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-29T18:16:07+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1485,7 +1485,7 @@
    "skills": [
     "Machine Learning"
    ],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-29T18:16:07+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -1658,6 +1658,29 @@
    "origin_site": "gulftalent.com"
   },
   {
+   "id": 723,
+   "source": "bayt",
+   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-trading-metrics-backtesting-support-75637748/",
+   "role": "Data Analyst (Trading Metrics & Backtesting Support)",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [
+    "Pandas"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-13T00:18:10+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "bayt.com"
+  },
+  {
    "id": 816,
    "source": "bayt",
    "url": "https://www.bayt.com/en/uae/jobs/data-analyst-power-bi-apply-via-link-75631770/",
@@ -1767,29 +1790,6 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-26T06:17:14+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
-  },
-  {
-   "id": 1397,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-669271",
-   "role": "Data Scientist | Jobs",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Dubai",
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [
-    "Statistics"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-29T12:14:05+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -2210,7 +2210,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-01T21:32:05+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3197,7 +3197,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-29T18:16:07+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3218,7 +3218,7 @@
    "country": "United Arab Emirates",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-29T18:16:07+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -4132,27 +4132,6 @@
    "origin_site": "bayt.com"
   },
   {
-   "id": 723,
-   "source": "bayt",
-   "url": "https://www.bayt.com/en/uae/jobs/data-analyst-trading-metrics-backtesting-support-75637748/",
-   "role": "Data Analyst (Trading Metrics & Backtesting Support)",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "United Arab Emirates",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-13T00:18:10+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
-  },
-  {
    "id": 729,
    "source": "bayt",
    "url": "https://www.bayt.com/en/uae/jobs/senior-data-scientist-75642672/",
@@ -4802,6 +4781,27 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
+  },
+  {
+   "id": 1397,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/uae/jobs/data-scientist-669271",
+   "role": "Data Scientist | Jobs",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Dubai",
+   "country": "United Arab Emirates",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-29T12:14:05+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 1398,

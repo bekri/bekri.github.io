@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:19:08Z",
+ "updated_at": "2027-01-02T18:21:45Z",
  "count": 624,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -1520,7 +1520,7 @@
    "skills": [
     "Python"
    ],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-29T18:12:01+00:00",
    "employment_type": null,
    "work_mode": null,
@@ -3635,7 +3635,7 @@
    "id": 1607,
    "source": "apec",
    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/179968933W",
-   "role": "Lead Data Scientist Recherche Opérationnelle",
+   "role": "Lead Data Scientist Recherche Opérationnelle  Paris 01",
    "role_family": "Data Scientist",
    "company_name": null,
    "city": null,
@@ -4748,7 +4748,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2027-01-01",
+   "posted_at": "2027-01-02",
    "fetched_at": "2026-12-12T18:09:33+00:00",
    "employment_type": "Temps plein",
    "work_mode": null,
@@ -5672,7 +5672,7 @@
    "country": "France",
    "experience": null,
    "skills": [],
-   "posted_at": "2026-12-24",
+   "posted_at": "2026-12-26",
    "fetched_at": "2026-12-29T18:12:01+00:00",
    "employment_type": null,
    "work_mode": null,

@@ -213,8 +213,8 @@
     "R": 4,
     "Spark": 1,
     "Machine Learning": 30,
-    "Statistics": 15,
-    "Pandas": 1,
+    "Statistics": 14,
+    "Pandas": 2,
     "Azure": 4,
     "AWS": 4,
     "ETL": 0,
@@ -277,16 +277,16 @@
    "sources": {
     "naukrigulf": 13,
     "bayt": 18,
-    "gulftalent": 2,
     "jooble": 49,
     "indeed": 1,
-    "linkedin": 22
+    "linkedin": 22,
+    "gulftalent": 2
    },
    "with_skills": 24,
    "skills": {
-    "SQL": 7,
+    "SQL": 8,
     "Power BI": 3,
-    "Python": 12,
+    "Python": 11,
     "Excel": 1,
     "DAX": 0,
     "Tableau": 2,
@@ -301,12 +301,12 @@
     "Looker": 0,
     "SAS": 0
    },
-   "experience_stated": 17,
+   "experience_stated": 16,
    "experience": {
     "0-1": 1,
-    "2-3": 8,
+    "2-3": 6,
     "4-5": 6,
-    "6+": 2
+    "6+": 3
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:19:09Z",
+ "updated_at": "2027-01-02T18:21:45Z",
  "count": 105,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -76,29 +76,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
-  },
-  {
-   "id": 472,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-664049",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": "3+",
-   "skills": [
-    "Python"
-   ],
-   "posted_at": null,
-   "fetched_at": "2026-12-07T06:19:01+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 596,
@@ -356,25 +333,25 @@
    "origin_site": "naukrigulf.com"
   },
   {
-   "id": 1595,
-   "source": "naukrigulf",
-   "url": "https://www.naukrigulf.com/hr-data-analyst-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-3-to-8-years-n-cd-40005902-jid-210926500911",
-   "role": "HR Data Analyst SAUDI ARABIAN RESOURCES COMPANY",
+   "id": 1363,
+   "source": "bayt",
+   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/senior-life-extension-data-analyst-m-f-75545151/",
+   "role": "Senior Life Extension Data Analyst M/F في شركة SPIE",
    "role_family": "Data Analyst",
    "company_name": null,
    "city": null,
    "country": "Saudi Arabia",
-   "experience": "3-8",
+   "experience": "10+",
    "skills": [],
    "posted_at": null,
-   "fetched_at": "2027-01-01T00:16:08+00:00",
+   "fetched_at": "2026-12-29T06:17:21+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
    "education": null,
-   "origin_site": "naukrigulf.com"
+   "origin_site": "bayt.com"
   },
   {
    "id": 115,
@@ -825,6 +802,29 @@
    ],
    "posted_at": null,
    "fetched_at": "2026-12-30T06:15:03+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 1595,
+   "source": "naukrigulf",
+   "url": "https://www.naukrigulf.com/hr-data-analyst-jobs-in-riyadh-saudi-arabia-in-saudi-arabian-resources-company-3-to-8-years-n-cd-40005902-jid-210926500911",
+   "role": "HR Data Analyst SAUDI ARABIAN RESOURCES COMPANY",
+   "role_family": "Data Analyst",
+   "company_name": null,
+   "city": null,
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [
+    "SQL"
+   ],
+   "posted_at": null,
+   "fetched_at": "2027-01-01T00:16:08+00:00",
    "employment_type": null,
    "work_mode": null,
    "salary_min": null,
@@ -1779,6 +1779,27 @@
    "origin_site": "bayt.com"
   },
   {
+   "id": 472,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-664049",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": null,
+   "skills": [],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T06:19:01+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
+  },
+  {
    "id": 562,
    "source": "linkedin",
    "url": "https://www.linkedin.com/jobs/view/4499810472/",
@@ -2239,27 +2260,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "linkedin.com"
-  },
-  {
-   "id": 1363,
-   "source": "bayt",
-   "url": "https://www.bayt.com/ar/saudi-arabia/jobs/senior-life-extension-data-analyst-m-f-75545151/",
-   "role": "Senior Life Extension Data Analyst M/F في شركة SPIE",
-   "role_family": "Data Analyst",
-   "company_name": null,
-   "city": null,
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-29T06:17:21+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "bayt.com"
   },
   {
    "id": 1545,

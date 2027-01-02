@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:19:39Z",
+ "updated_at": "2027-01-02T06:21:26Z",
  "count": 104,
  "refresh_url": "https://distinguished-visited-chester-annie.trycloudflare.com",
  "postings": [
@@ -76,6 +76,29 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "naukrigulf.com"
+  },
+  {
+   "id": 472,
+   "source": "gulftalent",
+   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-664049",
+   "role": "Data Scientist | Job",
+   "role_family": "Data Scientist",
+   "company_name": null,
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "experience": "3+",
+   "skills": [
+    "Python"
+   ],
+   "posted_at": null,
+   "fetched_at": "2026-12-07T06:19:01+00:00",
+   "employment_type": null,
+   "work_mode": null,
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "education": null,
+   "origin_site": "gulftalent.com"
   },
   {
    "id": 596,
@@ -1733,27 +1756,6 @@
    "salary_currency": null,
    "education": null,
    "origin_site": "bayt.com"
-  },
-  {
-   "id": 472,
-   "source": "gulftalent",
-   "url": "https://www.gulftalent.com/saudi-arabia/jobs/data-scientist-664049",
-   "role": "Data Scientist | Job",
-   "role_family": "Data Scientist",
-   "company_name": null,
-   "city": "Riyadh",
-   "country": "Saudi Arabia",
-   "experience": null,
-   "skills": [],
-   "posted_at": null,
-   "fetched_at": "2026-12-07T06:19:01+00:00",
-   "employment_type": null,
-   "work_mode": null,
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "education": null,
-   "origin_site": "gulftalent.com"
   },
   {
    "id": 562,
